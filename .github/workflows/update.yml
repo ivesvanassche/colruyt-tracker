@@ -22,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PLACE_ID: "605"   # Colruyt-winkel uit de open data (605 of 3294 = Genk)
+  PLACE_ID: "489"   # Colruyt-winkel Deurne Noord
 
 jobs:
   update:
@@ -58,8 +58,8 @@ jobs:
       - name: Data bewaren op branch "data"
         if: github.event_name != 'push'
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           tmp=$(mktemp -d)
           cp -r data "$tmp/"
           cd "$tmp"
