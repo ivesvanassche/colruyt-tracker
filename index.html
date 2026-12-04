@@ -19,6 +19,7 @@
   </div>
   <nav id="tabs">
     <button data-tab="zoeken" class="active">Zoeken</button>
+    <button data-tab="menu">Weekmenu</button>
     <button data-tab="movers">Stijgers &amp; dalers</button>
     <button data-tab="promos">Promo's</button>
     <button data-tab="nieuw">Nieuw</button>
@@ -52,6 +53,24 @@
     </div>
     <div id="results" class="list"></div>
     <button id="more" class="ghost hidden">Meer tonen</button>
+  </section>
+
+  <section id="tab-menu" class="tab">
+    <div class="toolbar">
+      <h2 id="menuTitle" class="grow">Weekmenu</h2>
+      <label class="inline">Personen
+        <select id="persons"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+      </label>
+      <button id="menuToList" class="ghost">Hele week op lijstje</button>
+    </div>
+    <p id="menuSummary" class="summary"></p>
+    <div id="menuDays" class="cards"></div>
+    <h3>Alle recepten <span class="muted small">(goedkoopste eerst, prijzen van vandaag)</span></h3>
+    <div class="seg" id="eiwitFilter">
+      <button data-e="" class="active">Alles</button><button data-e="vega">Vegetarisch</button><button data-e="vis">Vis</button>
+      <button data-e="kip">Kip</button><button data-e="gehakt">Gehakt</button><button data-e="varken">Varken</button>
+    </div>
+    <div id="allRecipes" class="list" style="margin-top:10px"></div>
   </section>
 
   <section id="tab-movers" class="tab">
@@ -103,6 +122,11 @@
   <div id="detailBody"></div>
   <div class="chartbox small"><canvas id="detailChart"></canvas></div>
   <div id="detailFacts" class="facts"></div>
+</dialog>
+
+<dialog id="recipeDlg">
+  <form method="dialog"><button class="close" aria-label="Sluiten">×</button></form>
+  <div id="recipeBody"></div>
 </dialog>
 
 <footer>

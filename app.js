@@ -3,7 +3,7 @@ const SHARDS = 100;
 const UNITS = { K: "kg", KG: "kg", L: "l", LT: "l", S: "stuk", ST: "stuk", P: "stuk", M: "m" };
 const PERIOD_LABEL = { week: "de voorbije week", maand: "de voorbije maand", kwartaal: "het voorbije kwartaal", jaar: "het voorbije jaar", start: "hun eerste meting" };
 
-let P = {}, S = {}, latest = "", searchIndex = [];
+let P = {}, S = {}, R = null, latest = "", searchIndex = [];
 const historyCache = {};
 let shown = 0, lastResults = [];
 let detailChart = null, indexChart = null;
@@ -26,6 +26,7 @@ function saveList() { try { localStorage.setItem("colruyt-lijst", JSON.stringify
 async function init() {
   const [pr, st] = await Promise.all([fetch("data/products.json").then(r => r.json()), fetch("data/stats.json").then(r => r.json())]);
   P = pr.products; S = st; latest = st.latest;
+  try { R = await fetch("data/recipes.json").then(r => r.ok ? r.json() : null); } catch { R = null; }
   for (const [id, p] of Object.entries(P)) { p.id = id; searchIndex.push([id, norm(`${p.n} ${p.b} ${p.cat} ${p.c}`)]); }
   $("#meta").textContent = `${S.count.toLocaleString("nl-BE")} producten · prijzen van ${fmtDate(latest)} · geschiedenis sinds ${fmtDate(S.first)}`;
   const cs = $("#cat");
@@ -43,6 +44,7 @@ async function init() {
   $("#copyList").onclick = copyList;
   document.addEventListener("click", onGlobalClick);
 
+  initMenu();
   updateListCount();
   runSearch();
   renderMovers("maand");
@@ -58,20 +60,21 @@ function showTab(t) {
   history.replaceState(null, "", "#" + t);
   if (t === "evolutie") renderIndex();
   if (t === "lijst") renderList();
+  if (t === "menu") renderMenu();
 }
 
 // ---------- rij-weergave ----------
 function badges(p) {
   const b = [];
   if (p.pr) b.push(`<span class="b promo">Promo${p.pe ? " t/m " + fmtDate(p.pe) : ""}</span>`);
-  if (p.qp) b.push(`<span class="b promo">vanaf ${esc(p.qpq)}: ${eur(p.qp)}</span>`);
+  if (p.qp) b.push(`<span class="b promo">vanaf ${esc(String(parseFloat(p.qpq) || p.qpq))} stuks: ${eur(p.qp)}/stuk</span>`);
   if (p.red) b.push(`<span class="b red">Rode prijs</span>`);
   if (p.bio) b.push(`<span class="b bio">Bio</span>`);
   if (p.hm) b.push(`<span class="b">Huismerk</span>`);
   if (p.ls !== latest) b.push(`<span class="b">Niet meer beschikbaar sinds ${fmtDate(p.ls)}</span>`);
   return b.length ? `<div class="badges">${b.join("")}</div>` : "";
 }
-function img(p) { return p.img ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : `<div class="noimg"></div>`; }
+function img(p) { return p.img && !/noPic/i.test(p.img) ? `<img loading="lazy" src="${esc(p.img)}" alt="">` : `<div class="noimg"></div>`; }
 function chg(v, label) { return v == null ? "" : `<span class="chg ${v > 0 ? "up" : "down"}">${pct(v)}${label ? " " + label : ""}</span>`; }
 function unitPrice(p) { return p.up ? `${eur(p.up)}/${unitLabel(p.u)}` : ""; }
 
@@ -102,7 +105,12 @@ function onGlobalClick(e) {
     return;
   }
   const q = e.target.closest("[data-qty]");
-  if (q) { const id = q.dataset.id; list[id] = Math.max(0, (list[id] || 0) + Number(q.dataset.qty)); if (!list[id]) delete list[id]; saveList(); renderList(); return; }
+  if (q) {
+    const id = q.dataset.id, d = Number(q.dataset.qty), cur = list[id];
+    if (cur && typeof cur === "object") { cur.g = Math.max(0, cur.g + d * 100); if (!cur.g) delete list[id]; }
+    else { list[id] = Math.max(0, (cur || 0) + d); if (!list[id]) delete list[id]; }
+    saveList(); renderList(); return;
+  }
   const r = e.target.closest(".row[data-id]");
   if (r) openDetail(r.dataset.id);
 }
@@ -269,18 +277,175 @@ function renderList() {
   if (!ps.length) { $("#listItems").innerHTML = `<p class="muted">Je lijstje is leeg. Gebruik de <b>+</b> naast een product om het toe te voegen.</p>`; $("#listTotal").textContent = ""; return; }
   let total = 0;
   $("#listItems").innerHTML = ps.map(p => {
-    const n = list[p.id], sub = (p.p || 0) * n; total += sub;
+    const v = list[p.id], sub = listSub(p, v); total += sub;
+    const lbl = typeof v === "object" ? `± ${v.g} g` : v;
+    const each = typeof v === "object" ? `${eur(p.p)}/kg` : eur(p.p);
     return `<div class="row" data-id="${p.id}">${img(p)}
-      <div><div class="name">${esc(p.n)}</div><div class="sub">${esc([p.b, p.c].filter(Boolean).join(" · "))} · ${eur(p.p)}</div>${badges(p)}</div>
+      <div><div class="name">${esc(p.n)}</div><div class="sub">${[esc(p.b), esc(p.c), each].filter(Boolean).join(" · ")}</div>${badges(p)}</div>
       <div class="price">${eur(sub)}</div>
-      <div class="qty"><button data-qty="-1" data-id="${p.id}">−</button><b>${n}</b><button data-qty="1" data-id="${p.id}">+</button></div></div>`;
+      <div class="qty"><button data-qty="-1" data-id="${p.id}">−</button><b>${lbl}</b><button data-qty="1" data-id="${p.id}">+</button></div></div>`;
   }).join("");
   $("#listTotal").textContent = `Totaal (basisprijzen): ${eur(total)}`;
 }
+function listSub(p, v) { return typeof v === "object" ? (p.p || 0) * v.g / 1000 : (p.p || 0) * v; }
 async function copyList() {
-  const txt = listProducts().map(p => `${list[p.id]}× ${p.n}${p.c ? " (" + p.c + ")" : ""} - ${eur((p.p || 0) * list[p.id])}`).join("\n");
+  const txt = listProducts().map(p => { const v = list[p.id]; return `${typeof v === "object" ? "± " + v.g + " g" : v + "×"} ${p.n}${p.c ? " (" + p.c + ")" : ""} - ${eur(listSub(p, v))}`; }).join("\n");
   try { await navigator.clipboard.writeText(txt); $("#copyList").textContent = "Gekopieerd ✓"; setTimeout(() => $("#copyList").textContent = "Kopieer als tekst", 1500); }
   catch { prompt("Kopieer je lijstje:", txt); }
+}
+
+
+// ---------- weekmenu & recepten ----------
+const DAYS = ["Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag"];
+const EIWIT = { vega: "Vegetarisch", vis: "Vis", kip: "Kip", gehakt: "Gehakt", varken: "Varken", rund: "Rund" };
+let eiwitFilter = "", swapPos = {};
+
+function lsGet(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }
+function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+const recipeById = (id) => R && R.recepten.find(r => r.id === id);
+const persons = () => Number($("#persons").value) || 2;
+
+function initMenu() {
+  if (!R) { document.querySelector('[data-tab="menu"]').classList.add("hidden"); return; }
+  $("#persons").value = String(lsGet("colruyt-personen", 2));
+  $("#persons").onchange = () => { lsSet("colruyt-personen", persons()); renderMenu(); };
+  $("#menuToList").onclick = () => addToList(currentMenu());
+  document.querySelectorAll("#eiwitFilter button").forEach(b => b.onclick = () => {
+    document.querySelectorAll("#eiwitFilter button").forEach(x => x.classList.toggle("active", x === b));
+    eiwitFilter = b.dataset.e; renderAllRecipes();
+  });
+}
+function currentMenu() {
+  const own = lsGet("colruyt-menu-" + R.week, null);
+  const ids = (own && own.length === 5 ? own : R.menu).filter(recipeById);
+  return ids.length ? ids : R.menu;
+}
+function setMenu(ids) { lsSet("colruyt-menu-" + R.week, ids); renderMenu(); }
+
+// hoeveelheid voor n personen en kost van één ingrediënt
+function ingNeed(e, r, n) { return e.q * n / (r.personen || 4); }
+function ingCost(e, need) {
+  const p = e.pid && P[e.pid];
+  if (!p || !p.p) return null;
+  if (e.k === "perkg") { const c = need / 1000 * p.p; return { p, packs: null, cart: c, used: c }; }
+  const size = e.k === "perst" ? 1 : e.s;
+  const packs = Math.max(1, Math.ceil(need / size - 1e-9));
+  return { p, packs, cart: packs * p.p, used: need / size * p.p };
+}
+function recipeCost(r, n) {
+  let used = 0, cart = 0, promo = 0;
+  for (const e of r.ing) {
+    const c = ingCost(e, ingNeed(e, r, n)); if (!c) continue;
+    used += c.used; if (!e.v) { cart += c.cart; promo += c.p.pr ? 1 : 0; }
+  }
+  return { used, cart, pp: used / n, promo };
+}
+function fmtAmt(q, u) {
+  if (u === "st") { const v = Math.round(q * 2) / 2; return `${String(v).replace(".", ",")} st`; }
+  if (q >= 1000) return `${(q / 1000).toFixed(q % 1000 ? 2 : 0).replace(".", ",").replace(/,?0+$/, "")} ${u === "ml" ? "l" : "kg"}`;
+  return `${Math.round(q / (q > 100 ? 10 : 1)) * (q > 100 ? 10 : 1)} ${u}`;
+}
+
+// alle ingrediënten van een reeks recepten samen (zelfde product = één keer kopen)
+function aggregate(ids, n) {
+  const need = {};
+  for (const id of ids) {
+    const r = recipeById(id); if (!r) continue;
+    for (const e of r.ing) {
+      if (e.v || !e.pid) continue;
+      const a = need[e.pid] ||= { e, q: 0 };
+      a.q += ingNeed(e, r, n);
+    }
+  }
+  return Object.values(need).map(({ e, q }) => ({ e, q, c: ingCost(e, q) })).filter(x => x.c);
+}
+function addToList(ids) {
+  const items = aggregate(ids, persons());
+  for (const { e, q, c } of items) {
+    if (c.packs == null) { const cur = list[e.pid]; const g = Math.ceil(q / 50) * 50; list[e.pid] = { g: (cur && typeof cur === "object" ? cur.g : 0) + g }; }
+    else list[e.pid] = (typeof list[e.pid] === "number" ? list[e.pid] : 0) + c.packs;
+  }
+  saveList();
+  const total = items.reduce((s, x) => s + x.c.cart, 0);
+  alertSoft(`${items.length} producten op je lijstje gezet (± ${eur(total)}).`);
+}
+function alertSoft(msg) {
+  let t = document.getElementById("toast");
+  if (!t) { t = document.createElement("div"); t.id = "toast"; document.body.appendChild(t); }
+  t.textContent = msg; t.className = "show"; clearTimeout(t._h); t._h = setTimeout(() => t.className = "", 2600);
+}
+
+function renderMenu() {
+  if (!R) return;
+  const n = persons(), ids = currentMenu();
+  const [y, w] = R.week.split("-W");
+  if (ids.length < 5) { $("#menuSummary").textContent = "Nog geen weekmenu: er zijn te weinig recepten waarvoor alle ingrediënten gevonden werden."; $("#menuDays").innerHTML = ""; renderAllRecipes(); return; }
+  $("#menuTitle").textContent = `Weekmenu week ${Number(w)}`;
+  $("#menuDays").innerHTML = ids.map((id, i) => {
+    const r = recipeById(id), c = recipeCost(r, n);
+    return `<div class="card">
+      <div class="day">${DAYS[i]}</div>
+      <div class="title" data-recipe="${r.id}">${esc(r.naam)}</div>
+      <div class="meta">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · <span class="b promo">${c.promo} in promo</span>` : ""}</div>
+      <div><span class="cost">${eur(c.pp)}</span> <span class="muted small">per portie</span></div>
+      <div class="actions"><button class="ghost" data-recipe="${r.id}">Recept</button><button class="ghost" data-swap="${i}">Ander recept</button></div>
+    </div>`;
+  }).join("");
+  const agg = aggregate(ids, n), weekCart = agg.reduce((s, x) => s + x.c.cart, 0);
+  const portions = ids.reduce((s, id) => s + recipeCost(recipeById(id), n).used, 0);
+  $("#menuSummary").innerHTML = `5 avondmaaltijden voor ${n} ${n === 1 ? "persoon" : "personen"}: <b>${eur(portions / (5 * n))}</b> per portie gemiddeld.
+    Boodschappen voor de hele week: ongeveer <b>${eur(weekCart)}</b> (hele verpakkingen, zonder voorraadkast zoals olie en kruiden).`;
+  document.querySelectorAll("[data-swap]").forEach(b => b.onclick = () => swapDay(Number(b.dataset.swap)));
+  renderAllRecipes();
+}
+function swapDay(i) {
+  const n = persons(), ids = currentMenu().slice();
+  const ranked = R.recepten.filter(r => !r.mist.length).map(r => [r, recipeCost(r, n).pp]).sort((a, b) => a[1] - b[1]).map(x => x[0].id);
+  const options = ranked.filter(id => !ids.includes(id));
+  if (!options.length) return;
+  swapPos[i] = ((swapPos[i] ?? -1) + 1) % options.length;
+  ids[i] = options[swapPos[i]];
+  setMenu(ids);
+}
+function renderAllRecipes() {
+  const n = persons(), inMenu = new Set(currentMenu());
+  const rs = R.recepten.filter(r => !eiwitFilter || r.eiwit === eiwitFilter)
+    .map(r => [r, recipeCost(r, n)]).sort((a, b) => a[1].pp - b[1].pp);
+  $("#allRecipes").innerHTML = rs.map(([r, c]) => `<div class="row rrow" data-recipe="${r.id}">
+      <div><div class="name">${esc(r.naam)}${inMenu.has(r.id) ? ' <span class="b">in weekmenu</span>' : ""}</div>
+      <div class="sub">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · ${c.promo} ingrediënt(en) in promo` : ""}${r.mist.length ? ` · ontbreekt: ${esc(r.mist.join(", "))}` : ""}</div></div>
+      <div class="price">${eur(c.pp)}<small>per portie</small></div></div>`).join("");
+}
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-recipe]");
+  if (t) { e.stopPropagation(); openRecipe(t.dataset.recipe); }
+}, true);
+
+function openRecipe(id) {
+  const r = recipeById(id); if (!r) return;
+  const n = persons(), c = recipeCost(r, n), ids = currentMenu();
+  const rows = r.ing.map(e => {
+    const need = ingNeed(e, r, n), k = ingCost(e, need);
+    const prod = k ? `<div class="prod">${esc(k.p.n)}${k.p.pr ? ' <span class="b promo">promo</span>' : ""}</div>` : `<div class="prod">geen product gevonden</div>`;
+    const buy = !k ? "" : k.packs == null ? `± ${fmtAmt(need, e.u)} à ${eur(k.p.p)}/kg` : `${k.packs} × ${eur(k.p.p)}`;
+    return `<tr class="${e.v ? "v" : ""}"><td class="amt">${fmtAmt(need, e.u)}</td>
+      <td>${esc(e.n)}${e.v ? ' <span class="muted small">(voorraadkast)</span>' : ""}${prod}</td>
+      <td class="prc">${k ? eur(k.used) : "–"}<div class="prod">${buy}</div></td></tr>`;
+  }).join("");
+  $("#recipeBody").innerHTML = `<h2 style="margin:0 30px 4px 0">${esc(r.naam)}</h2>
+    <p class="muted" style="margin:0 0 10px">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit} · voor ${n} ${n === 1 ? "persoon" : "personen"} ·
+      <b>${eur(c.pp)}</b> per portie · in de winkel ± ${eur(c.cart)}</p>
+    <div class="rtools">
+      <button class="ghost" id="rToList">Ingrediënten op lijstje</button>
+      ${ids.includes(r.id) ? "" : `<select id="rDay"><option value="">In weekmenu zetten op…</option>${DAYS.map((d, i) => `<option value="${i}">${d}</option>`).join("")}</select>`}
+    </div>
+    <table class="ings">${rows}</table>
+    <p class="muted small">Prijs per ingrediënt = het deel dat je gebruikt. Daaronder: wat je in de winkel koopt.</p>
+    <h3>Bereiding</h3><ol class="steps">${r.stappen.map(x => `<li>${esc(x)}</li>`).join("")}</ol>`;
+  $("#rToList").onclick = () => addToList([r.id]);
+  const sel = $("#rDay");
+  if (sel) sel.onchange = () => { if (sel.value === "") return; const m = currentMenu().slice(); m[Number(sel.value)] = r.id; setMenu(m); $("#recipeDlg").close(); };
+  $("#recipeDlg").showModal();
 }
 
 init().catch(err => { $("#meta").textContent = "Kon de data niet laden: " + err.message; console.error(err); });

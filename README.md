@@ -52,7 +52,19 @@ Open daarna http://localhost:8000. Je hebt enkel Python 3.9+ nodig, zonder extra
 | `data/stats.json` | stijgers/dalers, promo's, nieuw, prijsindex |
 | `data/state.json` | welke dumps al verwerkt zijn |
 
+## Weekmenu & recepten
+
+Tabblad **Weekmenu**: elke week 5 avondmaaltijden uit `recepten.json` (80 budgetrecepten).
+- Elk ingrediënt wordt gekoppeld aan het Colruyt-product dat het minst kost voor de hoeveelheid die je nodig hebt.
+- De keuze van het weekmenu gebeurt bij de eerste run van de week, met wat variatie: goedkope recepten en promo's krijgen voorrang, er is minstens 1 vegetarisch gerecht, hetzelfde soort vlees of vis komt maximaal 2× voor, en de recepten van de vorige 2 weken worden zoveel mogelijk vermeden.
+- Op de site kies je het aantal personen. Met "Ander recept" wissel je een dag, en je kunt een ingrediënt of de hele week op je lijstje zetten (gelijke producten worden samengeteld).
+- Producten "uit de voorraadkast" (olie, boter, bloem, kruiden, look ...) tellen mee in de prijs per portie, maar komen niet op het lijstje.
+
+**Zelf recepten toevoegen of aanpassen:** bewerk `recepten.json` op GitHub. Per ingrediënt:
+`n` naam, `q` hoeveelheid (voor 4 personen), `u` eenheid (`g`, `ml` of `st`),
+`z` zoektermen (alle woorden moeten in de productnaam staan; `*` = woord begint met), `x` woorden om uit te sluiten,
+`c` categorieën, `v: 1` voor voorraadkast. Na het opslaan wordt de site automatisch opnieuw opgebouwd.
+
 ## Later
-- Budgetrecepten gekoppeld aan de goedkoopste producten en de promo's van de week
 - Andere supermarkten (AH, Jumbo, Carrefour, Lidl/Aldi-promo's)
 - Eventueel een eigen scraper voor je eigen Colruyt-winkel
