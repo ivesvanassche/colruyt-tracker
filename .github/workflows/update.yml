@@ -1,0 +1,82 @@
+name: Prijzen bijwerken
+
+on:
+  schedule:
+    - cron: "37 10 * * *"   # dagelijks rond 11u37 Belgische tijd (de open data verschijnt rond 9u)
+  workflow_dispatch:
+    inputs:
+      max_files:
+        description: "Maximum aantal dumps om te verwerken (hoger = sneller inhalen)"
+        default: "40"
+  push:
+    branches: [main]
+    paths: ["index.html", "app.js", "style.css"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+env:
+  PLACE_ID: "605"   # Colruyt-winkel uit de open data (605 of 3294 = Genk)
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # De data staat op een aparte branch "data" met telkens maar één commit,
+      # zodat de repo niet elke dag groter wordt.
+      - name: Vorige data ophalen
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth 1 origin data
+            git --work-tree=. checkout origin/data -- data
+            echo "Bestaande data geladen."
+          else
+            echo "Nog geen data-branch: eerste run."
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Nieuwe prijzen verwerken
+        if: github.event_name != 'push'
+        env:
+          MAX_FILES: ${{ github.event.inputs.max_files || '40' }}
+        run: python scripts/update.py
+
+      - name: Data bewaren op branch "data"
+        if: github.event_name != 'push'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tmp=$(mktemp -d)
+          cp -r data "$tmp/"
+          cd "$tmp"
+          git init -q -b data
+          git add data
+          git commit -q -m "Data tot $(python3 -c 'import json;print(json.load(open("data/state.json"))["last_date"])')"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data
+
+      - name: Site samenstellen
+        run: |
+          mkdir -p _site
+          cp index.html app.js style.css _site/
+          mkdir -p data && cp -r data _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
