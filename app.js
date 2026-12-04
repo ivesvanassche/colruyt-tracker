@@ -465,11 +465,11 @@ function saveBasis() { lsSet("colruyt-basis", basis); }
 
 async function initBasis() {
   basis = lsGet("colruyt-basis", null);
-  if (!basis) {
+  if (!basis || !basis.length) {
     let def = [];
-    try { def = await fetch("basislijst.json?v=3").then(r => r.ok ? r.json() : []); } catch {}
+    try { def = await fetch("basislijst.json?v=" + Date.now()).then(r => r.ok ? r.json() : []); } catch {}
     basis = def.map(x => ({ id: uid(), naam: x.naam, groep: x.groep || "Andere", pid: x.pid || null, sel: false }));
-    saveBasis();
+    if (basis.length) saveBasis();
   }
   const add = () => {
     const naam = $("#basisNew").value.trim(); if (!naam) return;
