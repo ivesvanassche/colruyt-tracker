@@ -1,0 +1,402 @@
+[
+ {
+  "naam": "Appelen",
+  "groep": "Voeding",
+  "pid": "1260662"
+ },
+ {
+  "naam": "Bananen",
+  "groep": "Voeding",
+  "pid": "2205"
+ },
+ {
+  "naam": "Humus",
+  "groep": "Voeding",
+  "pid": "1240831"
+ },
+ {
+  "naam": "Koffie (oplos)",
+  "groep": "Dranken",
+  "pid": "337683"
+ },
+ {
+  "naam": "Melk",
+  "groep": "Dranken",
+  "pid": "580"
+ },
+ {
+  "naam": "Peren",
+  "groep": "Voeding",
+  "pid": "1260123"
+ },
+ {
+  "naam": "Rode druiven",
+  "groep": "Voeding",
+  "pid": "594409"
+ },
+ {
+  "naam": "Schuursponsjes",
+  "groep": "Huishouden",
+  "pid": "64502"
+ },
+ {
+  "naam": "Spaghettikruiden",
+  "groep": "Voeding",
+  "pid": "116"
+ },
+ {
+  "naam": "Tonijnsalade",
+  "groep": "Voeding",
+  "pid": "619294"
+ },
+ {
+  "naam": "Aardappelen",
+  "groep": "Voeding",
+  "pid": "2255"
+ },
+ {
+  "naam": "Allesreiniger",
+  "groep": "Huishouden",
+  "pid": "154373"
+ },
+ {
+  "naam": "Azijn",
+  "groep": "Voeding",
+  "pid": "845"
+ },
+ {
+  "naam": "Bakboter",
+  "groep": "Voeding",
+  "pid": "7"
+ },
+ {
+  "naam": "Bami goreng",
+  "groep": "Voeding",
+  "pid": "415938"
+ },
+ {
+  "naam": "Bolognaisesaus",
+  "groep": "Voeding",
+  "pid": "475445"
+ },
+ {
+  "naam": "Bouillon",
+  "groep": "Voeding",
+  "pid": "19274"
+ },
+ {
+  "naam": "Brood",
+  "groep": "Voeding",
+  "pid": "1053"
+ },
+ {
+  "naam": "Crackers",
+  "groep": "Voeding",
+  "pid": null
+ },
+ {
+  "naam": "Deo",
+  "groep": "Verzorging",
+  "pid": "792768"
+ },
+ {
+  "naam": "Douche-olie",
+  "groep": "Verzorging",
+  "pid": null
+ },
+ {
+  "naam": "Falafel",
+  "groep": "Voeding",
+  "pid": "1294415"
+ },
+ {
+  "naam": "Fruityoghurtjes",
+  "groep": "Voeding",
+  "pid": "476012"
+ },
+ {
+  "naam": "Fruitsap",
+  "groep": "Dranken",
+  "pid": "13978"
+ },
+ {
+  "naam": "Grenadine",
+  "groep": "Dranken",
+  "pid": "451633"
+ },
+ {
+  "naam": "Hamblokjes",
+  "groep": "Voeding",
+  "pid": "574242"
+ },
+ {
+  "naam": "Handzeep",
+  "groep": "Verzorging",
+  "pid": "12035"
+ },
+ {
+  "naam": "Havermout",
+  "groep": "Voeding",
+  "pid": "147714"
+ },
+ {
+  "naam": "Kaas",
+  "groep": "Voeding",
+  "pid": "531343"
+ },
+ {
+  "naam": "Kerstomaten",
+  "groep": "Voeding",
+  "pid": "92371"
+ },
+ {
+  "naam": "Keukenrol",
+  "groep": "Huishouden",
+  "pid": "679368"
+ },
+ {
+  "naam": "Kip",
+  "groep": "Voeding",
+  "pid": "1318861"
+ },
+ {
+  "naam": "Kippenblokjes",
+  "groep": "Voeding",
+  "pid": "1315215"
+ },
+ {
+  "naam": "Kippenkruiden",
+  "groep": "Voeding",
+  "pid": "1320064"
+ },
+ {
+  "naam": "Kippenvleesbrood",
+  "groep": "Voeding",
+  "pid": "607333"
+ },
+ {
+  "naam": "Koffie (gemalen)",
+  "groep": "Dranken",
+  "pid": "1285683"
+ },
+ {
+  "naam": "Koffiebonen",
+  "groep": "Dranken",
+  "pid": null
+ },
+ {
+  "naam": "Komkommer",
+  "groep": "Voeding",
+  "pid": "1038"
+ },
+ {
+  "naam": "Lijnzaad",
+  "groep": "Voeding",
+  "pid": "595284"
+ },
+ {
+  "naam": "Lookbrood",
+  "groep": "Voeding",
+  "pid": "81238"
+ },
+ {
+  "naam": "Maïswafels",
+  "groep": "Voeding",
+  "pid": "55465"
+ },
+ {
+  "naam": "Mandarijnen",
+  "groep": "Voeding",
+  "pid": "1266241"
+ },
+ {
+  "naam": "Margarine",
+  "groep": "Voeding",
+  "pid": "134042"
+ },
+ {
+  "naam": "Melkpoeder (AH)",
+  "groep": "Voeding",
+  "pid": null
+ },
+ {
+  "naam": "Olijfolie",
+  "groep": "Voeding",
+  "pid": "836"
+ },
+ {
+  "naam": "Passata",
+  "groep": "Voeding",
+  "pid": "815"
+ },
+ {
+  "naam": "Pasta",
+  "groep": "Voeding",
+  "pid": "6947"
+ },
+ {
+  "naam": "Peper",
+  "groep": "Voeding",
+  "pid": "220320"
+ },
+ {
+  "naam": "Pizza",
+  "groep": "Voeding",
+  "pid": "696184"
+ },
+ {
+  "naam": "Plantaardige melk",
+  "groep": "Dranken",
+  "pid": "437482"
+ },
+ {
+  "naam": "Platte kaas",
+  "groep": "Voeding",
+  "pid": "1870"
+ },
+ {
+  "naam": "Poetsdoekjes",
+  "groep": "Huishouden",
+  "pid": "1012562"
+ },
+ {
+  "naam": "Rijst",
+  "groep": "Voeding",
+  "pid": "1117808"
+ },
+ {
+  "naam": "Rijstwafels",
+  "groep": "Voeding",
+  "pid": "168"
+ },
+ {
+  "naam": "Ruitenreiniger",
+  "groep": "Huishouden",
+  "pid": "50581"
+ },
+ {
+  "naam": "Scheerschuim",
+  "groep": "Verzorging",
+  "pid": null
+ },
+ {
+  "naam": "Shampoo",
+  "groep": "Verzorging",
+  "pid": "87928"
+ },
+ {
+  "naam": "Soepgroenten",
+  "groep": "Voeding",
+  "pid": "2618"
+ },
+ {
+  "naam": "Ovengroenten",
+  "groep": "Voeding",
+  "pid": null
+ },
+ {
+  "naam": "Spekjes",
+  "groep": "Voeding",
+  "pid": "643690"
+ },
+ {
+  "naam": "Tandenborstel",
+  "groep": "Verzorging",
+  "pid": "1264424"
+ },
+ {
+  "naam": "Tandpasta",
+  "groep": "Verzorging",
+  "pid": "1284980"
+ },
+ {
+  "naam": "Toiletpapier",
+  "groep": "Huishouden",
+  "pid": "1024300"
+ },
+ {
+  "naam": "Tomatenblokjes",
+  "groep": "Voeding",
+  "pid": "1068"
+ },
+ {
+  "naam": "Ui",
+  "groep": "Voeding",
+  "pid": "46516"
+ },
+ {
+  "naam": "Vaatwastabletten",
+  "groep": "Huishouden",
+  "pid": "980890"
+ },
+ {
+  "naam": "Vuilzakken",
+  "groep": "Huishouden",
+  "pid": "361524"
+ },
+ {
+  "naam": "Vuilzakken (wegwerp)",
+  "groep": "Huishouden",
+  "pid": null
+ },
+ {
+  "naam": "Zakjes voor groenafval",
+  "groep": "Huishouden",
+  "pid": "678617"
+ },
+ {
+  "naam": "Blauwe zakken (PMD)",
+  "groep": "Huishouden",
+  "pid": null
+ },
+ {
+  "naam": "Wasmiddel",
+  "groep": "Huishouden",
+  "pid": "1300636"
+ },
+ {
+  "naam": "Wasverzachter",
+  "groep": "Huishouden",
+  "pid": "90940"
+ },
+ {
+  "naam": "WC-reiniger",
+  "groep": "Huishouden",
+  "pid": "11729"
+ },
+ {
+  "naam": "Wokgroenten",
+  "groep": "Voeding",
+  "pid": "457001"
+ },
+ {
+  "naam": "Zalm",
+  "groep": "Voeding",
+  "pid": "114641"
+ },
+ {
+  "naam": "Zakdoekjes",
+  "groep": "Verzorging",
+  "pid": "756406"
+ },
+ {
+  "naam": "Zoetjes",
+  "groep": "Dranken",
+  "pid": "208027"
+ },
+ {
+  "naam": "Zoetstof",
+  "groep": "Dranken",
+  "pid": "114409"
+ },
+ {
+  "naam": "Zoetzure saus",
+  "groep": "Voeding",
+  "pid": "106716"
+ },
+ {
+  "naam": "Zout",
+  "groep": "Voeding",
+  "pid": "616"
+ }
+]

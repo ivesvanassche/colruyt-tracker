@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colruyt-prijzen</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
-<script src="app.js" defer></script>
+<script src="app.js?v=3" defer></script>
 </head>
 <body>
 <header>
@@ -24,6 +24,7 @@
     <button data-tab="promos">Promo's</button>
     <button data-tab="nieuw">Nieuw</button>
     <button data-tab="evolutie">Evolutie</button>
+    <button data-tab="basis">Basislijst</button>
     <button data-tab="lijst">Lijstje <span id="listCount" class="pill">0</span></button>
   </nav>
 </header>
@@ -62,9 +63,14 @@
         <select id="persons"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
       </label>
       <button id="menuToList" class="ghost">Hele week op lijstje</button>
+      <button id="menuChoose" class="primary">Kies dit als weekmenu</button>
     </div>
     <p id="menuSummary" class="summary"></p>
     <div id="menuDays" class="cards"></div>
+    <div id="historyBox" class="hidden">
+      <h3>Mijn gekozen weekmenu's</h3>
+      <div id="historyList" class="list"></div>
+    </div>
     <h3>Alle recepten <span class="muted small">(goedkoopste eerst, prijzen van vandaag)</span></h3>
     <div class="seg" id="eiwitFilter">
       <button data-e="" class="active">Alles</button><button data-e="vega">Vegetarisch</button><button data-e="vis">Vis</button>
@@ -105,6 +111,29 @@
     <div id="catChips" class="chips"></div>
   </section>
 
+  <section id="tab-basis" class="tab">
+    <p class="summary">Je vaste producten. Vink aan wat je deze week nodig hebt en zet het in één klik op je lijstje.</p>
+    <div class="toolbar">
+      <input id="basisNew" type="search" placeholder="Product toevoegen, bv. Koffiefilters" autocomplete="off">
+      <select id="basisGroep"><option>Voeding</option><option>Dranken</option><option>Huishouden</option><option>Verzorging</option><option>Andere</option></select>
+      <button id="basisAdd" class="ghost">Toevoegen</button>
+    </div>
+    <div class="toolbar sticky">
+      <b id="basisCount">0 aangevinkt</b>
+      <span id="basisPromo" class="muted small"></span>
+      <span class="spacer"></span>
+      <button id="basisToList" class="primary">Aangevinkte op lijstje</button>
+      <button id="basisClear" class="ghost">Vinkjes wissen</button>
+      <button id="basisMore" class="ghost" title="Back-up">⋯</button>
+    </div>
+    <div id="basisMoreBox" class="toolbar hidden small">
+      <button id="basisExport" class="ghost">Back-up downloaden</button>
+      <label class="ghost filebtn">Back-up terugzetten<input id="basisImport" type="file" accept=".json" hidden></label>
+      <button id="basisReset" class="ghost danger">Basislijst herstellen naar standaard</button>
+    </div>
+    <div id="basisList"></div>
+  </section>
+
   <section id="tab-lijst" class="tab">
     <div class="toolbar">
       <label class="inline"><input type="checkbox" id="walkSort" checked> Sorteren volgens looproute in de winkel</label>
@@ -127,6 +156,14 @@
 <dialog id="recipeDlg">
   <form method="dialog"><button class="close" aria-label="Sluiten">×</button></form>
   <div id="recipeBody"></div>
+</dialog>
+
+<dialog id="linkDlg">
+  <form method="dialog"><button class="close" aria-label="Sluiten">×</button></form>
+  <h2 id="linkTitle" style="margin:0 30px 10px 0">Product koppelen</h2>
+  <input id="linkQ" type="search" style="width:100%" autocomplete="off">
+  <div class="toolbar" style="margin:8px 0"><button id="linkNone" class="ghost">Geen product koppelen (alleen naam)</button></div>
+  <div id="linkResults" class="list compact"></div>
 </dialog>
 
 <footer>

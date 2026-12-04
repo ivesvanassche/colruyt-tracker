@@ -45,6 +45,7 @@ async function init() {
   document.addEventListener("click", onGlobalClick);
 
   initMenu();
+  await initBasis();
   updateListCount();
   runSearch();
   renderMovers("maand");
@@ -61,6 +62,7 @@ function showTab(t) {
   if (t === "evolutie") renderIndex();
   if (t === "lijst") renderList();
   if (t === "menu") renderMenu();
+  if (t === "basis") renderBasis();
 }
 
 // ---------- rij-weergave ----------
@@ -107,7 +109,8 @@ function onGlobalClick(e) {
   const q = e.target.closest("[data-qty]");
   if (q) {
     const id = q.dataset.id, d = Number(q.dataset.qty), cur = list[id];
-    if (cur && typeof cur === "object") { cur.g = Math.max(0, cur.g + d * 100); if (!cur.g) delete list[id]; }
+    if (cur && typeof cur === "object" && "t" in cur) { cur.n = Math.max(0, (cur.n || 1) + d); if (!cur.n) delete list[id]; }
+    else if (cur && typeof cur === "object") { cur.g = Math.max(0, cur.g + d * 100); if (!cur.g) delete list[id]; }
     else { list[id] = Math.max(0, (cur || 0) + d); if (!list[id]) delete list[id]; }
     saveList(); renderList(); return;
   }
@@ -272,9 +275,10 @@ function listProducts() {
   else ps.sort((a, b) => (a.cat || "").localeCompare(b.cat || "") || (a.n || "").localeCompare(b.n || ""));
   return ps;
 }
+function textItems() { return Object.entries(list).filter(([k]) => k.startsWith("t:")).map(([k, v]) => ({ k, t: v.t, n: v.n || 1 })).sort((a, b) => a.t.localeCompare(b.t)); }
 function renderList() {
-  const ps = listProducts();
-  if (!ps.length) { $("#listItems").innerHTML = `<p class="muted">Je lijstje is leeg. Gebruik de <b>+</b> naast een product om het toe te voegen.</p>`; $("#listTotal").textContent = ""; return; }
+  const ps = listProducts(), tx = textItems();
+  if (!ps.length && !tx.length) { $("#listItems").innerHTML = `<p class="muted">Je lijstje is leeg. Gebruik de <b>+</b> naast een product om het toe te voegen.</p>`; $("#listTotal").textContent = ""; return; }
   let total = 0;
   $("#listItems").innerHTML = ps.map(p => {
     const v = list[p.id], sub = listSub(p, v); total += sub;
@@ -285,11 +289,14 @@ function renderList() {
       <div class="price">${eur(sub)}</div>
       <div class="qty"><button data-qty="-1" data-id="${p.id}">−</button><b>${lbl}</b><button data-qty="1" data-id="${p.id}">+</button></div></div>`;
   }).join("");
-  $("#listTotal").textContent = `Totaal (basisprijzen): ${eur(total)}`;
+  $("#listItems").insertAdjacentHTML("afterbegin", tx.map(x => `<div class="row textitem"><div class="noimg">✎</div>
+      <div><div class="name">${esc(x.t)}</div><div class="sub">geen Colruyt-product gekoppeld</div></div><div class="price">–</div>
+      <div class="qty"><button data-qty="-1" data-id="${esc(x.k)}">−</button><b>${x.n}</b><button data-qty="1" data-id="${esc(x.k)}">+</button></div></div>`).join(""));
+  $("#listTotal").textContent = `Totaal (basisprijzen): ${eur(total)}${tx.length ? " + " + tx.length + " product(en) zonder prijs" : ""}`;
 }
 function listSub(p, v) { return typeof v === "object" ? (p.p || 0) * v.g / 1000 : (p.p || 0) * v; }
 async function copyList() {
-  const txt = listProducts().map(p => { const v = list[p.id]; return `${typeof v === "object" ? "± " + v.g + " g" : v + "×"} ${p.n}${p.c ? " (" + p.c + ")" : ""} - ${eur(listSub(p, v))}`; }).join("\n");
+  const txt = textItems().map(x => `${x.n}× ${x.t}`).concat(listProducts().map(p => { const v = list[p.id]; return `${typeof v === "object" ? "± " + v.g + " g" : v + "×"} ${p.n}${p.c ? " (" + p.c + ")" : ""} - ${eur(listSub(p, v))}`; })).join("\n");
   try { await navigator.clipboard.writeText(txt); $("#copyList").textContent = "Gekopieerd ✓"; setTimeout(() => $("#copyList").textContent = "Kopieer als tekst", 1500); }
   catch { prompt("Kopieer je lijstje:", txt); }
 }
@@ -310,6 +317,7 @@ function initMenu() {
   $("#persons").value = String(lsGet("colruyt-personen", 2));
   $("#persons").onchange = () => { lsSet("colruyt-personen", persons()); renderMenu(); };
   $("#menuToList").onclick = () => addToList(currentMenu());
+  $("#menuChoose").onclick = chooseMenu;
   document.querySelectorAll("#eiwitFilter button").forEach(b => b.onclick = () => {
     document.querySelectorAll("#eiwitFilter button").forEach(x => x.classList.toggle("active", x === b));
     eiwitFilter = b.dataset.e; renderAllRecipes();
@@ -380,7 +388,7 @@ function renderMenu() {
   const n = persons(), ids = currentMenu();
   const [y, w] = R.week.split("-W");
   if (ids.length < 5) { $("#menuSummary").textContent = "Nog geen weekmenu: er zijn te weinig recepten waarvoor alle ingrediënten gevonden werden."; $("#menuDays").innerHTML = ""; renderAllRecipes(); return; }
-  $("#menuTitle").textContent = `Weekmenu week ${Number(w)}`;
+  $("#menuTitle").textContent = `Weekmenu ${weekLabel(R.week)}`;
   $("#menuDays").innerHTML = ids.map((id, i) => {
     const r = recipeById(id), c = recipeCost(r, n);
     return `<div class="card">
@@ -396,6 +404,7 @@ function renderMenu() {
   $("#menuSummary").innerHTML = `5 avondmaaltijden voor ${n} ${n === 1 ? "persoon" : "personen"}: <b>${eur(portions / (5 * n))}</b> per portie gemiddeld.
     Boodschappen voor de hele week: ongeveer <b>${eur(weekCart)}</b> (hele verpakkingen, zonder voorraadkast zoals olie en kruiden).`;
   document.querySelectorAll("[data-swap]").forEach(b => b.onclick = () => swapDay(Number(b.dataset.swap)));
+  renderHistory();
   renderAllRecipes();
 }
 function swapDay(i) {
@@ -410,7 +419,7 @@ function swapDay(i) {
 function renderAllRecipes() {
   const n = persons(), inMenu = new Set(currentMenu());
   const rs = R.recepten.filter(r => !eiwitFilter || r.eiwit === eiwitFilter)
-    .map(r => [r, recipeCost(r, n)]).sort((a, b) => a[1].pp - b[1].pp);
+    .map(r => [r, recipeCost(r, n)]).sort((a, b) => (a[0].mist.length > 0) - (b[0].mist.length > 0) || a[1].pp - b[1].pp);
   $("#allRecipes").innerHTML = rs.map(([r, c]) => `<div class="row rrow" data-recipe="${r.id}">
       <div><div class="name">${esc(r.naam)}${inMenu.has(r.id) ? ' <span class="b">in weekmenu</span>' : ""}</div>
       <div class="sub">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · ${c.promo} ingrediënt(en) in promo` : ""}${r.mist.length ? ` · ontbreekt: ${esc(r.mist.join(", "))}` : ""}</div></div>
@@ -446,6 +455,191 @@ function openRecipe(id) {
   const sel = $("#rDay");
   if (sel) sel.onchange = () => { if (sel.value === "") return; const m = currentMenu().slice(); m[Number(sel.value)] = r.id; setMenu(m); $("#recipeDlg").close(); };
   $("#recipeDlg").showModal();
+}
+
+// ---------- basislijst ----------
+const GROEPEN = ["Voeding", "Dranken", "Huishouden", "Verzorging", "Andere"];
+let basis = [];
+const uid = () => Math.random().toString(36).slice(2, 10);
+function saveBasis() { lsSet("colruyt-basis", basis); }
+
+async function initBasis() {
+  basis = lsGet("colruyt-basis", null);
+  if (!basis) {
+    let def = [];
+    try { def = await fetch("basislijst.json?v=3").then(r => r.ok ? r.json() : []); } catch {}
+    basis = def.map(x => ({ id: uid(), naam: x.naam, groep: x.groep || "Andere", pid: x.pid || null, sel: false }));
+    saveBasis();
+  }
+  const add = () => {
+    const naam = $("#basisNew").value.trim(); if (!naam) return;
+    basis.push({ id: uid(), naam, groep: $("#basisGroep").value, pid: null, sel: true });
+    saveBasis(); $("#basisNew").value = ""; renderBasis();
+    openLink(basis[basis.length - 1].id);
+  };
+  $("#basisAdd").onclick = add;
+  $("#basisNew").addEventListener("keydown", e => { if (e.key === "Enter") add(); });
+  $("#basisToList").onclick = basisToList;
+  $("#basisClear").onclick = () => { basis.forEach(b => b.sel = false); saveBasis(); renderBasis(); };
+  $("#basisMore").onclick = () => $("#basisMoreBox").classList.toggle("hidden");
+  $("#basisExport").onclick = exportBackup;
+  $("#basisImport").onchange = importBackup;
+  $("#basisReset").onclick = async () => {
+    if (!confirm("Je basislijst vervangen door de standaardlijst? Je eigen aanpassingen gaan verloren.")) return;
+    localStorage.removeItem("colruyt-basis"); await initBasis(); renderBasis();
+  };
+  $("#basisList").addEventListener("click", onBasisClick);
+  $("#basisList").addEventListener("change", (e) => {
+    const cb = e.target.closest("[data-sel]"); if (!cb) return;
+    const b = basis.find(x => x.id === cb.dataset.sel); b.sel = cb.checked; saveBasis(); renderBasis();
+  });
+  $("#linkQ").addEventListener("input", renderLinkResults);
+  $("#linkNone").onclick = () => { setLink(null); };
+}
+
+function renderBasis() {
+  const promoNames = [];
+  const html = GROEPEN.map(g => {
+    const items = basis.filter(b => (GROEPEN.includes(b.groep) ? b.groep : "Andere") === g).sort((a, b) => a.naam.localeCompare(b.naam));
+    if (!items.length) return "";
+    return `<h3>${g} <span class="muted small">(${items.length})</span></h3>` + items.map(b => {
+      const p = b.pid && P[b.pid];
+      const gone = p && p.ls !== latest;
+      if (p && p.pr && !gone) promoNames.push(b.naam);
+      const prod = !b.pid ? `<a data-link="${b.id}">product koppelen</a>`
+        : !p ? `product niet gevonden · <a data-link="${b.id}">opnieuw koppelen</a>`
+        : `<a data-detail="${b.pid}">${esc(p.n)}</a>${gone ? " · niet meer beschikbaar" : ""}${p.pr && !gone ? ' <span class="b promo">promo</span>' : ""}${p.red ? ' <span class="b red">rode prijs</span>' : ""}`;
+      return `<div class="brow${b.sel ? " on" : ""}">
+        <input type="checkbox" data-sel="${b.id}" ${b.sel ? "checked" : ""} aria-label="${esc(b.naam)} deze week">
+        <div><div class="bname">${esc(b.naam)}</div><div class="bprod">${prod}</div></div>
+        <div class="bprice">${p && p.p ? eur(p.p) : ""}</div>
+        <div class="bacts"><button data-link="${b.id}" title="Ander product kiezen">🔗</button><button data-ren="${b.id}" title="Naam wijzigen">✎</button><button data-del="${b.id}" title="Verwijderen">🗑</button></div>
+      </div>`;
+    }).join("");
+  }).join("");
+  $("#basisList").innerHTML = html || `<p class="muted">Je basislijst is leeg. Voeg hierboven producten toe.</p>`;
+  const n = basis.filter(b => b.sel).length;
+  $("#basisCount").textContent = `${n} aangevinkt`;
+  $("#basisToList").disabled = !n;
+  $("#basisPromo").textContent = promoNames.length ? `Nu in promo: ${promoNames.join(", ")}` : "";
+}
+function onBasisClick(e) {
+  const l = e.target.closest("[data-link]"); if (l) return openLink(l.dataset.link);
+  const d = e.target.closest("[data-detail]"); if (d) return openDetail(d.dataset.detail);
+  const r = e.target.closest("[data-ren]");
+  if (r) { const b = basis.find(x => x.id === r.dataset.ren); const n = prompt("Nieuwe naam:", b.naam); if (n && n.trim()) { b.naam = n.trim(); const g = prompt(`Groep (${GROEPEN.join(", ")}):`, b.groep); if (g && GROEPEN.includes(g.trim())) b.groep = g.trim(); saveBasis(); renderBasis(); } return; }
+  const x = e.target.closest("[data-del]");
+  if (x) { const b = basis.find(y => y.id === x.dataset.del); if (confirm(`"${b.naam}" van je basislijst verwijderen?`)) { basis = basis.filter(y => y !== b); saveBasis(); renderBasis(); } }
+}
+function basisToList() {
+  let n = 0;
+  for (const b of basis.filter(b => b.sel)) {
+    const p = b.pid && P[b.pid];
+    if (p && p.ls === latest) {
+      const cur = list[b.pid];
+      if (cur && typeof cur === "object") cur.g += 500; else list[b.pid] = (cur || 0) + 1;
+    } else {
+      const k = "t:" + b.naam; list[k] = { t: b.naam, n: ((list[k] && list[k].n) || 0) + 1 };
+    }
+    n++;
+  }
+  saveList();
+  alertSoft(`${n} producten op je lijstje gezet.`);
+}
+
+// koppelen aan een Colruyt-product
+let linkId = null;
+function openLink(id) {
+  linkId = id; const b = basis.find(x => x.id === id);
+  $("#linkTitle").textContent = `Product voor "${b.naam}"`;
+  $("#linkQ").value = b.naam.replace(/\(.*?\)/g, "").trim();
+  renderLinkResults();
+  $("#linkDlg").showModal();
+  $("#linkQ").focus();
+}
+function renderLinkResults() {
+  const terms = norm($("#linkQ").value).split(/\s+/).filter(Boolean);
+  let res = [];
+  if (terms.length) for (const [id, text] of searchIndex) {
+    const p = P[id];
+    if (p.ls !== latest || !p.p) continue;
+    if (terms.every(t => text.includes(t))) res.push(p);
+  }
+  res.sort((a, b) => (a.up || 999) - (b.up || 999) || a.p - b.p);
+  $("#linkResults").innerHTML = res.slice(0, 60).map(p => `<div class="row" data-pick="${p.id}">${img(p)}
+    <div><div class="name">${esc(p.n)}</div><div class="sub">${esc(p.cat)}${p.up ? " · " + unitPrice(p) : ""}${p.pr ? ' · <span class="b promo">promo</span>' : ""}</div></div>
+    <div class="price">${eur(p.p)}</div></div>`).join("") || `<p class="muted">Geen producten gevonden. Probeer een ander woord.</p>`;
+  $("#linkResults").querySelectorAll("[data-pick]").forEach(r => r.onclick = (e) => { e.stopPropagation(); setLink(r.dataset.pick); });
+}
+function setLink(pid) {
+  const b = basis.find(x => x.id === linkId); if (b) { b.pid = pid; saveBasis(); }
+  $("#linkDlg").close(); renderBasis();
+}
+
+// ---------- weekmenu kiezen & historie ----------
+function weekLabel(week) {
+  const [y, w] = week.split("-W").map(Number);
+  const jan4 = new Date(Date.UTC(y, 0, 4)), mon = new Date(jan4);
+  mon.setUTCDate(jan4.getUTCDate() - ((jan4.getUTCDay() + 6) % 7) + (w - 1) * 7);
+  const fri = new Date(mon); fri.setUTCDate(mon.getUTCDate() + 4);
+  const f = (d) => d.toLocaleDateString("nl-BE", { day: "numeric", month: "short", timeZone: "UTC" });
+  return `week ${w} · ${f(mon)} – ${f(fri)} ${y}`;
+}
+const history_ = () => lsGet("colruyt-historie", []);
+function chooseMenu() {
+  const n = persons(), ids = currentMenu();
+  const agg = aggregate(ids, n), kar = agg.reduce((s, x) => s + x.c.cart, 0);
+  const pp = ids.reduce((s, id) => s + recipeCost(recipeById(id), n).used, 0) / (5 * n);
+  const h = history_().filter(x => x.week !== R.week);
+  h.push({ week: R.week, ids, personen: n, pp: Math.round(pp * 100) / 100, kar: Math.round(kar * 100) / 100, gekozen: new Date().toISOString().slice(0, 10) });
+  h.sort((a, b) => b.week.localeCompare(a.week));
+  lsSet("colruyt-historie", h);
+  alertSoft("Weekmenu opgeslagen in je historie.");
+  renderMenu();
+}
+function renderHistory() {
+  const h = history_(), cur = currentMenu();
+  const mine = h.find(x => x.week === R.week);
+  const same = mine && mine.ids.join() === cur.join();
+  const btn = $("#menuChoose");
+  btn.textContent = same ? "✓ Gekozen weekmenu" : mine ? "Wijzigingen opslaan" : "Kies dit als weekmenu";
+  btn.classList.toggle("done", !!same);
+  $("#historyBox").classList.toggle("hidden", !h.length);
+  $("#historyList").innerHTML = h.map(x => `<div class="hist">
+    <div class="hhead"><b>${weekLabel(x.week)}</b><span class="muted small">${x.personen} pers. · ${eur(x.pp)}/portie · ± ${eur(x.kar)}</span>
+      <span class="spacer"></span>
+      ${x.week === R.week ? '<span class="b">deze week</span>' : `<button class="ghost small" data-reuse="${x.week}">Opnieuw gebruiken</button>`}
+      <button class="ghost small" data-hdel="${x.week}" title="Uit historie verwijderen">🗑</button></div>
+    <div class="hchips">${x.ids.map((id, i) => { const r = recipeById(id); return `<span class="chip" data-recipe="${id}">${DAYS[i].slice(0, 2)}: ${esc(r ? r.naam : id)}</span>`; }).join("")}</div>
+  </div>`).join("");
+  $("#historyList").querySelectorAll("[data-reuse]").forEach(b => b.onclick = () => {
+    const x = history_().find(y => y.week === b.dataset.reuse); setMenu(x.ids.filter(recipeById)); window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  $("#historyList").querySelectorAll("[data-hdel]").forEach(b => b.onclick = () => {
+    if (!confirm("Dit weekmenu uit je historie verwijderen?")) return;
+    lsSet("colruyt-historie", history_().filter(y => y.week !== b.dataset.hdel)); renderMenu();
+  });
+}
+
+// ---------- back-up (basislijst, historie, lijstje) ----------
+function exportBackup() {
+  const data = { versie: 1, datum: new Date().toISOString(), basislijst: basis, historie: history_(), lijstje: list, personen: persons() };
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }));
+  a.download = `colruyt-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+}
+async function importBackup(e) {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    if (!confirm("Je huidige basislijst, historie en lijstje vervangen door deze back-up?")) return;
+    if (d.basislijst) { basis = d.basislijst; saveBasis(); }
+    if (d.historie) lsSet("colruyt-historie", d.historie);
+    if (d.lijstje) { list = d.lijstje; saveList(); }
+    renderBasis(); alertSoft("Back-up teruggezet.");
+  } catch { alert("Dit is geen geldig back-upbestand."); }
+  e.target.value = "";
 }
 
 init().catch(err => { $("#meta").textContent = "Kon de data niet laden: " + err.message; console.error(err); });
