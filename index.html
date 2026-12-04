@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colruyt-prijzen</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
-<script src="app.js?v=4" defer></script>
+<script src="app.js?v=5" defer></script>
 </head>
 <body>
 <header>
@@ -20,6 +20,7 @@
   <nav id="tabs">
     <button data-tab="zoeken" class="active">Zoeken</button>
     <button data-tab="menu">Weekmenu</button>
+    <button data-tab="diepvries">Diepvries</button>
     <button data-tab="movers">Stijgers &amp; dalers</button>
     <button data-tab="promos">Promo's</button>
     <button data-tab="nieuw">Nieuw</button>
@@ -77,6 +78,18 @@
       <button data-e="kip">Kip</button><button data-e="gehakt">Gehakt</button><button data-e="varken">Varken</button>
     </div>
     <div id="allRecipes" class="list" style="margin-top:10px"></div>
+  </section>
+
+  <section id="tab-diepvries" class="tab">
+    <p class="summary">Wat haal je uit de diepvries (of heb je nog liggen)? Je krijgt recepten die het gebruiken, met wat je nog moet kopen.</p>
+    <div class="toolbar">
+      <input id="dvQ" type="search" placeholder="bv. gehakt, of: kip, broccoli" autocomplete="off">
+      <label class="inline">Personen <select id="dvPersons"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <button id="dvGo" class="primary">Zoek recepten</button>
+    </div>
+    <div id="dvChips" class="chips"></div>
+    <p id="dvSummary" class="summary" style="margin-top:14px"></p>
+    <div id="dvResults" class="list"></div>
   </section>
 
   <section id="tab-movers" class="tab">

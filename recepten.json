@@ -2333,13 +2333,15 @@
    "personen": 4,
    "ing": [
     {
-     "n": "Kippenbouten",
+     "n": "Kippenbouten of -billen",
      "q": 1200,
      "u": "g",
      "z": [
       "hele kippenbouten",
       "kippenbouten",
-      "kippenbout"
+      "kippenbout",
+      "verse kippenbil",
+      "kippenbil"
      ],
      "c": [
       "Diepvries",
@@ -12087,6 +12089,257 @@
     "Leg de (ontdooide) zalm en de broccoliroosjes erbij, besprenkel met olie, peper en zout.",
     "Bak nog 15 minuten tot de zalm gaar is.",
     "Serveer met een partje citroen."
+   ]
+  },
+  {
+   "id": "couscous-kippenmerguez",
+   "naam": "Couscous met kippenmerguez, kikkererwten en groenten",
+   "tijd": 30,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kippenmerguez",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "kipmerguez",
+      "kippenmerguez",
+      "merguez kip",
+      "merguez"
+     ],
+     "x": [
+      "lam"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Bereidingen",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Couscous",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "couscous"
+     ],
+     "x": [
+      "groenten",
+      "wokgroenten",
+      "volkoren",
+      "builtje"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Courgette",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "courgetten",
+      "courgette"
+     ],
+     "x": [
+      "ronde",
+      "gele",
+      "schijfjes",
+      "bio",
+      "olvarit",
+      "kip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Paprika",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "rode paprika",
+      "paprika mix",
+      "paprika"
+     ],
+     "x": [
+      "chips",
+      "gegrilde",
+      "reepjes",
+      "poeder",
+      "saus",
+      "kruiden",
+      "gevuld*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kikkererwten (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "kikkererwten blik",
+      "kikkererwten"
+     ],
+     "x": [
+      "oro",
+      "1kg",
+      "500g"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (kip)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon kip"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de merguez ontdooien (liefst de avond voordien in de koelkast). Snijd courgette, paprika en ui in blokjes en laat de kikkererwten uitlekken.",
+    "Bak de merguez zonder extra vet 8 à 10 minuten rondom bruin en gaar. Haal ze uit de pan en snijd in stukken.",
+    "Bak ui, paprika en courgette 5 minuten in het merguezvet. Voeg look, komijn en paprikapoeder toe en bak 1 minuut mee.",
+    "Voeg tomatenblokjes en kikkererwten toe en laat 8 minuten pruttelen. Doe de merguez terug in de pan en proef (merguez is vaak al pittig en zout).",
+    "Los het bouillonblokje op in 360 ml kokend water, giet over de couscous, dek af en laat 5 minuten staan. Maak los met een vork en serveer met de merguez erover."
    ]
   }
  ]
