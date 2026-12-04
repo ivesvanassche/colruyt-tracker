@@ -153,7 +153,10 @@ def list_remote_keys(place_id):
         if token:
             params["continuation-token"] = token
         xml = http_get(BUCKET_URL + "?" + urllib.parse.urlencode(params))
-        root = ET.fromstring(xml)
+        try:
+            root = ET.fromstring(xml)
+        except ET.ParseError:
+            sys.exit("Onverwacht antwoord van de dataserver (geen XML):\n" + xml[:800].decode("utf-8", "replace"))
         # namespace kan ontbreken; probeer beide
         found = root.findall("s3:Contents/s3:Key", ns) or root.findall("Contents/Key")
         keys += [k.text for k in found if k.text and k.text.endswith(".json")]
@@ -237,7 +240,7 @@ def parse_product(p):
         "b": (g(p, "brand", "Brand", default="") or "").strip(),
         "c": (g(p, "content", "Content", default="") or "").strip(),
         "cat": (g(p, "topCategoryName", "TopCategoryName", default="Overige") or "Overige").strip(),
-        "img": g(p, "thumbNail", "squareImage", "ThumbNail", default=""),
+        "img": "" if "noPic" in str(g(p, "thumbNail", default="")) else g(p, "thumbNail", "squareImage", "ThumbNail", default=""),
         "p": r2(basic),
         "up": r2(to_float(g(price, "measurementUnitPrice", "MeasurementUnitPrice"))),
         "u": g(price, "measurementUnit", "MeasurementUnit", default=""),
@@ -403,6 +406,164 @@ def compute_stats(products, history, dates, latest):
 
 
 # --------------------------------------------------------------------------
+# Recepten & weekmenu
+# --------------------------------------------------------------------------
+
+import random
+import re
+import unicodedata
+
+NON_FOOD = ("Huisdieren", "Baby", "Lichaamsverzorging", "Niet-voeding", "Onderhoud", "Gezondheid", "Wijn")
+SIZE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(kg|g|ml|cl|l|st)\b")
+MULTI_RE = re.compile(r"(\d+)\s*x\s*±?\s*(\d+(?:[.,]\d+)?)\s*(kg|g|ml|cl|l|st)\b")
+TO_BASE = {"kg": ("m", 1000), "g": ("m", 1), "l": ("m", 1000), "cl": ("m", 10), "ml": ("m", 1), "st": ("st", 1)}
+
+
+def norm_txt(s):
+    return unicodedata.normalize("NFD", (s or "").lower()).encode("ascii", "ignore").decode()
+
+
+def tokens(s):
+    return re.findall(r"[a-z0-9]+", norm_txt(s))
+
+
+def term_hit(term, toks):
+    if term.endswith("*"):
+        t = term[:-1]
+        return any(x.startswith(t) for x in toks)
+    return term in toks
+
+
+def product_size(p):
+    """('pack', grootte in g/ml of st, dim) | ('perkg', 1000, 'm') | ('perst', 1, 'st') | None"""
+    c = norm_txt(p.get("c", ""))
+    price, up, u = p.get("p"), p.get("up"), (p.get("u") or "").upper()
+    if "±" in (p.get("c") or ""):
+        return ("perkg", 1000, "m")
+    for txt in (c, norm_txt(p.get("n", ""))):
+        if not txt:
+            continue
+        m = MULTI_RE.search(txt)
+        if m:
+            dim, f = TO_BASE[m.group(3)]
+            return ("pack", int(m.group(1)) * float(m.group(2).replace(",", ".")) * f, dim)
+        ms = SIZE_RE.findall(txt)
+        if ms:
+            num, unit = ms[-1] if txt is not c else ms[0]
+            dim, f = TO_BASE[unit]
+            val = float(num.replace(",", ".")) * f
+            if val > 0:
+                return ("pack", val, dim)
+    if not c and u in ("K", "L") and up and price and abs(price - up) < 0.011:
+        return ("perkg", 1000, "m")
+    if not c and u == "S":
+        return ("perst", 1, "st")
+    return None
+
+
+def ingredient_cost(kind, size, price, need):
+    if kind == "pack":
+        packs = max(1, math.ceil(need / size - 1e-9))
+        return packs, packs * price, need / size * price
+    if kind == "perkg":
+        c = need / 1000 * price
+        return None, c, c
+    packs = max(1, math.ceil(need - 1e-9))
+    return packs, packs * price, need * price
+
+
+def match_ingredient(ing, current):
+    need, unit = ing["q"], ing["u"]
+    want_dim = "st" if unit == "st" else "m"
+    cats = ing.get("c")
+    excl = [norm_txt(x) for x in ing.get("x", [])]
+    cands = {}
+    for q in ing.get("z", []):
+        terms = norm_txt(q).split()
+        for pid, p, toks in current:
+            if pid in cands:
+                continue
+            if cats and not any(p["cat"].startswith(c) for c in cats):
+                continue
+            if not cats and p["cat"].startswith(NON_FOOD):
+                continue
+            if not all(term_hit(t, toks) for t in terms):
+                continue
+            if any(term_hit(x, toks) for x in excl):
+                continue
+            sz = product_size(p)
+            if not sz or sz[2] != want_dim:
+                continue
+            packs, cart, used = ingredient_cost(sz[0], sz[1], p["p"], need)
+            cands[pid] = (cart, used, sz)
+    if not cands:
+        return None
+    key = (lambda kv: (kv[1][1], kv[1][0])) if ing.get("v") else (lambda kv: (kv[1][0], kv[1][1]))
+    ranked = sorted(cands.items(), key=key)
+    return ranked
+
+
+def compute_recipes(products, latest, today):
+    src = load_json(ROOT / "recepten.json", None)
+    if not src:
+        return None
+    current = [(pid, p, tokens(p.get("n", ""))) for pid, p in products.items()
+               if p.get("ls") == latest and p.get("p")]
+    out = []
+    for r in src["recepten"]:
+        base = r.get("personen", 4)
+        ings, cpp, cart, promos, missing = [], 0.0, 0.0, 0, []
+        for ing in r["ing"]:
+            e = {"n": ing["n"], "q": ing["q"], "u": ing["u"]}
+            if ing.get("v"):
+                e["v"] = 1
+            ranked = match_ingredient(ing, current) if ing.get("z") else None
+            if ranked:
+                pid, (c_cart, c_used, sz) = ranked[0]
+                e.update(pid=pid, k=sz[0], s=round(sz[1], 2), alt=[k for k, _ in ranked[1:4]])
+                cpp += c_used
+                if not ing.get("v"):
+                    cart += c_cart
+                    promos += products[pid].get("pr", 0)
+            elif not ing.get("v"):
+                missing.append(ing["n"])
+            ings.append(e)
+        out.append({"id": r["id"], "naam": r["naam"], "tijd": r.get("tijd"), "eiwit": r.get("eiwit"),
+                    "personen": base, "ing": ings, "stappen": r.get("stappen", []),
+                    "cpp": round(cpp / base, 2), "kar": round(cart, 2), "promo": promos, "mist": missing})
+
+    # ---- weekmenu: 5 recepten, wisselend per week ----
+    y, w, _ = today.isocalendar()
+    week = f"{y}-W{w:02d}"
+    menus = load_json(DATA / "menus.json", {})
+    if week not in menus:
+        recent = {rid for k in sorted(menus)[-2:] for rid in menus[k]}
+        rnd = random.Random(week)
+        pool = [r for r in out if not r["mist"]]
+        def score(r):
+            return r["cpp"] * rnd.uniform(0.8, 1.25) * (1 - 0.08 * min(r["promo"], 3))
+        ranked = sorted(pool, key=score)
+        fresh = [r for r in ranked if r["id"] not in recent] or ranked
+        menu, per_eiwit = [], {}
+        vega = next((r for r in fresh if r["eiwit"] == "vega"), None)
+        if vega:
+            menu.append(vega); per_eiwit["vega"] = 1
+        for r in fresh + ranked:
+            if len(menu) == 5:
+                break
+            if r in menu or per_eiwit.get(r["eiwit"], 0) >= 2:
+                continue
+            menu.append(r); per_eiwit[r["eiwit"]] = per_eiwit.get(r["eiwit"], 0) + 1
+        chosen = [r["id"] for r in sorted(menu, key=lambda r: rnd.random())]
+        if len(chosen) < 5:  # te weinig bruikbare recepten: niets vastleggen
+            return {"latest": latest, "week": week, "menu": chosen, "recepten": out}
+        menus[week] = chosen
+        menus = {k: menus[k] for k in sorted(menus)[-12:]}
+        save_json(DATA / "menus.json", menus, pretty=True)
+    return {"latest": latest, "week": week, "menu": menus[week], "recepten": out}
+
+
+# --------------------------------------------------------------------------
 # Main
 # --------------------------------------------------------------------------
 
@@ -427,6 +588,8 @@ def main():
     log(f"Winkel {args.place_id} | laatst verwerkt: {state.get('last_date', '-')}")
     all_keys = list_local_keys(args.source_dir) if args.source_dir else list_remote_keys(args.place_id)
     log(f"{len(all_keys)} dumps beschikbaar")
+    if not all_keys:
+        sys.exit(f"FOUT: geen dumps gevonden voor winkel {args.place_id}.")
     todo = select_keys(all_keys, state.get("last_date"), today)
     log(f"{len(todo)} te verwerken, deze run max {args.max_files}")
     todo = todo[: args.max_files]
@@ -449,14 +612,16 @@ def main():
             time.sleep(2)  # vriendelijk blijven voor de server
 
     if not dates:
-        log("Nog geen data verwerkt.")
-        return
+        sys.exit("FOUT: geen enkele dump kon verwerkt worden (zie de meldingen hierboven).")
     latest = dates[-1]
     stats = compute_stats(products, history, dates, latest)
     state["remaining"] = max(0, len(select_keys(all_keys, state.get("last_date"), today)))
     save_json(DATA / "products.json", {"latest": latest, "products": products})
     save_history(history)
     save_json(DATA / "stats.json", stats)
+    rec = compute_recipes(products, latest, today)
+    if rec:
+        save_json(DATA / "recipes.json", rec)
     save_json(DATA / "state.json", state, pretty=True)
     log(f"Klaar: {stats['count']} producten op {latest}; nog {state['remaining']} dumps in te halen.")
 
