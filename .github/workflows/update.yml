@@ -22,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PLACE_ID: "489"   # Colruyt-winkel Deurne Noord
+  PLACE_ID: "489"   # Colruyt-winkel uit de open data (605 of 3294 = Genk)
 
 jobs:
   update:
