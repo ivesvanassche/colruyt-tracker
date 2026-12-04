@@ -10,7 +10,7 @@ on:
         default: "40"
   push:
     branches: [main]
-    paths: ["index.html", "app.js", "style.css"]
+    paths: ["index.html", "app.js", "style.css", "recepten.json", "scripts/**"]
 
 permissions:
   contents: write
@@ -50,13 +50,11 @@ jobs:
           python-version: "3.12"
 
       - name: Nieuwe prijzen verwerken
-        if: github.event_name != 'push'
         env:
           MAX_FILES: ${{ github.event.inputs.max_files || '40' }}
         run: python scripts/update.py
 
       - name: Data bewaren op branch "data"
-        if: github.event_name != 'push'
         run: |
           git config --global user.name  "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
