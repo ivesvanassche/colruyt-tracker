@@ -6,7 +6,10 @@
 <title>Colruyt-prijzen</title>
 <link rel="stylesheet" href="style.css?v=5">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+<script src="sync.js?v=5" defer></script>
 <script src="app.js?v=5" defer></script>
+<script src="tickets.js?v=5" defer></script>
 </head>
 <body>
 <header>
@@ -16,6 +19,9 @@
       <h1>Colruyt-prijzen</h1>
       <p id="meta">Laden…</p>
     </div>
+    <span class="spacer"></span>
+    <a class="ghost small hidebar" href="lijst.html" title="Snelle boodschappenlijst voor je gsm">📱 Gsm-lijst</a>
+    <button id="syncBtn" class="syncbtn" data-st="uit">☁ Niet gesynchroniseerd</button>
   </div>
   <nav id="tabs">
     <button data-tab="zoeken" class="active">Zoeken</button>
@@ -26,6 +32,7 @@
     <button data-tab="nieuw">Nieuw</button>
     <button data-tab="evolutie">Evolutie</button>
     <button data-tab="basis">Basislijst</button>
+    <button data-tab="tickets">Tickets</button>
     <button data-tab="lijst">Lijstje <span id="listCount" class="pill">0</span></button>
   </nav>
 </header>
@@ -147,10 +154,56 @@
     <div id="basisList"></div>
   </section>
 
+  <section id="tab-tickets" class="tab">
+    <div id="tkDrop" class="drop">
+      <b>Kasticket toevoegen</b>
+      <p class="muted">Sleep hier een PDF of screenshot van je digitale ticket (Xtra-app), plak een screenshot met Ctrl+V, of</p>
+      <label class="primary filebtn2">Kies een bestand<input id="tkFile" type="file" accept=".pdf,image/*,.txt" hidden></label>
+      <details style="margin-top:10px"><summary>…of plak de tekst van het ticket</summary>
+        <textarea id="tkPaste" rows="8" placeholder="Plak hier de tekst van je ticket"></textarea>
+        <button id="tkPasteGo" class="ghost">Tekst verwerken</button>
+      </details>
+      <p id="tkStatus" class="muted small"></p>
+    </div>
+
+    <div id="tkReview" class="hidden card-box">
+      <h3 style="margin-top:0">Ticket nakijken</h3>
+      <div class="toolbar">
+        <label class="inline">Datum <input id="tkDate" type="date"></label>
+        <label class="inline">Totaal op ticket € <input id="tkTotal" inputmode="decimal" style="width:90px"></label>
+        <span id="tkSum" class="small"></span>
+      </div>
+      <div class="scroll"><table class="ings tk edit"><thead><tr><th>Tekst op ticket</th><th class="num">Aantal</th><th class="num">Bedrag</th><th>Colruyt-product</th><th></th></tr></thead><tbody id="tkRows"></tbody></table></div>
+      <div class="toolbar">
+        <button id="tkAddRow" class="ghost">+ Regel</button>
+        <button id="tkRaw" class="ghost">Ruwe tekst bekijken</button>
+        <span class="spacer"></span>
+        <label class="inline"><input type="checkbox" id="tkTickOff" checked> Gekochte producten van mijn lijstje halen</label>
+        <button id="tkCancel" class="ghost">Annuleren</button>
+        <button id="tkSave" class="primary">Opslaan</button>
+      </div>
+      <p class="muted small">Tip: pas je een koppeling aan, dan onthoudt de site die voor je volgende tickets.</p>
+    </div>
+
+    <p id="tkEmpty" class="muted">Nog geen tickets. Voeg je eerste kasticket toe om je uitgaven te volgen.</p>
+    <div id="tkOverview" class="hidden">
+      <div id="tkKpis" class="facts"></div>
+      <div class="cols" style="margin-top:16px">
+        <div><h3>Uitgaven per maand</h3><div id="tkMonths"></div></div>
+        <div><h3>Per categorie <span class="muted small">(laatste 3 maanden)</span></h3><div id="tkCats"></div></div>
+      </div>
+      <h3>Voorstellen voor je basislijst</h3>
+      <div id="tkLearn" class="list"></div>
+      <h3>Mijn tickets</h3>
+      <div id="tkList" class="list"></div>
+    </div>
+  </section>
+
   <section id="tab-lijst" class="tab">
     <div class="toolbar">
       <label class="inline"><input type="checkbox" id="walkSort" checked> Sorteren volgens looproute in de winkel</label>
       <span class="spacer"></span>
+      <button id="removeChecked" class="ghost hidden">Afgevinkte verwijderen</button>
       <button id="copyList" class="ghost">Kopieer als tekst</button>
       <button id="clearList" class="ghost danger">Leegmaken</button>
     </div>
@@ -177,6 +230,37 @@
   <input id="linkQ" type="search" style="width:100%" autocomplete="off">
   <div class="toolbar" style="margin:8px 0"><button id="linkNone" class="ghost">Geen product koppelen (alleen naam)</button></div>
   <div id="linkResults" class="list compact"></div>
+</dialog>
+
+<dialog id="tkDlg">
+  <form method="dialog"><button class="close" aria-label="Sluiten">×</button></form>
+  <h2 id="tkDetailTitle" style="margin:0 30px 10px 0"></h2>
+  <div id="tkDetailBody"></div>
+</dialog>
+
+<dialog id="syncDlg">
+  <form method="dialog"><button class="close" aria-label="Sluiten">×</button></form>
+  <h2 style="margin:0 30px 6px 0">Synchronisatie</h2>
+  <div id="syncSetup">
+    <p class="muted">Bewaar je lijstje, basislijst, weekmenu's en tickets <b>versleuteld</b> in je eigen GitHub-repo, zodat pc en gsm hetzelfde zien. Alleen wie je wachtwoord kent, kan ze lezen.</p>
+    <div class="form">
+      <label>GitHub-gebruiker <input id="syncOwner" autocomplete="off"></label>
+      <label>Repo <input id="syncRepo" autocomplete="off"></label>
+      <label>GitHub-sleutel (fine-grained token) <input id="syncToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+      <label>Wachtwoord voor de versleuteling <input id="syncPw" type="password" autocomplete="new-password" placeholder="minstens 6 tekens, onthoud het goed"></label>
+    </div>
+    <p class="muted small">Gebruik op elk toestel dezelfde sleutel en hetzelfde wachtwoord. Vergeet je het wachtwoord, dan zijn de opgeslagen gegevens niet meer te lezen.</p>
+    <button id="syncConnect" class="primary">Koppelen</button> <span id="syncMsg" class="muted"></span>
+  </div>
+  <div id="syncOn" class="hidden">
+    <p id="syncInfo"></p>
+    <div class="toolbar"><button id="syncNow" class="ghost">Nu synchroniseren</button><button id="syncOff" class="ghost danger">Uitzetten op dit toestel</button></div>
+    <h3>Gsm koppelen</h3>
+    <p class="muted">Scan deze code met je gsm. Daarna opent je boodschappenlijst op <a id="phoneLink" target="_blank"></a>. Bewaar die pagina op je beginscherm.</p>
+    <div id="qrBox" class="qr"></div>
+    <button id="copySetup" class="ghost">Koppellink kopiëren</button>
+    <p class="muted small">⚠️ De QR-code bevat je sleutel en wachtwoord. Deel hem met niemand.</p>
+  </div>
 </dialog>
 
 <footer>

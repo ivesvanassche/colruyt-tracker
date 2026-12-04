@@ -65,6 +65,37 @@ Tabblad **Weekmenu**: elke week 5 avondmaaltijden uit `recepten.json` (80 budget
 `z` zoektermen (alle woorden moeten in de productnaam staan; `*` = woord begint met), `x` woorden om uit te sluiten,
 `c` categorieën, `v: 1` voor voorraadkast. Na het opslaan wordt de site automatisch opnieuw opgebouwd.
 
+## Basislijst
+
+Tabblad **Basislijst**: je vaste producten (startlijst in `basislijst.json`).
+- Vink aan wat je deze week nodig hebt en kies **Aangevinkte op lijstje**.
+- Elk item kan gekoppeld zijn aan een Colruyt-product (🔗). Dan zie je prijs en promo's. Zonder koppeling komt het als tekst op je lijstje.
+- Producten toevoegen, hernoemen en verwijderen doe je op de site zelf.
+
+## Weekmenu kiezen & historie
+
+Met **Kies dit als weekmenu** bewaar je het menu van de week (na eventueel "Ander recept"). Onder het menu staat **Mijn gekozen weekmenu's**, met de mogelijkheid om een oud menu opnieuw te gebruiken.
+
+## Synchronisatie (pc ↔ gsm)
+
+Alles wat je op de site doet (lijstje, vinkjes, basislijst, weekmenu's, tickets) wordt **versleuteld** bewaard in het bestand `state.enc` op de branch `mijn` van je repo. Zonder je wachtwoord is het onleesbaar.
+
+1. Maak een GitHub-sleutel: github.com → je profielfoto → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+   - Naam: `colruyt-sync`, vervaldatum: zo lang als je wilt (bv. 1 jaar)
+   - **Repository access → Only select repositories → colruyt-tracker**
+   - **Permissions → Repository permissions → Contents → Read and write**
+   - Generate token en kopieer hem (begint met `github_pat_`)
+2. Op de site: klik rechtsboven op **☁** → vul de sleutel en een zelfgekozen wachtwoord in → **Koppelen**.
+3. Gsm: in hetzelfde venster staat een QR-code. Scan die met je gsm: de **Gsm-lijst** (`lijst.html`) opent en is meteen gekoppeld. Zet die pagina op je beginscherm.
+
+## Tickets
+
+Tabblad **Tickets**: sleep een PDF of screenshot van je digitale kasticket erin (of plak de tekst). De tekst wordt in je browser gelezen (PDF rechtstreeks, screenshots met tekstherkenning), je kijkt de regels na en slaat op. Daarna:
+- uitgaven per maand en per categorie
+- prijscontrole per ticket (betaald vs. lijstprijs op die dag)
+- gekochte producten verdwijnen van je lijstje
+- producten die je vaak koopt, worden voorgesteld voor je basislijst
+
 ## Later
 - Andere supermarkten (AH, Jumbo, Carrefour, Lidl/Aldi-promo's)
 - Eventueel een eigen scraper voor je eigen Colruyt-winkel

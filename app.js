@@ -21,7 +21,25 @@ const unitLabel = (u) => UNITS[(u || "").toUpperCase()] || (u || "").toLowerCase
 function shardOf(id) { let h = 0; for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) % SHARDS; return h; }
 
 function loadList() { try { return JSON.parse(localStorage.getItem("colruyt-lijst") || "{}"); } catch { return {}; } }
-function saveList() { try { localStorage.setItem("colruyt-lijst", JSON.stringify(list)); } catch {} updateListCount(); }
+function saveList() {
+  try { localStorage.setItem("colruyt-lijst", JSON.stringify(list)); } catch {}
+  if (window.Sync) Sync.touch("colruyt-lijst");
+  saveListView();
+  updateListCount();
+}
+// compacte kopie van het lijstje voor de gsm-pagina (die laadt geen productdata)
+function saveListView() {
+  const view = Object.entries(list).map(([k, v]) => {
+    if (k.startsWith("t:")) return { k, n: v.t, q: v.n || 1, t: 1 };
+    const p = P[k]; if (!p) return null;
+    return { k, n: p.n, c: p.c || "", cat: p.cat || "", p: p.p, w: p.w ?? null, pr: p.pr || 0,
+             ...(typeof v === "object" ? { g: v.g } : { q: v }) };
+  }).filter(Boolean);
+  const s = JSON.stringify(view);
+  let old = null; try { old = localStorage.getItem("colruyt-lijst-view"); } catch {}
+  if (s !== old) { try { localStorage.setItem("colruyt-lijst-view", s); } catch {} if (window.Sync) Sync.touch("colruyt-lijst-view"); }
+}
+function loadChecked() { return lsGet("colruyt-afgevinkt", {}); }
 
 async function init() {
   const [pr, st] = await Promise.all([fetch("data/products.json").then(r => r.json()), fetch("data/stats.json").then(r => r.json())]);
@@ -40,13 +58,20 @@ async function init() {
     renderMovers(b.dataset.p);
   });
   $("#walkSort").onchange = renderList;
-  $("#clearList").onclick = () => { if (confirm("Lijstje leegmaken?")) { list = {}; saveList(); renderList(); } };
+  $("#clearList").onclick = () => { if (confirm("Lijstje leegmaken?")) { list = {}; lsSet("colruyt-afgevinkt", {}); saveList(); renderList(); } };
+  $("#removeChecked").onclick = () => {
+    const ch = loadChecked(); for (const k of Object.keys(ch)) delete list[k];
+    lsSet("colruyt-afgevinkt", {}); saveList(); renderList();
+  };
+  initSyncUI();
   $("#copyList").onclick = copyList;
   document.addEventListener("click", onGlobalClick);
 
   initMenu();
   await initBasis();
   initFreezer();
+  saveListView();
+  if (window.initTickets) { initTickets(); initReviewEvents(); initOverviewEvents(); }
   updateListCount();
   runSearch();
   renderMovers("maand");
@@ -64,6 +89,7 @@ function showTab(t) {
   if (t === "lijst") renderList();
   if (t === "menu") renderMenu();
   if (t === "basis") renderBasis();
+  if (t === "tickets" && window.renderTickets) renderTickets();
   if (t === "diepvries") { $("#dvPersons").value = String(persons()); runFreezer(); }
 }
 
@@ -99,6 +125,8 @@ function compactRow(p, right) {
 }
 
 function onGlobalClick(e) {
+  const tk = e.target.closest("[data-tick]");
+  if (tk) { e.stopPropagation(); const ch = loadChecked(), k = tk.dataset.tick; if (ch[k]) delete ch[k]; else ch[k] = true; lsSet("colruyt-afgevinkt", ch); renderList(); return; }
   const add = e.target.closest("[data-add]");
   if (add) {
     e.stopPropagation();
@@ -281,20 +309,21 @@ function textItems() { return Object.entries(list).filter(([k]) => k.startsWith(
 function renderList() {
   const ps = listProducts(), tx = textItems();
   if (!ps.length && !tx.length) { $("#listItems").innerHTML = `<p class="muted">Je lijstje is leeg. Gebruik de <b>+</b> naast een product om het toe te voegen.</p>`; $("#listTotal").textContent = ""; return; }
-  let total = 0;
+  let total = 0; const ch = loadChecked();
   $("#listItems").innerHTML = ps.map(p => {
     const v = list[p.id], sub = listSub(p, v); total += sub;
     const lbl = typeof v === "object" ? `± ${v.g} g` : v;
     const each = typeof v === "object" ? `${eur(p.p)}/kg` : eur(p.p);
-    return `<div class="row" data-id="${p.id}">${img(p)}
-      <div><div class="name">${esc(p.n)}</div><div class="sub">${[esc(p.b), esc(p.c), each].filter(Boolean).join(" · ")}</div>${badges(p)}</div>
+    return `<div class="row${ch[p.id] ? " done" : ""}" data-id="${p.id}">${img(p)}
+      <div><div class="name"><button class="tick" data-tick="${p.id}" title="Afvinken">${ch[p.id] ? "✓" : ""}</button>${esc(p.n)}</div><div class="sub">${[esc(p.b), esc(p.c), each].filter(Boolean).join(" · ")}</div>${badges(p)}</div>
       <div class="price">${eur(sub)}</div>
       <div class="qty"><button data-qty="-1" data-id="${p.id}">−</button><b>${lbl}</b><button data-qty="1" data-id="${p.id}">+</button></div></div>`;
   }).join("");
-  $("#listItems").insertAdjacentHTML("afterbegin", tx.map(x => `<div class="row textitem"><div class="noimg">✎</div>
-      <div><div class="name">${esc(x.t)}</div><div class="sub">geen Colruyt-product gekoppeld</div></div><div class="price">–</div>
+  $("#listItems").insertAdjacentHTML("afterbegin", tx.map(x => `<div class="row textitem${ch[x.k] ? " done" : ""}"><div class="noimg">✎</div>
+      <div><div class="name"><button class="tick" data-tick="${esc(x.k)}" title="Afvinken">${ch[x.k] ? "✓" : ""}</button>${esc(x.t)}</div><div class="sub">geen Colruyt-product gekoppeld</div></div><div class="price">–</div>
       <div class="qty"><button data-qty="-1" data-id="${esc(x.k)}">−</button><b>${x.n}</b><button data-qty="1" data-id="${esc(x.k)}">+</button></div></div>`).join(""));
   $("#listTotal").textContent = `Totaal (basisprijzen): ${eur(total)}${tx.length ? " + " + tx.length + " product(en) zonder prijs" : ""}`;
+  $("#removeChecked").classList.toggle("hidden", !Object.keys(ch).some(k => k in list));
 }
 function listSub(p, v) { return typeof v === "object" ? (p.p || 0) * v.g / 1000 : (p.p || 0) * v; }
 async function copyList() {
@@ -310,7 +339,7 @@ const EIWIT = { vega: "Vegetarisch", vis: "Vis", kip: "Kip", gehakt: "Gehakt", v
 let eiwitFilter = "", swapPos = {};
 
 function lsGet(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }
-function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} if (window.Sync) Sync.touch(k); }
 const recipeById = (id) => R && R.recepten.find(r => r.id === id);
 const persons = () => Number($("#persons").value) || 2;
 
@@ -475,7 +504,7 @@ async function initBasis() {
     let def = [];
     try { def = await fetch("basislijst.json?v=" + Date.now()).then(r => r.ok ? r.json() : []); } catch {}
     basis = def.map(x => ({ id: uid(), naam: x.naam, groep: x.groep || "Andere", pid: x.pid || null, sel: false }));
-    if (basis.length) saveBasis();
+    if (basis.length) try { localStorage.setItem("colruyt-basis", JSON.stringify(basis)); } catch {} // standaard: telt niet als wijziging
   }
   const add = () => {
     const naam = $("#basisNew").value.trim(); if (!naam) return;
@@ -492,7 +521,9 @@ async function initBasis() {
   $("#basisImport").onchange = importBackup;
   $("#basisReset").onclick = async () => {
     if (!confirm("Je basislijst vervangen door de standaardlijst? Je eigen aanpassingen gaan verloren.")) return;
-    localStorage.removeItem("colruyt-basis"); await initBasis(); renderBasis();
+    localStorage.removeItem("colruyt-basis"); if (window.Sync) Sync.touch("colruyt-basis"); basis = null;
+    let def = []; try { def = await fetch("basislijst.json?v=" + Date.now()).then(r => r.ok ? r.json() : []); } catch {}
+    basis = def.map(x => ({ id: uid(), naam: x.naam, groep: x.groep || "Andere", pid: x.pid || null, sel: false })); saveBasis(); renderBasis();
   };
   $("#basisList").addEventListener("click", onBasisClick);
   $("#basisList").addEventListener("change", (e) => {
@@ -726,6 +757,60 @@ function runFreezer() {
         <div style="margin-top:6px"><button class="ghost small" data-dvlist="${r.id}">Ontbrekende op lijstje</button></div></div>
       <div class="price">${eur(c.cart)}<small>bijkopen</small><small>${eur(c.pp)}/portie</small></div></div>`;
   }).join("");
+}
+
+// ---------- synchronisatie (instellingen) ----------
+function initSyncUI() {
+  if (!window.Sync) return;
+  const d = Sync.defaultRepo();
+  $("#syncBtn").onclick = openSyncDlg;
+  Sync.onStatus((st, info) => {
+    const b = $("#syncBtn");
+    b.dataset.st = Sync.enabled ? st : "uit";
+    b.textContent = !Sync.enabled ? "☁ Niet gesynchroniseerd" : st === "bezig" ? "☁ Synchroniseren…" : st === "fout" ? "☁ Sync-fout" : `☁ Gesynchroniseerd ${info.lastSync ? info.lastSync.toLocaleTimeString("nl-BE", { hour: "2-digit", minute: "2-digit" }) : ""}`;
+    b.title = info.lastError || "";
+    if ($("#syncDlg").open) fillSyncDlg();
+  });
+  Sync.onChange(() => {
+    list = loadList();
+    const b = lsGet("colruyt-basis", null); if (b && b.length) basis = b;
+    if (R) $("#persons").value = String(lsGet("colruyt-personen", 2));
+    updateListCount();
+    const t = (document.querySelector("#tabs button.active") || {}).dataset?.tab;
+    if (t === "lijst") renderList(); if (t === "basis") renderBasis(); if (t === "menu") renderMenu(); if (t === "tickets" && window.renderTickets) renderTickets();
+  });
+  $("#syncConnect").onclick = async () => {
+    const v = (id) => $(id).value.trim();
+    if (!v("#syncOwner") || !v("#syncRepo")) { $("#syncMsg").textContent = "Vul je GitHub-gebruikersnaam en de naam van de repo in."; return; }
+    if (!v("#syncToken") || v("#syncPw").length < 6) { $("#syncMsg").textContent = "Vul de GitHub-sleutel en een wachtwoord van minstens 6 tekens in."; return; }
+    $("#syncMsg").textContent = "Verbinden…";
+    try { await Sync.connect({ owner: v("#syncOwner"), repo: v("#syncRepo"), token: v("#syncToken"), pw: $("#syncPw").value }); $("#syncMsg").textContent = "Gekoppeld ✓"; fillSyncDlg(); }
+    catch (e) { $("#syncMsg").textContent = "Mislukt: " + e.message; }
+  };
+  $("#syncNow").onclick = () => Sync.syncNow();
+  $("#syncOff").onclick = () => { if (confirm("Synchronisatie op dit toestel uitzetten? Je gegevens blijven op dit toestel en in je repo staan.")) { Sync.disconnect(); fillSyncDlg(); } };
+  $("#syncOwner").value = d.owner; $("#syncRepo").value = d.repo;
+  if (Sync.enabled) Sync.syncNow();
+  $("#syncBtn").textContent = Sync.enabled ? "☁ Synchroniseren…" : "☁ Niet gesynchroniseerd";
+  $("#syncBtn").dataset.st = Sync.enabled ? "bezig" : "uit";
+}
+function openSyncDlg() { fillSyncDlg(); $("#syncDlg").showModal(); }
+function fillSyncDlg() {
+  const on = Sync.enabled, c = Sync.config();
+  $("#syncSetup").classList.toggle("hidden", on);
+  $("#syncOn").classList.toggle("hidden", !on);
+  if (!on) return;
+  const st = Sync.state;
+  $("#syncInfo").textContent = `Gekoppeld aan ${c.owner}/${c.repo}. ${st.lastSync ? "Laatste synchronisatie: " + st.lastSync.toLocaleString("nl-BE") + "." : ""} ${st.lastError ? "Fout: " + st.lastError : ""}`;
+  const base = location.href.replace(/[#?].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/") + "lijst.html";
+  const link = Sync.setupLink(base);
+  $("#phoneLink").textContent = base;
+  $("#phoneLink").href = base;
+  $("#copySetup").onclick = async () => { try { await navigator.clipboard.writeText(link); $("#copySetup").textContent = "Gekopieerd ✓"; } catch { prompt("Koppellink:", link); } };
+  try {
+    const qr = qrcode(0, "L"); qr.addData(link); qr.make();
+    $("#qrBox").innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+  } catch { $("#qrBox").textContent = "(QR-code kon niet geladen worden; gebruik de kopieerknop)"; }
 }
 
 init().catch(err => { $("#meta").textContent = "Kon de data niet laden: " + err.message; console.error(err); });

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e2001a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Boodschappen</title>
+<style>
+:root { --bg:#f6f5f1; --card:#fff; --ink:#1d1d1b; --muted:#6b6a66; --line:#e4e2dc; --accent:#e2001a; --ok:#15803d; }
+@media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ecebe6; --muted:#9a9891; --line:#2f2e2b; --ok:#4ade80; } }
+* { box-sizing:border-box; }
+body { margin:0; font:17px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+header { position:sticky; top:0; z-index:2; background:var(--accent); color:#fff; padding:calc(10px + env(safe-area-inset-top)) 16px 10px; display:flex; align-items:baseline; gap:10px; }
+header h1 { margin:0; font-size:20px; flex:1; }
+header .tot { font-weight:700; }
+#status { font-size:12px; color:var(--muted); padding:6px 16px; }
+main { padding:0 10px 90px; max-width:640px; margin:0 auto; }
+.item { display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:6px; cursor:pointer; user-select:none; -webkit-tap-highlight-color:transparent; }
+.box { flex:none; width:28px; height:28px; border-radius:8px; border:2px solid var(--line); display:grid; place-items:center; font-size:18px; color:#fff; }
+.item .txt { flex:1; min-width:0; }
+.item .n { font-weight:600; }
+.item .s { font-size:13px; color:var(--muted); }
+.item .q { font-weight:700; white-space:nowrap; }
+.promo { background:#f59e0b; color:#111; font-size:11px; padding:1px 6px; border-radius:6px; margin-left:4px; }
+.item.done { opacity:.5; }
+.item.done .n { text-decoration:line-through; }
+.item.done .box { background:var(--ok); border-color:var(--ok); }
+h2 { font-size:14px; color:var(--muted); text-transform:none; margin:18px 4px 8px; }
+.empty { text-align:center; color:var(--muted); padding:40px 16px; }
+.bar { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); padding:10px 10px calc(10px + env(safe-area-inset-bottom)); display:flex; gap:8px; }
+.bar input { flex:1; font:inherit; font-size:16px; padding:10px 12px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+.bar button, .btn { font:inherit; font-size:15px; padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+.bar button.add { background:var(--accent); color:#fff; border-color:var(--accent); }
+.btn.clear { display:block; width:100%; margin-top:10px; color:var(--accent); }
+a { color:inherit; }
+</style>
+</head>
+<body>
+<header><h1>Boodschappen</h1><span class="tot" id="tot"></span></header>
+<div id="status"></div>
+<main id="main"><p class="empty">Laden…</p></main>
+<form class="bar" id="addForm"><input id="addIn" placeholder="Iets toevoegen…" autocomplete="off" enterkeyhint="done"><button class="add">+</button></form>
+
+<script src="sync.js?v=5"></script>
+<script>
+{
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const eur = (v) => v == null ? "" : "€ " + v.toFixed(2).replace(".", ",");
+  const get = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } };
+  const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} Sync.touch(k); };
+
+  const justLinked = Sync.acceptSetupFromHash();
+
+  function render() {
+    const view = get("colruyt-lijst-view", []), ch = get("colruyt-afgevinkt", {});
+    const order = (a, b) => (a.t ? -1 : 0) - (b.t ? -1 : 0) || (a.w ?? 1e9) - (b.w ?? 1e9) || a.n.localeCompare(b.n);
+    const todo = view.filter(x => !ch[x.k]).sort(order), done = view.filter(x => ch[x.k]).sort(order);
+    const cost = (x) => x.t ? 0 : x.g ? x.p * x.g / 1000 : x.p * (x.q || 1);
+    $("#tot").textContent = view.length ? `${todo.length} te doen · ${eur(todo.reduce((s, x) => s + cost(x), 0))}` : "";
+    const row = (x) => `<div class="item${ch[x.k] ? " done" : ""}" data-k="${esc(x.k)}">
+      <span class="box">${ch[x.k] ? "✓" : ""}</span>
+      <span class="txt"><div class="n">${esc(x.n)}${x.pr ? '<span class="promo">promo</span>' : ""}</div>
+        <div class="s">${x.t ? "" : esc([x.c, eur(x.p) + (x.g ? "/kg" : "")].filter(Boolean).join(" · "))}</div></span>
+      <span class="q">${x.g ? "± " + x.g + " g" : (x.q || 1) + "×"}</span></div>`;
+    if (!view.length) {
+      $("#main").innerHTML = `<p class="empty">Je lijstje is leeg.<br><br>Zet producten op je lijstje via de site, of voeg hieronder iets toe.</p>`;
+      return;
+    }
+    $("#main").innerHTML = todo.map(row).join("") +
+      (done.length ? `<h2>In je kar (${done.length})</h2>` + done.map(row).join("") + `<button class="btn clear" id="clr">Afgevinkte van het lijstje halen</button>` : "");
+    const clr = $("#clr");
+    if (clr) clr.onclick = () => {
+      const list = get("colruyt-lijst", {}), ch2 = get("colruyt-afgevinkt", {});
+      for (const k of Object.keys(ch2)) delete list[k];
+      put("colruyt-lijst", list);
+      put("colruyt-lijst-view", get("colruyt-lijst-view", []).filter(x => !ch2[x.k]));
+      put("colruyt-afgevinkt", {});
+      render();
+    };
+  }
+  $("#main").addEventListener("click", (e) => {
+    const it = e.target.closest("[data-k]"); if (!it) return;
+    const ch = get("colruyt-afgevinkt", {}), k = it.dataset.k;
+    if (ch[k]) delete ch[k]; else ch[k] = true;
+    put("colruyt-afgevinkt", ch); render();
+  });
+  $("#addForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const t = $("#addIn").value.trim(); if (!t) return;
+    const k = "t:" + t, list = get("colruyt-lijst", {}), view = get("colruyt-lijst-view", []);
+    list[k] = { t, n: ((list[k] && list[k].n) || 0) + 1 };
+    const v = view.find(x => x.k === k); if (v) v.q = list[k].n; else view.push({ k, n: t, q: 1, t: 1 });
+    put("colruyt-lijst", list); put("colruyt-lijst-view", view);
+    $("#addIn").value = ""; render();
+  });
+
+  Sync.onChange(render);
+  Sync.onStatus((st, info) => {
+    $("#status").textContent = !Sync.enabled ? "Niet gekoppeld: open de site op je pc → ☁ → scan de QR-code." :
+      st === "bezig" ? "Synchroniseren…" : st === "fout" ? "⚠ " + (info.lastError || "Synchronisatie mislukt") :
+      "Gesynchroniseerd om " + info.lastSync.toLocaleTimeString("nl-BE", { hour: "2-digit", minute: "2-digit" });
+  });
+  render();
+  if (Sync.enabled) Sync.syncNow();
+  else $("#status").textContent = "Niet gekoppeld: open de site op je pc → ☁ → scan de QR-code met deze gsm.";
+  if (justLinked) $("#status").textContent = "Gekoppeld! Gegevens ophalen…";
+}
+</script>
+</body>
+</html>
