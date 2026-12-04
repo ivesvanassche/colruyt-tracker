@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colruyt-prijzen</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">€</span>
+    <div>
+      <h1>Colruyt-prijzen</h1>
+      <p id="meta">Laden…</p>
+    </div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="zoeken" class="active">Zoeken</button>
+    <button data-tab="movers">Stijgers &amp; dalers</button>
+    <button data-tab="promos">Promo's</button>
+    <button data-tab="nieuw">Nieuw</button>
+    <button data-tab="evolutie">Evolutie</button>
+    <button data-tab="lijst">Lijstje <span id="listCount" class="pill">0</span></button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-zoeken" class="tab active">
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Zoek een product, merk of categorie…" autocomplete="off">
+      <select id="cat"><option value="">Alle categorieën</option></select>
+      <select id="sort">
+        <option value="rel">Sorteren: relevantie</option>
+        <option value="price">Prijs ↑</option>
+        <option value="unit">Eenheidsprijs ↑</option>
+        <option value="up30">Grootste stijging (maand)</option>
+        <option value="down30">Grootste daling (maand)</option>
+        <option value="up365">Grootste stijging (jaar)</option>
+        <option value="low">Dichtst bij laagste prijs ooit</option>
+      </select>
+    </div>
+    <div class="filters">
+      <label><input type="checkbox" id="fPromo"> In promo</label>
+      <label><input type="checkbox" id="fRed"> Rode prijs</label>
+      <label><input type="checkbox" id="fBio"> Bio</label>
+      <label><input type="checkbox" id="fHm"> Huismerk</label>
+      <label><input type="checkbox" id="fOld"> Ook uit assortiment</label>
+      <span id="resultCount" class="muted"></span>
+    </div>
+    <div id="results" class="list"></div>
+    <button id="more" class="ghost hidden">Meer tonen</button>
+  </section>
+
+  <section id="tab-movers" class="tab">
+    <div class="seg" id="periods">
+      <button data-p="week">Week</button>
+      <button data-p="maand" class="active">Maand</button>
+      <button data-p="kwartaal">Kwartaal</button>
+      <button data-p="jaar">Jaar</button>
+      <button data-p="start">Sinds eerste meting</button>
+    </div>
+    <p id="moversSummary" class="summary"></p>
+    <div class="cols">
+      <div><h2 class="up">Grootste stijgers</h2><div id="moversUp" class="list compact"></div></div>
+      <div><h2 class="down">Grootste dalers</h2><div id="moversDown" class="list compact"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-promos" class="tab">
+    <p id="promoSummary" class="summary"></p>
+    <div id="promoList"></div>
+  </section>
+
+  <section id="tab-nieuw" class="tab">
+    <p class="summary">Producten die de voorbije 30 dagen voor het eerst opdoken.</p>
+    <div id="newList" class="list"></div>
+  </section>
+
+  <section id="tab-evolutie" class="tab">
+    <p id="indexSummary" class="summary"></p>
+    <div class="chartbox"><canvas id="indexChart"></canvas></div>
+    <p class="muted small">Prijsindex (100 = eerste meting). Week per week worden de prijzen van dezelfde producten vergeleken (gemiddelde van de procentuele wijzigingen), zodat nieuwe of verdwenen producten het beeld niet vertekenen. Promo's zitten niet in de basisprijs.</p>
+    <div id="catChips" class="chips"></div>
+  </section>
+
+  <section id="tab-lijst" class="tab">
+    <div class="toolbar">
+      <label class="inline"><input type="checkbox" id="walkSort" checked> Sorteren volgens looproute in de winkel</label>
+      <span class="spacer"></span>
+      <button id="copyList" class="ghost">Kopieer als tekst</button>
+      <button id="clearList" class="ghost danger">Leegmaken</button>
+    </div>
+    <div id="listItems" class="list"></div>
+    <div id="listTotal" class="total"></div>
+  </section>
+</main>
+
+<dialog id="detail">
+  <form method="dialog"><button class="close" aria-label="Sluiten">×</button></form>
+  <div id="detailBody"></div>
+  <div class="chartbox small"><canvas id="detailChart"></canvas></div>
+  <div id="detailFacts" class="facts"></div>
+</dialog>
+
+<footer>
+  Data: open data van <a href="https://github.com/BelgianNoise/colruyt-products-scraper" target="_blank" rel="noopener">BelgianNoise/colruyt-products-scraper</a>. Prijzen van één Colruyt-winkel; in jouw winkel kan het licht verschillen.
+</footer>
+</body>
+</html>
