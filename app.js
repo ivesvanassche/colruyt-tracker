@@ -420,7 +420,7 @@ function renderMenu() {
   if (!R) return;
   const n = persons(), ids = currentMenu();
   const [y, w] = R.week.split("-W");
-  if (ids.length < 5) { $("#menuSummary").textContent = "Nog geen weekmenu: er zijn te weinig recepten waarvoor alle ingrediënten gevonden werden."; $("#menuDays").innerHTML = ""; renderAllRecipes(); return; }
+  if (ids.length < 5) { $("#menuSummary").textContent = "Nog geen weekmenu: er zijn te weinig recepten waarvoor alle ingrediënten gevonden werden."; $("#menuDays").innerHTML = ""; $("#menuPantry").innerHTML = ""; renderAllRecipes(); return; }
   $("#menuTitle").textContent = `Weekmenu ${weekLabel(R.week)}`;
   $("#menuDays").innerHTML = ids.map((id, i) => {
     const r = recipeById(id), c = recipeCost(r, n);
@@ -436,6 +436,9 @@ function renderMenu() {
   const portions = ids.reduce((s, id) => s + recipeCost(recipeById(id), n).used, 0);
   $("#menuSummary").innerHTML = `5 avondmaaltijden voor ${n} ${n === 1 ? "persoon" : "personen"}: <b>${eur(portions / (5 * n))}</b> per portie gemiddeld.
     Boodschappen voor de hele week: ongeveer <b>${eur(weekCart)}</b> (hele verpakkingen, zonder voorraadkast zoals olie en kruiden).`;
+  const pantry = pantryItems(ids);
+  $("#menuPantry").innerHTML = pantry.length ? `<h3>Voorraadkast deze week <span class="muted small">(tik op + als iets op is)</span></h3>
+    <div class="pantry">${pantry.map(x => `<div class="pitem">${pantryBtn(x.pid)}<div><div>${esc(x.n)}</div><div class="muted small">${esc(x.p.n)} · ${eur(x.p.p)}</div></div></div>`).join("")}</div>` : "";
   document.querySelectorAll("[data-swap]").forEach(b => b.onclick = () => swapDay(Number(b.dataset.swap)));
   renderHistory();
   renderAllRecipes();
@@ -463,6 +466,18 @@ document.addEventListener("click", (e) => {
   if (t) { e.stopPropagation(); openRecipe(t.dataset.recipe); }
 }, true);
 
+// voorraadkast: los op het lijstje zetten als het op is
+function pantryBtn(pid) {
+  return `<button class="add sm${list[pid] ? " in" : ""}" data-add="${pid}" title="Op lijstje (voorraadkast is op)">${list[pid] ? "✓" : "+"}</button>`;
+}
+function pantryItems(ids) {
+  const seen = new Map();
+  for (const id of ids) {
+    const r = recipeById(id); if (!r) continue;
+    for (const e of r.ing) if (e.v && e.pid && P[e.pid] && !seen.has(e.pid)) seen.set(e.pid, e.n);
+  }
+  return [...seen].map(([pid, n]) => ({ pid, n, p: P[pid] })).sort((a, b) => a.n.localeCompare(b.n, "nl"));
+}
 function openRecipe(id, have, nOverride) {
   const r = recipeById(id); if (!r) return;
   have = have || new Set();
@@ -474,7 +489,7 @@ function openRecipe(id, have, nOverride) {
     const buy = !k ? "" : k.packs == null ? `± ${fmtAmt(need, e.u)} à ${eur(k.p.p)}/kg` : `${k.packs} × ${eur(k.p.p)}`;
     return `<tr class="${e.v ? "v" : ""}"><td class="amt">${fmtAmt(need, e.u)}</td>
       <td>${esc(e.n)}${e.v ? ' <span class="muted small">(voorraadkast)</span>' : ""}${prod}</td>
-      <td class="prc">${k ? eur(k.used) : "–"}<div class="prod">${buy}</div></td></tr>`;
+      <td class="prc">${k ? eur(k.used) : "–"}<div class="prod">${buy}</div>${e.v && k ? pantryBtn(k.p.id) : ""}</td></tr>`;
   }).join("");
   $("#recipeBody").innerHTML = `<h2 style="margin:0 30px 4px 0">${esc(r.naam)}</h2>
     <p class="muted" style="margin:0 0 10px">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit} · voor ${n} ${n === 1 ? "persoon" : "personen"} ·

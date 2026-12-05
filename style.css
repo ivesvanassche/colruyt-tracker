@@ -50,6 +50,10 @@ button.danger { color:var(--accent); }
 .row .price small { display:block; font-weight:400; color:var(--muted); font-size:12px; }
 .row.old { opacity:.55; }
 .add { width:34px; height:34px; border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:20px; line-height:1; cursor:pointer; }
+.add.sm { width:26px; height:26px; font-size:15px; margin-top:4px; }
+.pantry { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:8px; margin:6px 0 14px; }
+.pitem { display:flex; gap:10px; align-items:center; padding:6px 8px; border:1px solid var(--line); border-radius:10px; background:var(--card); }
+.pitem .add.sm { margin-top:0; flex:none; }
 .add.in { background:var(--accent); color:#fff; border-color:var(--accent); }
 .badges { display:flex; gap:4px; flex-wrap:wrap; margin-top:3px; }
 .b { font-size:11px; padding:1px 7px; border-radius:8px; background:var(--line); color:var(--ink); }
