@@ -14,6 +14,7 @@ function initTickets() {
   dz.addEventListener("dragover", (e) => { e.preventDefault(); dz.classList.add("over"); });
   dz.addEventListener("dragleave", () => dz.classList.remove("over"));
   dz.addEventListener("drop", (e) => { e.preventDefault(); dz.classList.remove("over"); readFiles([...e.dataTransfer.files]); });
+  $("#tkExport").onclick = exportTickets;
   $("#tkPasteGo").onclick = () => { const t = $("#tkPaste").value.trim(); if (t) startReview(t, "tekst"); };
   document.addEventListener("paste", (e) => {
     if (!document.querySelector("#tab-tickets.active")) return;
@@ -293,4 +294,18 @@ async function openTicket(id) {
     <table class="ings tk"><thead><tr><th>Product</th><th class="num">Aantal</th><th class="num">Betaald</th><th>Controle</th></tr></thead><tbody>${rows.join("")}</tbody></table>
     <div class="toolbar"><button class="ghost danger" id="tkDel">Ticket verwijderen</button></div>`;
   $("#tkDel").onclick = () => { if (!confirm("Dit ticket verwijderen?")) return; saveTickets(loadTickets().filter(x => x.id !== id)); $("#tkDlg").close(); renderTickets(); };
+}
+
+// ---------- export (CSV, ; als scheiding, komma als decimaal: opent zo in Excel) ----------
+function exportTickets() {
+  const num = (v) => v == null || v === "" ? "" : String(Math.round(+v * 100) / 100).replace(".", ",");
+  const cell = (v) => { const s = String(v ?? ""); return /[;"\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const rows = [["datum", "ticket", "ticket_totaal", "tekst_op_ticket", "aantal", "kg", "bedrag", "product_id", "product", "categorie"]];
+  for (const t of loadTickets().slice().sort((a, b) => a.datum.localeCompare(b.datum)))
+    for (const r of t.regels) { const p = r.pid ? P[r.pid] : null;
+      rows.push([t.datum, t.id, num(t.totaal), r.t, num(r.q), num(r.kg), num(r.b), r.pid || "", p ? p.n : "", p ? p.cat : ""]); }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["\ufeff" + rows.map(r => r.map(cell).join(";")).join("\r\n")], { type: "text/csv;charset=utf-8" }));
+  a.download = `colruyt-tickets-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.click();
 }
