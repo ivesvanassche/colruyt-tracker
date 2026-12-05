@@ -349,6 +349,7 @@ function initMenu() {
   $("#persons").onchange = () => { lsSet("colruyt-personen", persons()); renderMenu(); };
   $("#menuToList").onclick = () => addToList(currentMenu());
   $("#menuChoose").onclick = chooseMenu;
+  $("#menuShuffle").onclick = shuffleMenu;
   document.querySelectorAll("#eiwitFilter button").forEach(b => b.onclick = () => {
     document.querySelectorAll("#eiwitFilter button").forEach(x => x.classList.toggle("active", x === b));
     eiwitFilter = b.dataset.e; renderAllRecipes();
@@ -358,6 +359,30 @@ function currentMenu() {
   const own = lsGet("colruyt-menu-" + R.week, null);
   const ids = (own && own.length === 5 ? own : R.menu).filter(recipeById);
   return ids.length ? ids : R.menu;
+}
+// hele menu in één keer wisselen: goedkope recepten met wat toeval, 1 vegetarisch, max. 2 per soort eiwit
+function shuffleMenu() {
+  const n = persons(), now = new Set(currentMenu());
+  const pool = R.recepten.filter(r => !r.mist.length)
+    .map(r => [r, recipeCost(r, n).pp * (0.7 + Math.random() * 0.8)])
+    .sort((a, b) => a[1] - b[1]).map(x => x[0]);
+  const fresh = pool.filter(r => !now.has(r.id));
+  const kind = (r) => /pasta|penne|spaghetti|macaroni|lasagne|tagliatelle|gnocchi|ravioli|linten/i.test(r.naam) ? "pasta"
+    : /soep/i.test(r.naam) ? "soep" : /rijst|risotto|nasi|bami|curry|dahl/i.test(r.naam) ? "rijst" : "ander";
+  const maxKind = { pasta: 2, soep: 1, rijst: 2, ander: 5 };
+  const menu = [], per = {}, perKind = {};
+  const take = (r) => { menu.push(r); per[r.eiwit] = (per[r.eiwit] || 0) + 1; perKind[kind(r)] = (perKind[kind(r)] || 0) + 1; };
+  const vega = fresh.find(r => r.eiwit === "vega"); if (vega) take(vega);
+  for (const r of fresh.concat(pool)) {
+    if (menu.length === 5) break;
+    if (menu.includes(r) || (per[r.eiwit] || 0) >= 2 || (perKind[kind(r)] || 0) >= maxKind[kind(r)]) continue;
+    take(r);
+  }
+  if (menu.length < 5) return;
+  for (let i = menu.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [menu[i], menu[j]] = [menu[j], menu[i]]; }
+  swapPos = {};
+  setMenu(menu.map(r => r.id));
+  alertSoft("Nieuw weekmenu voorgesteld. Niet goed? Klik nog eens.");
 }
 function setMenu(ids) { lsSet("colruyt-menu-" + R.week, ids); renderMenu(); }
 
