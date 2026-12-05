@@ -335,7 +335,7 @@ async function copyList() {
 
 // ---------- weekmenu & recepten ----------
 const DAYS = ["Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag"];
-const EIWIT = { vega: "Vegetarisch", vis: "Vis", kip: "Kip", gehakt: "Gehakt", varken: "Varken", rund: "Rund" };
+const EIWIT = { vega: "Vegetarisch", vis: "Vis", kip: "Kip", gehakt: "Gehakt", varken: "Varken", rund: "Rund", gevogelte: "Gevogelte" };
 let eiwitFilter = "", swapPos = {};
 
 function lsGet(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } }

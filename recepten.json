@@ -1,5 +1,5 @@
 {
- "_uitleg": "Recepten voor 4 personen. Per ingrediënt: n=naam, q=hoeveelheid, u=eenheid (g/ml/st), z=zoektermen (alle woorden moeten in de productnaam staan; * = woord begint met), x=uitsluiten, c=categorieën, v=1 voorraadkast.",
+ "_uitleg": "Recepten standaard voor 4 personen (veld personen). Per ingrediënt: n=naam, q=hoeveelheid, u=eenheid (g/ml/st), z=zoektermen (alle woorden moeten in de productnaam staan; * = woord begint met), x=uitsluiten, c=categorieën, v=1 voorraadkast.",
  "recepten": [
   {
    "id": "spaghetti-bolognese",
@@ -12340,6 +12340,2179 @@
     "Bak ui, paprika en courgette 5 minuten in het merguezvet. Voeg look, komijn en paprikapoeder toe en bak 1 minuut mee.",
     "Voeg tomatenblokjes en kikkererwten toe en laat 8 minuten pruttelen. Doe de merguez terug in de pan en proef (merguez is vaak al pittig en zout).",
     "Los het bouillonblokje op in 360 ml kokend water, giet over de couscous, dek af en laat 5 minuten staan. Maak los met een vork en serveer met de merguez erover."
+   ]
+  },
+  {
+   "id": "stoverij-rund-kroketten",
+   "naam": "Vlaamse stoverij van rund met kroketten en appelmoes",
+   "tijd": 150,
+   "eiwit": "rund",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Mager rundstoofvlees",
+     "q": 700,
+     "u": "g",
+     "z": [
+      "mager rundstoofvlees",
+      "rundstoofvlees",
+      "stoofvlees rund"
+     ],
+     "x": [
+      "varken*",
+      "kalf"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Uien",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Donker abdijbier (dubbel)",
+     "q": 330,
+     "u": "ml",
+     "z": [
+      "abdijbier dubbel",
+      "trappist dubbel",
+      "dubbel"
+     ],
+     "x": [
+      "tripel",
+      "blond",
+      "alcoholvrij",
+      "0",
+      "puree",
+      "tomatenpuree"
+     ],
+     "c": [
+      "Dranken"
+     ]
+    },
+    {
+     "n": "Peperkoek",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "peperkoek"
+     ],
+     "c": [
+      "Brood"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Laurier",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "laurierblaadjes",
+      "laurier"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kroketten (diepvries)",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "kroketten klassiek",
+      "aardappelkroketten",
+      "kroketten"
+     ],
+     "x": [
+      "airfryer",
+      "kaas",
+      "garnaal",
+      "garnalen",
+      "vlees",
+      "kip",
+      "oven",
+      "special",
+      "bitter*"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Appelmoes",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "appelmoes"
+     ],
+     "x": [
+      "pink",
+      "stuk"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    }
+   ],
+   "stappen": [
+    "Snij het vlees in blokken van 4 cm, dep droog, kruid met peper en zout en bestuif licht met bloem.",
+    "Bak het vlees in 2 porties bruin in de helft van de boter en schep uit de pot.",
+    "Fruit de uien in ringen 10 minuten in de rest van de boter tot ze goudbruin zijn.",
+    "Doe het vlees terug, giet het bier erover, voeg laurier en tijm toe en leg de peperkoek, dik besmeerd met mosterd, bovenop.",
+    "Laat afgedekt 2 tot 2,5 uur heel zacht stoven tot het vlees uit elkaar valt. Roer de peperkoek erdoor; die bindt de saus.",
+    "Bak de kroketten in de oven of airfryer volgens de verpakking en serveer met appelmoes."
+   ]
+  },
+  {
+   "id": "penne-butternut-spek",
+   "naam": "Penne met butternut, spek en roomkaas",
+   "tijd": 35,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Penne",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "penne rigate",
+      "penne"
+     ],
+     "x": [
+      "volkoren",
+      "brochettepennen",
+      "pesto",
+      "groen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Butternut",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "butternutpompoen",
+      "butternut"
+     ],
+     "x": [
+      "soep",
+      "puree",
+      "blokjes",
+      "bio",
+      "freshbox"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Verse roomkaas natuur",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "verse roomkaas natuur",
+      "roomkaas natuur"
+     ],
+     "x": [
+      "light",
+      "kruiden",
+      "look",
+      "bieslook",
+      "vegan",
+      "plan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Uien",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Schil de butternut, verwijder de pitten en snij in blokjes van 1,5 cm. Rooster 25 minuten op 200 °C met olie, peper en zout.",
+    "Bak intussen de spekblokjes knapperig zonder extra vet. Voeg de gesnipperde ui en look toe en bak 3 minuten mee.",
+    "Kook de penne beetgaar en houd een kopje kookwater apart.",
+    "Prak een derde van de geroosterde pompoen fijn met de roomkaas en een scheut kookwater tot een romige saus. Kruid met nootmuskaat.",
+    "Meng pasta, saus, spek en de rest van de pompoenblokjes. Werk af met geraspte kaas."
+   ]
+  },
+  {
+   "id": "kotelet-knolselder-peer",
+   "naam": "Varkenskotelet met knolselderpuree, gebakken peer en mosterdroom",
+   "tijd": 40,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Varkenskoteletten",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "varkenskoteletten"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Knolselder",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "knolselder"
+     ],
+     "x": [
+      "bio",
+      "soep",
+      "puree"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Peren",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "conference peren",
+      "peren"
+     ],
+     "x": [
+      "siroop",
+      "sap",
+      "bio",
+      "doyenne"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Melk",
+     "q": 100,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Schil knolselder en aardappelen, snij in stukken en kook samen 20 minuten gaar in gezouten water.",
+    "Giet af, stamp fijn met warme melk en de helft van de boter. Kruid met nootmuskaat, peper en zout.",
+    "Kruid de koteletten met peper, zout en tijm en bak ze 4 tot 5 minuten per kant in de rest van de boter. Laat rusten onder folie.",
+    "Snij de peren in partjes en bak ze 3 minuten in hetzelfde vet tot ze karamelliseren. Schep uit.",
+    "Blus de pan met de room, roer de mosterd erdoor en laat 2 minuten inkoken. Serveer alles samen."
+   ]
+  },
+  {
+   "id": "witte-pens-appel-witloofsla",
+   "naam": "Witte pens met gebakken appel, puree en witloofsla",
+   "tijd": 35,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Witte pens (4 stuks)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "witte pens"
+     ],
+     "x": [
+      "zwarte",
+      "appel*"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Appels",
+     "q": 3,
+     "u": "st",
+     "z": [
+      "appel jonagold",
+      "jonagold",
+      "appel"
+     ],
+     "x": [
+      "sap",
+      "mousseline",
+      "moes",
+      "bio",
+      "mini",
+      "taart",
+      "koek*",
+      "chips"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Witloof",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "witloof"
+     ],
+     "x": [
+      "saus",
+      "kip",
+      "gehaktschotel",
+      "gekarameliseerde",
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Melk",
+     "q": 200,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Mosterdvinaigrette",
+     "q": 40,
+     "u": "ml",
+     "z": [
+      "vinaigrette mosterd"
+     ],
+     "x": [
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de aardappelen gaar en stamp ze tot puree met warme melk, de helft van de boter, nootmuskaat, peper en zout.",
+    "Bak de witte pens zachtjes in wat boter, 10 tot 12 minuten, regelmatig keren zodat ze niet openbarsten.",
+    "Snij de appels in partjes en bak ze 5 minuten mee in de pan tot ze zacht en goudbruin zijn.",
+    "Snij het witloof in reepjes en meng met de vinaigrette.",
+    "Serveer de pens met de gebakken appel, puree en witloofsla."
+   ]
+  },
+  {
+   "id": "aloo-gobi-rijst",
+   "naam": "Bloemkool-aardappelcurry (aloo gobi) met kikkererwten en rijst",
+   "tijd": 40,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Bloemkool",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bloemkool"
+     ],
+     "x": [
+      "bio",
+      "romanesco"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kikkererwten (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "kikkererwten blik",
+      "kikkererwten"
+     ],
+     "x": [
+      "oro",
+      "1kg",
+      "500g"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Kokosmelk",
+     "q": 400,
+     "u": "ml",
+     "z": [
+      "kokosmelk"
+     ],
+     "x": [
+      "light",
+      "sh",
+      "masker",
+      "bio"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Uien",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Garam masala",
+     "q": 8,
+     "u": "g",
+     "z": [
+      "garam masala"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kurkuma",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "kurkuma"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "thee",
+      "shot",
+      "capsule*"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige",
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn gemalen"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Rijst",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "langkorrelrijst",
+      "rijst basmati",
+      "basmatirijst",
+      "rijst thai"
+     ],
+     "x": [
+      "drink",
+      "rijstpap",
+      "pap",
+      "wafels",
+      "melk"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet de rijst op volgens de verpakking.",
+    "Fruit de gesnipperde ui 5 minuten in olie. Voeg geraspte gember, look, komijn, kurkuma en de helft van de garam masala toe en bak 1 minuut.",
+    "Voeg de aardappelen in blokjes en de bloemkool in roosjes toe en schep om tot alles geel kleurt.",
+    "Voeg de tomaten, kokosmelk en uitgelekte kikkererwten toe. Laat afgedekt 20 minuten sudderen tot de groenten gaar zijn.",
+    "Kruid met de rest van de garam masala, peper en zout. Serveer met rijst en een lepel yoghurt."
+   ]
+  },
+  {
+   "id": "gratin-chipolata",
+   "naam": "Aardappelgratin met chipolata en sla",
+   "tijd": 70,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Chipolata (varken)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "bh chipolata varken",
+      "chipolata varken",
+      "chipolata"
+     ],
+     "x": [
+      "kip",
+      "kippenchipolata",
+      "chicken"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 1200,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Melk",
+     "q": 300,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sla",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "ijsbergsla"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Mosterdvinaigrette",
+     "q": 40,
+     "u": "ml",
+     "z": [
+      "vinaigrette mosterd"
+     ],
+     "x": [
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 190 °C. Wrijf een ovenschaal in met een gehalveerd teentje look.",
+    "Schil de aardappelen en snij in dunne schijfjes (3 mm). Verwarm room en melk met geperste look, nootmuskaat, peper en zout.",
+    "Leg de schijfjes dakpansgewijs in de schaal, giet het roommengsel erover en strooi de kaas erop.",
+    "Bak 55 tot 60 minuten tot de aardappelen zacht zijn en de bovenkant goudbruin.",
+    "Bak de chipolata de laatste 15 minuten in de pan en serveer met sla en vinaigrette."
+   ]
+  },
+  {
+   "id": "koolrolletjes-gehakt",
+   "naam": "Savooikoolrolletjes met gehakt in tomatensaus",
+   "tijd": 60,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Savooikool",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "savooikool",
+      "groen kool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Rijst",
+     "q": 75,
+     "u": "g",
+     "z": [
+      "langkorrelrijst",
+      "rijst basmati",
+      "basmatirijst",
+      "rijst thai"
+     ],
+     "x": [
+      "drink",
+      "rijstpap",
+      "pap",
+      "wafels",
+      "melk"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Eieren",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Passata",
+     "q": 1000,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 70,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Uien",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Aardappelen",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de rijst 8 minuten voor (nog niet helemaal gaar) en laat afkoelen.",
+    "Haal 8 grote bladeren van de kool, snij de dikke nerf plat en blancheer ze 3 minuten. Laat uitlekken.",
+    "Meng het gehakt met de rijst, het ei, de helft van de gesnipperde ui, peper en zout. Verdeel over de bladeren en rol ze op.",
+    "Fruit de rest van de ui en de look, voeg tomatenpuree, passata en tijm toe. Snij de rest van de kool fijn en doe hem in de saus.",
+    "Leg de rolletjes in de saus en laat afgedekt 35 minuten zacht garen. Kook intussen de aardappelen en serveer erbij."
+   ]
+  },
+  {
+   "id": "kwartels-druiven-witloof",
+   "naam": "Kwartels met druiven, krieltjes en gestoofd witloof",
+   "tijd": 50,
+   "eiwit": "gevogelte",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kwartels",
+     "q": 640,
+     "u": "g",
+     "z": [
+      "kwartels"
+     ],
+     "x": [
+      "eitjes",
+      "eieren"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Witte druiven",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "witte druiven pitloos",
+      "druiven pitloos"
+     ],
+     "x": [
+      "sap",
+      "siroop",
+      "rode"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Krieltjes",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "krieltje* voorgekookt",
+      "krieltjes"
+     ],
+     "x": [
+      "look",
+      "provencal",
+      "italian",
+      "halve"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Witloof",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "witloof"
+     ],
+     "x": [
+      "saus",
+      "kip",
+      "gehaktschotel",
+      "gekarameliseerde",
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Appelsap",
+     "q": 150,
+     "u": "ml",
+     "z": [
+      "appelsap"
+     ],
+     "x": [
+      "gember",
+      "bio",
+      "cider",
+      "peer",
+      "jonagold"
+     ],
+     "c": [
+      "Dranken"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Kruid de kwartels binnen en buiten met peper, zout en tijm.",
+    "Kleur de kwartels rondom in boter en zet ze 18 tot 20 minuten in de oven.",
+    "Halveer het witloof in de lengte en stoof het afgedekt 20 minuten in boter met een snuifje suiker, peper en zout.",
+    "Bak de krieltjes goudbruin in olie, ongeveer 15 minuten.",
+    "Blus de pan van de kwartels met appelsap, voeg de druiven toe en laat 3 minuten inkoken. Schep de saus over de kwartels."
+   ]
+  },
+  {
+   "id": "lasagne-butternut-spek",
+   "naam": "Ovenlasagne met butternut, spek en roomkaas",
+   "tijd": 50,
+   "eiwit": "varken",
+   "personen": 3,
+   "ing": [
+    {
+     "n": "Lasagnebladen (vers of gedroogd)",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "verse lasagne",
+      "lasagne vers*",
+      "lasagne"
+     ],
+     "x": [
+      "bolognese",
+      "verde",
+      "ricotta",
+      "spinazie",
+      "zalm",
+      "groenten",
+      "kip",
+      "vegetarische"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Bereidingen",
+      "Zuivel",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Butternut",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "butternutpompoen",
+      "butternut"
+     ],
+     "x": [
+      "soep",
+      "puree",
+      "blokjes",
+      "bio",
+      "freshbox"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Verse roomkaas natuur",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "verse roomkaas natuur",
+      "roomkaas natuur"
+     ],
+     "x": [
+      "light",
+      "kruiden",
+      "look",
+      "bieslook",
+      "vegan",
+      "plan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Uien",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Melk",
+     "q": 400,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Schil de butternut, snij in blokjes en rooster 20 minuten met wat olie, peper en zout.",
+    "Bak de spekblokjes knapperig, voeg de gesnipperde ui toe en bak 3 minuten mee.",
+    "Maak een witte saus: smelt de boter, roer de bloem erdoor, voeg al roerend de melk toe en laat binden. Roer de roomkaas erdoor en kruid met nootmuskaat en peper (weinig zout: het spek is al zout).",
+    "Prak de helft van de pompoen grof en meng met de rest van de blokjes en het spek.",
+    "Bouw op in een ovenschaal: saus, bladeren, pompoen-spek, saus, en zo verder. Eindig met saus en kaas.",
+    "Bak 25 minuten op 190 °C tot de bovenkant goudbruin is. Verse bladeren hoef je niet voor te koken."
+   ]
+  },
+  {
+   "id": "lasagne-witloof-spek",
+   "naam": "Witloof-spek lasagne met kaassaus",
+   "tijd": 50,
+   "eiwit": "varken",
+   "personen": 3,
+   "ing": [
+    {
+     "n": "Lasagnebladen (vers of gedroogd)",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "verse lasagne",
+      "lasagne vers*",
+      "lasagne"
+     ],
+     "x": [
+      "bolognese",
+      "verde",
+      "ricotta",
+      "spinazie",
+      "zalm",
+      "groenten",
+      "kip",
+      "vegetarische"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Bereidingen",
+      "Zuivel",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Witloof",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "witloof"
+     ],
+     "x": [
+      "saus",
+      "kip",
+      "gehaktschotel",
+      "gekarameliseerde",
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Melk",
+     "q": 500,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snij het witloof in reepjes (verwijder het bittere kegeltje) en stoof het 10 minuten met de spekblokjes tot het vocht verdampt is. Anders wordt de lasagne waterig.",
+    "Maak een kaassaus: smelt de boter, roer de bloem erdoor, voeg al roerend de melk toe en laat binden. Roer de helft van de kaas erdoor en kruid met nootmuskaat en peper.",
+    "Bouw op: saus, bladeren, witloof-spek, saus, en zo verder. Eindig met saus en de rest van de kaas.",
+    "Bak 25 tot 30 minuten op 190 °C."
+   ]
+  },
+  {
+   "id": "lasagnelinten-savooikool-spek",
+   "naam": "Lasagnelinten met savooikool, aardappel en spek",
+   "tijd": 30,
+   "eiwit": "varken",
+   "personen": 3,
+   "ing": [
+    {
+     "n": "Lasagnebladen (vers of gedroogd)",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "verse lasagne",
+      "lasagne vers*",
+      "lasagne"
+     ],
+     "x": [
+      "bolognese",
+      "verde",
+      "ricotta",
+      "spinazie",
+      "zalm",
+      "groenten",
+      "kip",
+      "vegetarische"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Bereidingen",
+      "Zuivel",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Savooikool",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "savooikool",
+      "groen kool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 80,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snij de lasagnebladeren in linten van 2 cm breed. Snij een halve kool in reepjes en de aardappelen in blokjes van 1 cm.",
+    "Kook de aardappelen 8 minuten in gezouten water. Voeg de kool toe en kook 4 minuten mee. Doe er dan de lasagnelinten bij voor nog 2 tot 3 minuten.",
+    "Bak intussen de spekblokjes knapperig. Voeg de boter, geperste look en tijm toe en laat de boter licht bruinen.",
+    "Giet pasta, kool en aardappel af en schep ze om in de pan met spek en boter. Strooi de kaas erover en laat even smelten."
    ]
   }
  ]
