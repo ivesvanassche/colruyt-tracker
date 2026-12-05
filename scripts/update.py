@@ -533,7 +533,9 @@ def compute_recipes(products, latest, today):
                     "cpp": round(cpp / base, 2), "kar": round(cart, 2), "promo": promos, "mist": missing})
 
     # ---- weekmenu: 5 recepten, wisselend per week ----
-    y, w, _ = today.isocalendar()
+    # het menu loopt van maandag tot vrijdag: in het weekend plannen we al de komende week
+    plan_day = today + dt.timedelta(days=7 - today.weekday()) if today.weekday() >= 5 else today
+    y, w, _ = plan_day.isocalendar()
     week = f"{y}-W{w:02d}"
     menus = load_json(DATA / "menus.json", {})
     if week not in menus:
