@@ -14514,6 +14514,1955 @@
     "Bak intussen de spekblokjes knapperig. Voeg de boter, geperste look en tijm toe en laat de boter licht bruinen.",
     "Giet pasta, kool en aardappel af en schep ze om in de pan met spek en boter. Strooi de kaas erover en laat even smelten."
    ]
+  },
+  {
+   "id": "gratin-broccoli-worst",
+   "naam": "Gratin met broccoli, worst en kaassaus",
+   "tijd": 45,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Verse worsten (varken-kalf)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "verse worsten varken kalf",
+      "verse worsten"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Broccoli",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "broccoli in roosjes",
+      "broccoli roosjes",
+      "broccoli"
+     ],
+     "x": [
+      "puree",
+      "aardappelpuree",
+      "mix",
+      "kalkoen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Halfvolle melk",
+     "q": 800,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Schil de aardappelen, snij ze in stukken en kook ze 20 minuten in gezouten water. Doe na 10 minuten de broccoliroosjes erbij. Giet af.",
+    "Verwarm de oven voor op 180 °C. Bak de worsten in wat olie in ongeveer 10 minuten gaar.",
+    "Maak een witte saus: smelt de boter, roer de bloem erdoor, voeg al roerend de koude melk toe en laat binden. Kruid met nootmuskaat, peper en zout.",
+    "Leg aardappelen en broccoli in een ovenschaal, de worsten erop en giet de saus erover.",
+    "Bestrooi met geraspte kaas en bak 15 minuten in de oven, de laatste 3 minuten onder de grill."
+   ]
+  },
+  {
+   "id": "preigratin-kip",
+   "naam": "Preigratin met kip en aardappelen",
+   "tijd": 50,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kippenblokjes",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kippenblokjes"
+     ],
+     "x": [
+      "curry",
+      "gemarineerd"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Prei (diepvries, gesneden)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "preiwit gesneden",
+      "prei gesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Halfvolle melk",
+     "q": 700,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (kip)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon kip"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kipkruiden",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden kip"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 180 °C. Schil de aardappelen en snij ze in schijfjes.",
+    "Kook aardappelschijfjes, diepvriesprei en melk samen met het verkruimelde bouillonblokje 15 minuten.",
+    "Bak intussen de kippenblokjes 2 minuten in olie met de kipkruiden.",
+    "Schep aardappelen, prei en kip samen in een ovenschaal, kruid met peper en zout en bestrooi met geraspte kaas.",
+    "Bak 20 minuten in de oven."
+   ]
+  },
+  {
+   "id": "gevulde-courgette-gehakt",
+   "naam": "Gevulde courgettes met gehakt en linguine in tomatensaus",
+   "tijd": 70,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 750,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Courgettes",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "courgetten",
+      "courgette"
+     ],
+     "x": [
+      "ronde",
+      "gele",
+      "schijfjes",
+      "bio",
+      "olvarit",
+      "kip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Champignons",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Rode paprika",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "rode paprika",
+      "paprika mix",
+      "paprika"
+     ],
+     "x": [
+      "chips",
+      "gegrilde",
+      "reepjes",
+      "poeder",
+      "saus",
+      "kruiden",
+      "gevuld*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Linguine",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "linguine"
+     ],
+     "x": [
+      "scampi"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Tomatensaus (passata)",
+     "q": 400,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Geraspte gruyère",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "gruyere geraspt",
+      "gruyere rasp"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Peterselie",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "peterselie"
+     ],
+     "x": [
+      "bio",
+      "fijngesneden",
+      "gehakte"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sjalot",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "sjalotten"
+     ],
+     "x": [
+      "bio",
+      "vlecht"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Oregano",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Snij paprika en champignons klein, hak peterselie en de helft van de look fijn en meng dat met wat paprikapoeder (en eventueel een scheut tabasco) onder het gehakt.",
+    "Halveer de courgettes in de lengte en hol ze uit tot op 1 cm van de rand. Vul ze met het gehaktmengsel en leg ze in een ovenschaal.",
+    "Bestrooi met de gruyère, dek af met aluminiumfolie en bak 25 minuten. Haal de folie weg en bak nog 10 minuten.",
+    "Kook intussen de linguine beetgaar. Stoof de gesnipperde sjalot en de rest van de look in olie, voeg de tomatensaus toe en meng de pasta erdoor. Kruid met oregano, peper en zout."
+   ]
+  },
+  {
+   "id": "wraps-pitavlees-gegratineerd",
+   "naam": "Gegratineerde wraps met pitavlees en groenten",
+   "tijd": 25,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Vlees voor pita",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "vlees voor pita",
+      "gyros varken"
+     ],
+     "x": [
+      "pakket",
+      "durum"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Rode paprika's",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "paprika mix",
+      "rode paprika",
+      "paprika"
+     ],
+     "x": [
+      "chips",
+      "gegrilde",
+      "reepjes",
+      "poeder",
+      "saus",
+      "kruiden",
+      "gevuld*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aubergine",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "aubergine"
+     ],
+     "x": [
+      "bio",
+      "moussaka",
+      "crème",
+      "creme",
+      "spr"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Plattekaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "plattekaas"
+     ],
+     "x": [
+      "fruit*",
+      "aardbei*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Wraps (8 stuks)",
+     "q": 480,
+     "u": "g",
+     "z": [
+      "tortillas",
+      "wraps",
+      "tortilla wraps"
+     ],
+     "x": [
+      "chips",
+      "nacho",
+      "cheese",
+      "sweet",
+      "chili"
+     ],
+     "c": [
+      "Brood",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Maïs (blik)",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "zoete mais",
+      "mais blik"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Oregano",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snij de aubergine in blokjes, de paprika's in reepjes en snipper ui en look. Spoel de maïs en laat uitlekken. Verwarm de oven (grill) voor op 180 °C.",
+    "Bak ui en look 1 minuut in olie, voeg het pitavlees toe en bak 2 à 3 minuten.",
+    "Voeg aubergine en paprika toe en bak nog 5 minuten. Roer maïs en plattekaas erdoor en kruid met paprikapoeder, oregano, peper en zout.",
+    "Verdeel de vulling over de wraps, rol op en leg ze met de naad naar onder in een ovenschaal.",
+    "Bestrooi met geraspte kaas en zet 3 à 5 minuten onder de grill."
+   ]
+  },
+  {
+   "id": "aardappelgratin-kip-spruiten",
+   "naam": "Aardappelgratin met kip, spruiten en paprika",
+   "tijd": 50,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kippenblokjes",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kippenblokjes"
+     ],
+     "x": [
+      "curry",
+      "gemarineerd"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Paprikareepjes (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "paprika reepjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui fijngesneden (diepvries)",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "ui fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Spruiten",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "spruiten"
+     ],
+     "x": [
+      "gekuist"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Voorgekookte aardappelblokjes",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "aardappelblok voorgekookt",
+      "aardappelblokjes"
+     ],
+     "x": [
+      "zoete"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 200,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 180 °C. Snij de spruiten fijn en snipper de look.",
+    "Stoof ui, look en spruiten 6 minuten in een klontje boter. Kruid met peper, zout en nootmuskaat, voeg de paprikareepjes toe en stoof nog 2 minuten.",
+    "Bak de kippenblokjes goudbruin in boter, kruid met paprikapoeder, peper en zout en roerbak de aardappelblokjes nog 2 minuten mee.",
+    "Doe kip, aardappelen en groenten in een ovenschaal, meng de helft van de kaas erdoor, giet de room erover en strooi de rest van de kaas erop.",
+    "Bak 25 à 30 minuten in de oven."
+   ]
+  },
+  {
+   "id": "ovenpasta-prei-spek-kaassaus",
+   "naam": "Ovenpasta met prei, spek en blauwekaassaus",
+   "tijd": 45,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Pasta (rigatoni of penne)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "rigatoni",
+      "penne rigate",
+      "penne"
+     ],
+     "x": [
+      "volkoren",
+      "pesto",
+      "groen",
+      "brochettepennen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Spekreepjes natuur",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "spekreepjes natuur",
+      "spekreepjes",
+      "spekblokjes"
+     ],
+     "x": [
+      "veg*",
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Prei",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "prei"
+     ],
+     "x": [
+      "room",
+      "brik",
+      "bio",
+      "preiwit"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Geraspte mozzarella",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "mozzarella geraspt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Cambozola (blauwe kaas)",
+     "q": 75,
+     "u": "g",
+     "z": [
+      "cambozola"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Halfvolle melk",
+     "q": 500,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Snij de prei in fijne ringen en kook de pasta beetgaar.",
+    "Stoof de prei 10 minuten in een klontje boter en kruid met peper, zout en nootmuskaat. Bak de spekreepjes knapperig zonder vetstof.",
+    "Maak een witte saus met de rest van de boter, de bloem en de melk. Laat de cambozola erin smelten en kruid met peper en zout.",
+    "Meng pasta, prei en spek in een ovenschaal, giet de kaassaus erover en bestrooi met de geraspte mozzarella.",
+    "Bak 20 minuten in de oven."
+   ]
+  },
+  {
+   "id": "gnocchi-groenteschotel-oven",
+   "naam": "Zuiderse groenteschotel met gnocchi uit de oven",
+   "tijd": 40,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gnocchi",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "gnocchi"
+     ],
+     "x": [
+      "bakken",
+      "rana"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Courgette",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "courgetten",
+      "courgette"
+     ],
+     "x": [
+      "ronde",
+      "gele",
+      "schijfjes",
+      "bio",
+      "olvarit",
+      "kip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Paprika's",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "paprika mix",
+      "rode paprika",
+      "paprika"
+     ],
+     "x": [
+      "chips",
+      "gegrilde",
+      "reepjes",
+      "poeder",
+      "saus",
+      "kruiden",
+      "gevuld*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Snijbonen",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "snijbonen"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Kikkererwten (blik)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "kikkererwten blik",
+      "kikkererwten"
+     ],
+     "x": [
+      "oro",
+      "1kg",
+      "500g"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Passata",
+     "q": 500,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mozzarella",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "mozzarella"
+     ],
+     "x": [
+      "pizza",
+      "ristorante",
+      "gnocci",
+      "mini",
+      "rana"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Italiaanse kruiden",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "italiaanse kruiden",
+      "kruiden italiaanse"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Snij courgette en paprika in stukken, meng met wat olie, peper en zout en rooster 15 minuten in de oven. Zet de oven dan op 180 °C.",
+    "Snij de snijbonen in schuine stukken van 3 cm en kook ze 5 minuten. Spoel af onder koud water. Spoel ook de kikkererwten.",
+    "Meng gnocchi, kikkererwten, geroosterde groenten en snijbonen in een ovenschaal met de passata, de Italiaanse kruiden en peper.",
+    "Verdeel de mozzarella in stukjes en de geraspte kaas erover en bak 20 minuten in de oven."
+   ]
+  },
+  {
+   "id": "groentelasagne-veggiegehakt",
+   "naam": "Groentelasagne met veggiegehakt (zonder pasta)",
+   "tijd": 70,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Veggie gehakt",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "veggie gehakt",
+      "vegetarisch gehakt"
+     ],
+     "c": [
+      "Bereidingen",
+      "Diepvries",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Courgettes",
+     "q": 900,
+     "u": "g",
+     "z": [
+      "courgetten",
+      "courgette"
+     ],
+     "x": [
+      "ronde",
+      "gele",
+      "schijfjes",
+      "bio",
+      "olvarit",
+      "kip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aubergines",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "aubergine"
+     ],
+     "x": [
+      "bio",
+      "moussaka",
+      "crème",
+      "creme",
+      "spr"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Mozzarella",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "mozzarella"
+     ],
+     "x": [
+      "pizza",
+      "ristorante",
+      "gnocci",
+      "mini",
+      "rana"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Passata",
+     "q": 690,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Spaghettikruiden (oregano)",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snij courgettes en aubergines in dunne schijfjes, bestrooi met zout en laat 15 minuten uitlekken. Spoel en dep droog. Snij de mozzarella in plakjes.",
+    "Verwarm de oven voor op 180 °C. Bak gesnipperde ui en look glazig in olie, voeg veggiegehakt, passata, kruiden en peper toe en laat 10 minuten sudderen.",
+    "Vet een ovenschaal in en leg laagjes: aubergine, saus, mozzarella, courgette. Herhaal tot alles op is.",
+    "Eindig met de geraspte kaas en bak 40 minuten in de oven."
+   ]
+  },
+  {
+   "id": "visgratin-andijvie-puree",
+   "naam": "Visgratin met andijvie en puree",
+   "tijd": 60,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Witvis (kabeljauw of pollak, diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "atl kabeljauw",
+      "kabeljauw",
+      "alaska pollak"
+     ],
+     "x": [
+      "gepan*",
+      "gepaneerde"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Andijvie",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "andijvie"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Aardappelen",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Halfvolle melk",
+     "q": 800,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paneermeel",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "paneermeel"
+     ],
+     "x": [
+      "peterselie"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de vis half ontdooien en dep droog. Verwarm de oven voor op 180 °C.",
+    "Kook de aardappelen 20 minuten gaar en pureer met een klontje boter. Kruid met nootmuskaat, peper en zout.",
+    "Snij de andijvie in repen en laat 10 minuten slinken in een klontje boter.",
+    "Maak een witte saus met boter, bloem en melk. Roer de helft van de kaas en het sap van een halve citroen erdoor.",
+    "Leg puree, andijvie en vis in lagen in een ovenschaal, een schijfje citroen op elk stuk vis. Giet de saus erover, strooi de rest van de kaas en het paneermeel erop en bak 20 à 25 minuten."
+   ]
+  },
+  {
+   "id": "groentegratin-witvis-pastinaak",
+   "naam": "Winterse groentegratin met witvis",
+   "tijd": 80,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Witvis (Alaska pollak, diepvries)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "alaska pollak graatl",
+      "alaska pollak",
+      "koolvis"
+     ],
+     "x": [
+      "gepan*",
+      "gepaneerde",
+      "fishstick"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Pastinaak",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "pastinaak"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Zoete aardappelen",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "zoete aardappel los",
+      "zoete aardappel"
+     ],
+     "x": [
+      "kruiden",
+      "oven",
+      "dip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Prei",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "prei"
+     ],
+     "x": [
+      "room",
+      "brik",
+      "bio",
+      "preiwit"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 300,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 80,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de vis half ontdooien en dep droog. Verwarm de oven voor op 180 °C.",
+    "Schil pastinaak en zoete aardappel en snij ze in heel dunne schijfjes. Snij de prei in ringen.",
+    "Stoof de prei 5 minuten in olie, bestrooi met de bloem, giet de room erbij en laat binden. Kruid met nootmuskaat, peper en zout en roer de helft van de kaas erdoor.",
+    "Beboter een ovenschaal, leg de groenteschijfjes dakpansgewijs, de vis erop en giet de preisaus erover.",
+    "Bestrooi met de rest van de kaas en bak 50 minuten in de oven."
+   ]
   }
  ]
 }

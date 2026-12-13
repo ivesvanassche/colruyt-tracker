@@ -54,7 +54,7 @@ Open daarna http://localhost:8000. Je hebt enkel Python 3.9+ nodig, zonder extra
 
 ## Weekmenu & recepten
 
-Tabblad **Weekmenu**: elke week 5 avondmaaltijden uit `recepten.json` (80 budgetrecepten).
+Tabblad **Weekmenu**: elke week 5 avondmaaltijden uit `recepten.json` (ruim 100 budgetrecepten).
 - Elk ingrediënt wordt gekoppeld aan het Colruyt-product dat het minst kost voor de hoeveelheid die je nodig hebt.
 - De keuze van het weekmenu gebeurt bij de eerste run van de week, met wat variatie: goedkope recepten en promo's krijgen voorrang, er is minstens 1 vegetarisch gerecht, hetzelfde soort vlees of vis komt maximaal 2× voor, en de recepten van de vorige 2 weken worden zoveel mogelijk vermeden.
 - Op de site kies je het aantal personen. Met "Ander recept" wissel je een dag, en je kunt een ingrediënt of de hele week op je lijstje zetten (gelijke producten worden samengeteld).
