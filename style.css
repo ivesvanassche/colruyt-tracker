@@ -106,6 +106,9 @@ table.ings td.prc { text-align:right; white-space:nowrap; }
 table.ings tr.v td { color:var(--muted); }
 table.ings .prod { font-size:12px; color:var(--muted); }
 ol.steps { padding-left:20px; } ol.steps li { margin-bottom:6px; }
+.phonebox { display:flex; gap:12px; align-items:center; background:var(--accent-soft); border-radius:var(--radius); padding:10px; margin:10px 0; font-size:14px; word-break:break-all; }
+.phonebox .qr { flex:none; width:130px; background:#fff; border-radius:8px; }
+.phonebox .qr svg { display:block; width:100%; height:auto; }
 .rtools { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
 .row.rrow { grid-template-columns:1fr auto; }
 #toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(30px); background:var(--ink); color:var(--card); padding:10px 16px; border-radius:10px; opacity:0; transition:.25s; pointer-events:none; z-index:20; }

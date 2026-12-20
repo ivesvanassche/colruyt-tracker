@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e2001a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Recepten</title>
+<style>
+:root { --bg:#f6f5f1; --card:#fff; --ink:#1d1d1b; --muted:#6b6a66; --line:#e4e2dc; --accent:#e2001a; --soft:#fde8ea; --ok:#15803d; --fs:19px; }
+@media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ecebe6; --muted:#9a9891; --line:#2f2e2b; --soft:#3a1519; --ok:#4ade80; } }
+* { box-sizing:border-box; }
+body { margin:0; font:var(--fs)/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+header { position:sticky; top:0; z-index:2; background:var(--accent); color:#fff; padding:calc(10px + env(safe-area-inset-top)) 12px 10px; display:flex; align-items:center; gap:8px; }
+header h1 { margin:0; font-size:20px; flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+header a, header button { color:#fff; background:rgba(255,255,255,.18); border:0; border-radius:10px; font:inherit; font-size:16px; padding:6px 11px; text-decoration:none; cursor:pointer; }
+main { padding:10px 12px 60px; max-width:680px; margin:0 auto; }
+a { color:inherit; }
+.hidden { display:none !important; }
+h2 { font-size:15px; color:var(--muted); margin:20px 4px 8px; font-weight:600; }
+.muted { color:var(--muted); }
+.empty { text-align:center; color:var(--muted); padding:40px 16px; }
+/* overzicht */
+.row { display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:6px; text-decoration:none; }
+.row .d { flex:none; width:34px; font-weight:700; color:var(--accent); font-size:15px; }
+.row .t { flex:1; min-width:0; }
+.row .n { font-weight:600; }
+.row .s { font-size:14px; color:var(--muted); }
+.row.today { border-color:var(--accent); background:var(--soft); }
+input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); margin:4px 0 8px; }
+/* kookweergave */
+.meta { color:var(--muted); font-size:15px; margin:6px 2px 4px; }
+.tools { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0 4px; }
+.pers { display:flex; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.pers button, .tbtn { font:inherit; font-size:18px; min-width:44px; height:44px; border:0; background:var(--card); color:var(--ink); cursor:pointer; }
+.pers span { padding:0 8px; font-size:16px; white-space:nowrap; }
+.tbtn { border:1px solid var(--line); border-radius:12px; padding:0 12px; font-size:16px; }
+.tbtn.on { background:var(--ok); color:#fff; border-color:var(--ok); }
+.ing, .step { display:flex; gap:12px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:6px; cursor:pointer; user-select:none; -webkit-tap-highlight-color:transparent; }
+.ing .q { flex:none; min-width:80px; font-weight:700; }
+.ing .x { font-size:.8em; color:var(--muted); }
+.ing.done, .step.done { opacity:.45; }
+.ing.done .nm { text-decoration:line-through; }
+.step .nr { flex:none; width:32px; height:32px; border-radius:50%; background:var(--line); display:grid; place-items:center; font-weight:700; font-size:16px; }
+.step.cur { border:2px solid var(--accent); background:var(--soft); }
+.step.cur .nr { background:var(--accent); color:#fff; }
+.step.done .nr { background:var(--ok); color:#fff; }
+.step .tx { flex:1; }
+.big { display:block; width:100%; font:inherit; font-size:17px; padding:12px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); margin-top:14px; cursor:pointer; }
+.klaar { text-align:center; font-size:1.2em; padding:14px; color:var(--ok); font-weight:700; }
+</style>
+</head>
+<body>
+<header><a id="back" href="#" class="hidden" aria-label="Terug">←</a><h1 id="title">Recepten</h1><a href="lijst.html" id="toList">🛒 Lijst</a></header>
+<main id="main"><p class="empty">Laden…</p></main>
+
+<script src="sync.js?v=8"></script>
+<script>
+{
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const get = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } };
+  // lokale instellingen (niet gesynchroniseerd: geen "colruyt-"-prefix)
+  const setLocal = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+  const DAYS = ["Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag"];
+  const EIWIT = { vega: "Vegetarisch", vis: "Vis", kip: "Kip", gehakt: "Gehakt", varken: "Varken", rund: "Rund", gevogelte: "Gevogelte" };
+  const SIZES = [16, 19, 22, 26, 30];
+  let R = null, q = "";
+
+  function fmtAmt(v, u) {
+    if (u === "st") { const x = Math.round(v * 2) / 2; return `${String(x).replace(".", ",")} st`; }
+    if (v >= 1000) return `${(v / 1000).toFixed(v % 1000 ? 2 : 0).replace(".", ",").replace(/,?0+$/, "")} ${u === "ml" ? "l" : "kg"}`;
+    return `${Math.round(v / (v > 100 ? 10 : 1)) * (v > 100 ? 10 : 1)} ${u}`;
+  }
+  const byId = (id) => R.recepten.find(r => r.id === id);
+  function menu() {
+    const own = get("colruyt-menu-" + R.week, null);
+    const ids = (own && own.length === 5 ? own : R.menu).filter(byId);
+    return ids.length ? ids : R.menu;
+  }
+  const params = () => new URLSearchParams(location.hash.slice(1));
+  function applySize() { document.documentElement.style.setProperty("--fs", SIZES[get("recept-tekst", 1)] + "px"); }
+
+  // ---- scherm aanhouden tijdens het koken ----
+  let lock = null, wantLock = get("recept-wakker", true);
+  async function setLock(on) {
+    wantLock = on; setLocal("recept-wakker", on);
+    try {
+      if (on && !lock && "wakeLock" in navigator && document.visibilityState === "visible" && params().get("r")) {
+        lock = await navigator.wakeLock.request("screen");
+        lock.addEventListener("release", () => { lock = null; updLockBtn(); });
+      } else if (!on && lock) { await lock.release(); lock = null; }
+    } catch { lock = null; }
+    updLockBtn();
+  }
+  function updLockBtn() {
+    const b = $("#wake"); if (!b) return;
+    if (!("wakeLock" in navigator)) { b.textContent = "Scherm aan: niet ondersteund"; b.disabled = true; return; }
+    b.classList.toggle("on", !!lock); b.textContent = lock ? "☀ Scherm blijft aan" : "☀ Scherm aanhouden";
+  }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && wantLock && params().get("r")) setLock(true); });
+
+  // ---- overzicht ----
+  function renderList() {
+    $("#title").textContent = "Recepten"; $("#back").classList.add("hidden");
+    const ids = menu(), d = new Date().getDay(), today = d >= 1 && d <= 5 ? d - 1 : -1;
+    const row = (r, label, cls) => `<a class="row${cls || ""}" href="#r=${encodeURIComponent(r.id)}">
+      ${label != null ? `<span class="d">${label}</span>` : ""}
+      <span class="t"><div class="n">${esc(r.naam)}</div><div class="s">${r.tijd} min · ${esc(EIWIT[r.eiwit] || r.eiwit)}</div></span><span class="muted">›</span></a>`;
+    const nq = norm(q);
+    const all = R.recepten.filter(r => !nq || norm(r.naam + " " + r.ing.map(e => e.n).join(" ")).includes(nq))
+      .sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
+    $("#main").innerHTML = (nq ? "" : `<h2>Weekmenu deze week</h2>` + ids.map((id, i) => row(byId(id), DAYS[i].slice(0, 2), i === today ? " today" : "")).join("")) +
+      `<h2>Alle recepten</h2><input type="search" id="q" placeholder="Zoek recept of ingrediënt…" value="${esc(q)}" autocomplete="off">` +
+      (all.length ? all.map(r => row(r)).join("") : `<p class="empty">Geen recept gevonden.</p>`);
+    const inp = $("#q");
+    inp.oninput = () => { q = inp.value; const pos = inp.selectionStart; renderList(); const n = $("#q"); n.focus(); n.setSelectionRange(pos, pos); };
+  }
+
+  // ---- kookweergave ----
+  function progress(id) { const p = get("recept-voortgang", {}); return p[id] || { i: [], s: [] }; }
+  function saveProgress(id, pr) { const p = get("recept-voortgang", {}); p[id] = pr; setLocal("recept-voortgang", p); }
+
+  function renderRecipe(id) {
+    const r = byId(id);
+    if (!r) { $("#main").innerHTML = `<p class="empty">Recept niet gevonden.<br><br><a href="#">Naar alle recepten</a></p>`; return; }
+    const n = Number(params().get("n")) || get("colruyt-personen", 2);
+    const pr = progress(id);
+    const cur = r.stappen.findIndex((_, i) => !pr.s.includes(i));
+    $("#title").textContent = r.naam; $("#back").classList.remove("hidden");
+    document.title = r.naam;
+    const ings = r.ing.map((e, i) => `<div class="ing${pr.i.includes(i) ? " done" : ""}" data-i="${i}">
+      <span class="q">${fmtAmt(e.q * n / (r.personen || 4), e.u)}</span><span class="nm">${esc(e.n)}${e.v ? ' <span class="x">(voorraadkast)</span>' : ""}</span></div>`).join("");
+    const steps = r.stappen.map((s, i) => `<div class="step${pr.s.includes(i) ? " done" : ""}${i === cur ? " cur" : ""}" data-s="${i}">
+      <span class="nr">${pr.s.includes(i) ? "✓" : i + 1}</span><span class="tx">${esc(s)}</span></div>`).join("");
+    $("#main").innerHTML = `
+      <div class="meta">${r.tijd} min · ${esc(EIWIT[r.eiwit] || r.eiwit)}</div>
+      <div class="tools">
+        <div class="pers"><button id="pMin" aria-label="Minder personen">−</button><span>${n} ${n === 1 ? "persoon" : "pers."}</span><button id="pPlus" aria-label="Meer personen">+</button></div>
+        <button class="tbtn" id="aMin" aria-label="Kleinere tekst">A−</button><button class="tbtn" id="aPlus" aria-label="Grotere tekst">A+</button>
+        <button class="tbtn" id="wake"></button>
+      </div>
+      <h2>Ingrediënten <span class="muted">· tik om af te vinken</span></h2>${ings}
+      <h2>Bereiding <span class="muted">· tik als een stap klaar is</span></h2>${steps}
+      ${cur === -1 ? `<div class="klaar">Klaar! Smakelijk 🍽</div>` : ""}
+      <button class="big" id="reset">Opnieuw beginnen (vinkjes wissen)</button>`;
+    const setN = (v) => { const p = params(); p.set("n", Math.max(1, Math.min(12, v))); history.replaceState(null, "", "#" + p.toString()); renderRecipe(id); };
+    $("#pMin").onclick = () => setN(n - 1);
+    $("#pPlus").onclick = () => setN(n + 1);
+    const size = (d) => { setLocal("recept-tekst", Math.max(0, Math.min(SIZES.length - 1, get("recept-tekst", 1) + d))); applySize(); };
+    $("#aMin").onclick = () => size(-1);
+    $("#aPlus").onclick = () => size(1);
+    $("#wake").onclick = () => setLock(!lock);
+    $("#reset").onclick = () => { saveProgress(id, { i: [], s: [] }); renderRecipe(id); window.scrollTo({ top: 0 }); };
+    $("#main").onclick = (e) => {
+      const el = e.target.closest("[data-i],[data-s]"); if (!el) return;
+      const p = progress(id), key = el.dataset.i != null ? "i" : "s", v = Number(el.dataset[key]);
+      p[key] = p[key].includes(v) ? p[key].filter(x => x !== v) : p[key].concat(v);
+      saveProgress(id, p); renderRecipe(id);
+      if (key === "s" && p.s.includes(v)) { const nx = document.querySelector(".step.cur"); if (nx) nx.scrollIntoView({ behavior: "smooth", block: "center" }); }
+    };
+    updLockBtn();
+    if (wantLock) setLock(true);
+  }
+
+  function route() {
+    if (!R) return;
+    const id = params().get("r");
+    if (id) renderRecipe(id);
+    else { $("#main").onclick = null; document.title = "Recepten"; if (lock) { lock.release(); lock = null; } renderList(); }
+  }
+  $("#back").onclick = (e) => { e.preventDefault(); location.hash = ""; };
+  window.addEventListener("hashchange", () => { route(); window.scrollTo({ top: 0 }); });
+
+  applySize();
+  fetch("data/recipes.json").then(r => r.json()).then(d => { R = d; route(); })
+    .catch(() => { $("#main").innerHTML = `<p class="empty">Kon de recepten niet laden.</p>`; });
+  // weekmenu en aantal personen komen via de synchronisatie van je pc
+  Sync.onChange(() => { if (R && !params().get("r")) renderList(); });
+  if (Sync.enabled) Sync.syncNow();
+}
+</script>
+</body>
+</html>

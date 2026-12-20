@@ -521,15 +521,30 @@ function openRecipe(id, have, nOverride) {
       <b>${eur(c.pp)}</b> per portie${have.size ? " (zonder wat je al hebt)" : ""} · in de winkel ± ${eur(c.cart)}</p>
     <div class="rtools">
       <button class="ghost" id="rToList">${have.size ? "Ontbrekende ingrediënten op lijstje" : "Ingrediënten op lijstje"}</button>
+      <button class="ghost" id="rPhone" title="Grote kookweergave op je gsm">📱 Op gsm tonen</button>
       ${ids.includes(r.id) ? "" : `<select id="rDay"><option value="">In weekmenu zetten op…</option>${DAYS.map((d, i) => `<option value="${i}">${d}</option>`).join("")}</select>`}
     </div>
+    <div id="rPhoneBox" class="phonebox hidden"></div>
     <table class="ings">${rows}</table>
     <p class="muted small">Prijs per ingrediënt = het deel dat je gebruikt. Daaronder: wat je in de winkel koopt.</p>
     <h3>Bereiding</h3><ol class="steps">${r.stappen.map(x => `<li>${esc(x)}</li>`).join("")}</ol>`;
   $("#rToList").onclick = () => addToList([r.id], { [r.id]: have }, n);
+  $("#rPhone").onclick = () => showRecipeQr(r.id, n);
   const sel = $("#rDay");
   if (sel) sel.onchange = () => { if (sel.value === "") return; const m = currentMenu().slice(); m[Number(sel.value)] = r.id; setMenu(m); $("#recipeDlg").close(); };
   $("#recipeDlg").showModal();
+}
+
+// QR-code naar de kookweergave (recept.html) om op je gsm te scannen
+function showRecipeQr(id, n) {
+  const box = $("#rPhoneBox");
+  if (!box.classList.toggle("hidden")) {
+    const url = location.href.replace(/[#?].*$/, "").replace(/index\.html$/, "").replace(/\/?$/, "/") + `recept.html#r=${encodeURIComponent(id)}&n=${n}`;
+    let qr = "";
+    try { const q = qrcode(0, "L"); q.addData(url); q.make(); qr = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); } catch {}
+    box.innerHTML = `${qr ? `<div class="qr">${qr}</div>` : ""}<div><b>Scan met je gsm</b> voor een grote kookweergave: ingrediënten en stappen afvinken, scherm blijft aan.<br>
+      <a href="${esc(url)}" target="_blank">${esc(url)}</a></div>`;
+  }
 }
 
 // ---------- basislijst ----------
