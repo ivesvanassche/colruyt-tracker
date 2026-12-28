@@ -16463,6 +16463,149 @@
     "Beboter een ovenschaal, leg de groenteschijfjes dakpansgewijs, de vis erop en giet de preisaus erover.",
     "Bestrooi met de rest van de kaas en bak 50 minuten in de oven."
    ]
+  },
+  {
+   "id": "rijst-kippengehakt-wokgroenten",
+   "naam": "Rijst met kippengehakt en wokgroenten",
+   "tijd": 25,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kippengehakt",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "kippengehakt"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Wokgroenten",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "wokgroenten",
+      "roerbakgroenten",
+      "wokmix"
+     ],
+     "x": [
+      "couscous",
+      "curry"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Rijst",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "langkorrelrijst",
+      "rijst basmati",
+      "basmatirijst",
+      "rijst thai"
+     ],
+     "x": [
+      "drink",
+      "rijstpap",
+      "pap",
+      "wafels",
+      "melk"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Currypoeder",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "kruiden curry"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (kip)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon kip"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de rijst volgens de verpakking.",
+    "Snipper de ui en bak 2 à 3 minuten in de olie in een wok of grote pan.",
+    "Voeg het gehakt toe en bak het op hoog vuur 5 à 6 minuten rul, tot het nergens meer roze is.",
+    "Strooi er de curry over, voeg de wokgroenten toe en roerbak 4 à 5 minuten.",
+    "Voeg een scheutje water en het verkruimelde bouillonblokje toe en laat 2 minuten pruttelen.",
+    "Roer de rijst erdoor en proef voor je zout toevoegt: gehakt en bouillon zijn al gezouten."
+   ]
   }
  ]
 }
