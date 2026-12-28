@@ -16606,6 +16606,135 @@
     "Voeg een scheutje water en het verkruimelde bouillonblokje toe en laat 2 minuten pruttelen.",
     "Roer de rijst erdoor en proef voor je zout toevoegt: gehakt en bouillon zijn al gezouten."
    ]
+  },
+  {
+   "id": "noedels-kippengehakt-wokgroenten",
+   "naam": "Noedels met kippengehakt en wokgroenten",
+   "tijd": 15,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kippengehakt",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "kippengehakt"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Wokgroenten",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "wokgroenten",
+      "roerbakgroenten",
+      "wokmix"
+     ],
+     "x": [
+      "couscous",
+      "curry"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Eiernoedels",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "eiermie",
+      "mie"
+     ],
+     "x": [
+      "kip",
+      "curry",
+      "teriyaki",
+      "kung",
+      "sesame",
+      "spicy",
+      "rijstnoedels"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 90,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 16,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 28,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 60,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de noedels volgens de verpakking en giet ze af.",
+    "Bak het gehakt op hoog vuur 5 à 6 minuten rul in de olie, tot het nergens meer roze is.",
+    "Voeg de fijngesneden look en de wokgroenten toe en bak 4 à 5 minuten mee.",
+    "Roer de noedels, sojasaus en honing erdoor en warm nog 1 minuut op.",
+    "Proef voor je zout toevoegt, want het gehakt is al gekruid."
+   ]
   }
  ]
 }
