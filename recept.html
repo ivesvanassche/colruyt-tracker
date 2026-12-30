@@ -108,8 +108,10 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
     const row = (r, label, cls) => `<a class="row${cls || ""}" href="#r=${encodeURIComponent(r.id)}">
       ${label != null ? `<span class="d">${label}</span>` : ""}
       <span class="t"><div class="n">${esc(r.naam)}</div><div class="s">${r.tijd} min · ${esc(EIWIT[r.eiwit] || r.eiwit)}</div></span><span class="muted">›</span></a>`;
-    const nq = norm(q);
-    const all = R.recepten.filter(r => !nq || norm(r.naam + " " + r.ing.map(e => e.n).join(" ")).includes(nq))
+    const nq = norm(q).trim(), terms = nq.split(/[^a-z0-9]+/).filter(Boolean);
+    // elk zoekwoord moet voorkomen; heel korte woorden ("ui", "ei") enkel als heel woord of meervoud
+    const text = (r) => norm(` ${r.naam} ${EIWIT[r.eiwit] || r.eiwit} ${r.ing.map(e => e.n).join(" ")} `).replace(/[^a-z0-9]+/g, " ");
+    const all = R.recepten.filter(r => { const x = text(r); return terms.every(t => t.length < 3 ? new RegExp(` ${t}(en|eren|tjes)? `).test(x) : x.includes(t)); })
       .sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
     $("#main").innerHTML = (nq ? "" : `<h2>Weekmenu deze week</h2>` + ids.map((id, i) => row(byId(id), DAYS[i].slice(0, 2), i === today ? " today" : "")).join("")) +
       `<h2>Alle recepten</h2><input type="search" id="q" placeholder="Zoek recept of ingrediënt…" value="${esc(q)}" autocomplete="off">` +
@@ -174,7 +176,7 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
   window.addEventListener("hashchange", () => { route(); window.scrollTo({ top: 0 }); });
 
   applySize();
-  fetch("data/recipes.json").then(r => r.json()).then(d => { R = d; route(); })
+  fetch("data/recipes.json", { cache: "no-cache" }).then(r => r.json()).then(d => { R = d; route(); })
     .catch(() => { $("#main").innerHTML = `<p class="empty">Kon de recepten niet laden.</p>`; });
   // weekmenu en aantal personen komen via de synchronisatie van je pc
   Sync.onChange(() => { if (R && !params().get("r")) renderList(); });

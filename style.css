@@ -70,6 +70,7 @@ button.danger { color:var(--accent); }
 .cols { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
 h2 { font-size:16px; margin:6px 0 10px; } h2.up { color:var(--up); } h2.down { color:var(--down); }
 h3 { font-size:15px; margin:18px 0 8px; }
+#allRecipesTitle { scroll-margin-top:210px; }
 .list.compact .row { grid-template-columns:40px 1fr auto; }
 .list.compact .row img, .list.compact .row .noimg { width:40px; height:40px; }
 .chartbox { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:12px; height:420px; }
