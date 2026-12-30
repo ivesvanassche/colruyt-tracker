@@ -17093,6 +17093,793 @@
     "Proef en kruid met peper en eventueel wat zout, een scheutje azijn of een snufje suiker.",
     "Schep in kommen en werk elke kom af met een eetlepel pesto."
    ]
+  },
+  {
+   "id": "spruitenhachee-spek-ei",
+   "naam": "Spruitenhachee met spek, krieltjes en spiegelei",
+   "tijd": 30,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Spruiten (diepvries)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "spruiten"
+     ],
+     "x": [
+      "gekuist"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Voorgekookte krieltjes",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "krieltje voorgekookt",
+      "krieltjes voorgekookt",
+      "minikrieltjes"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Eieren",
+     "q": 4,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de spruiten 6 à 8 minuten in gezouten water, giet af en laat goed uitdampen. Halveer de grootste.",
+    "Bak intussen de spekblokjes krokant in een grote pan zonder extra vet. Haal ze eruit en laat het vet in de pan.",
+    "Bak de fijngesneden ui en de krieltjes 8 minuten in het spekvet tot ze kleuren. Voeg de spruiten toe en bak nog 5 minuten op hoog vuur.",
+    "Roer de mosterd, honing, peper en het spek erdoor. Proef voor je zout toevoegt, want het spek is al zout.",
+    "Bak de eieren in de olie en leg op elk bord een spiegelei."
+   ]
+  },
+  {
+   "id": "kotelet-mosterdsaus-kool-krieltjes",
+   "naam": "Varkenskotelet met mosterdsaus, kool en krieltjes",
+   "tijd": 30,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Varkenskoteletten",
+     "q": 700,
+     "u": "g",
+     "z": [
+      "varkenskoteletten"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Voorgekookte krieltjes",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "krieltje voorgekookt",
+      "krieltjes voorgekookt",
+      "minikrieltjes"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Witte kool (geraspt)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "witte kool geraspt"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak de krieltjes 15 minuten goudbruin in de helft van de boter, met de geplette look, peper en zout.",
+    "Stoof de fijngesneden ui kort in de rest van de boter. Voeg de kool en een scheutje water toe en laat 10 minuten zachtjes stoven onder deksel. Kruid met peper en zout.",
+    "Dep de koteletten droog, kruid ze en bak ze in de olie 4 à 5 minuten per kant, tot ze gaar zijn. Laat ze rusten onder folie.",
+    "Roer de room, mosterd en een scheutje water door het bakvet en laat 2 minuten inkoken. Heb je dragon in huis, roer er dan wat door.",
+    "Verdeel de kool en krieltjes over de borden, leg de koteletten erbij en schep de saus erover."
+   ]
+  },
+  {
+   "id": "panlasagne-gehakt-chorizo",
+   "naam": "Snelle panlasagne met gehakt en chorizo",
+   "tijd": 30,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Chorizo pikant (sneetjes)",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "chorizo pikant sneetjes",
+      "chorizo zacht sneetjes"
+     ],
+     "c": [
+      "Bereidingen"
+     ],
+     "x": [
+      "pizza"
+     ]
+    },
+    {
+     "n": "Soepgroenten (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "soepgroenten"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Passata",
+     "q": 500,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Lasagnebladen",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "lasagne"
+     ],
+     "x": [
+      "bolognese",
+      "verde",
+      "ricotta",
+      "spinazie",
+      "zalm",
+      "groenten",
+      "kip",
+      "vegetarische"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Ricotta",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "ricotta"
+     ],
+     "x": [
+      "tortellini",
+      "lasagne",
+      "girasoli",
+      "ravioli"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mozzarella",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "mozzarella"
+     ],
+     "x": [
+      "pizza",
+      "ristorante",
+      "gnocci",
+      "mini",
+      "rana"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Italiaanse kruiden",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "italiaanse kruiden",
+      "kruiden italiaanse"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de chorizo in reepjes en bak ze kort uit in een brede, diepe pan zonder vet. Voeg het gehakt toe en bak het rul en gaar.",
+    "Voeg de fijngesneden look en de soepgroenten toe en bak 4 minuten mee.",
+    "Voeg de passata, 500 ml water, Italiaanse kruiden, peper en zout toe en breng aan de kook.",
+    "Breek de lasagnebladen in grote stukken en duw ze onder de saus. Laat 12 à 15 minuten zachtjes koken onder deksel tot ze gaar zijn. Roer af en toe en voeg water toe als het te droog wordt.",
+    "Schep de ricotta in toefjes erop, verdeel er stukjes mozzarella over en laat 3 minuten smelten onder deksel."
+   ]
+  },
+  {
+   "id": "harissavis-couscous-yoghurt",
+   "naam": "Pittige harissavis met couscous en yoghurtsaus",
+   "tijd": 25,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Alaska pollak (diepvries)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "alaska pollak",
+      "atl kabeljauw"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "gepan*",
+      "gepaneerde"
+     ]
+    },
+    {
+     "n": "Couscous",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "couscous"
+     ],
+     "x": [
+      "groenten",
+      "wokgroenten",
+      "volkoren",
+      "builtje"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Erwten (diepvries)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "erwten extra fijn",
+      "erwten"
+     ],
+     "x": [
+      "spliterwten",
+      "wortelen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Kerstomaten",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kerstomaten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Harissa",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "harissa"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "groen",
+      "abrikoos"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de vis ontdooien in de koelkast en dep hem droog. Verwarm de oven voor op 200 °C.",
+    "Meng de harissa met de olie, honing en het sap van een halve citroen. Schep de vis en de kerstomaten erdoor in een ovenschaal en bak 15 minuten, tot de vis gemakkelijk uit elkaar valt.",
+    "Kook intussen de erwten 3 minuten. Giet 250 ml kokend water over de couscous, laat 5 minuten afgedekt staan en maak los met een vork.",
+    "Roer de erwten en het sap van de andere halve citroen door de couscous. Kruid met peper en zout.",
+    "Meng de yoghurt met een scheutje water, peper en zout. Serveer de vis en tomaten op de couscous met de yoghurtsaus."
+   ]
+  },
+  {
+   "id": "linzensalade-kip-biet",
+   "naam": "Linzensalade met kip, rode biet en geitenkaas",
+   "tijd": 20,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Linzen (blik)",
+     "q": 530,
+     "u": "g",
+     "z": [
+      "blonde linzen",
+      "linzen blik"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Kipfilet",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Rode biet (schijven)",
+     "q": 340,
+     "u": "g",
+     "z": [
+      "rode biet schijven"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Slamix",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "slamix"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Zachte geitenkaas",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "geitenkaas zacht"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 60,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de kip in reepjes en bak ze 6 à 8 minuten in een scheutje olie tot ze door en door gaar zijn. Kruid met peper en zout.",
+    "Klop in een grote kom de mosterd, honing, azijn en de rest van de olie tot een dressing.",
+    "Spoel de linzen, laat ze uitlekken en schep ze samen met de sla door de dressing.",
+    "Verdeel over de borden met de warme kip en de uitgelekte bietjes. Verkruimel de geitenkaas erover en serveer met brood als je dat wilt."
+   ]
   }
  ]
 }
