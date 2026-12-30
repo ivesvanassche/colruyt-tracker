@@ -18346,6 +18346,132 @@
     "Bak de eieren in de rest van de olie, strooi er het sesamzaad over en bak tot ze naar je zin gaar zijn.",
     "Schep de noedels en de prei door de saus en leg op elke portie een ei. Lekker met wat chili-olie of chilivlokken als je die in huis hebt."
    ]
+  },
+  {
+   "id": "pizzettes-feta-rode-pesto-rucola",
+   "naam": "Pizzettes met feta, rode pesto, kappertjes en rucola",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Pizzadeeg",
+     "q": 550,
+     "u": "g",
+     "z": [
+      "pizzadeeg gist",
+      "vers pizzadeeg",
+      "pizzadeeg"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Rode pesto",
+     "q": 120,
+     "u": "g",
+     "z": [
+      "rode pesto"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Feta",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "feta"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Kappertjes",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "kappertjes azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Rucola",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "rucola"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mix",
+      "fijnproeversmix",
+      "trio"
+     ]
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 14,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 240 °C en laat de bakplaat mee opwarmen.",
+    "Verdeel het deeg in vier stukken en druk ze op bakpapier uit tot ovalen. Bestrijk ze met de rode pesto, maar laat een randje vrij.",
+    "Verkruimel de feta erover en verdeel de uitgelekte kappertjes. Schuif het bakpapier op de hete plaat en bak 12 à 15 minuten goudbruin en krokant.",
+    "Meng de rucola met de olie, het citroensap en wat peper.",
+    "Druppel de honing over de pizzettes en leg de rucola erop."
+   ]
   }
  ]
 }
