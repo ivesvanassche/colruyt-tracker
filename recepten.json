@@ -22570,6 +22570,248 @@
     "Verkruimel het bouillonblokje erover, giet er 200 ml water bij en laat 3 minuten inkoken. Zet het vuur laag en roer de rode pesto en de room erdoor.",
     "Meng de pasta, de kaas en een scheutje citroensap door de saus. Maak ze smeuïg met wat kookvocht en serveer met extra peper."
    ]
+  },
+  {
+   "id": "gehaktballetjes-bonen-tomaat-feta",
+   "naam": "Gehaktballetjes met feta in tomaten-bonensaus",
+   "tijd": 30,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Feta",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "feta"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Witte bonen (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Stokbrood",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "stokbrood wit voorgebakken",
+      "wit stokbrood",
+      "stokbrood"
+     ],
+     "x": [
+      "zuurdes*",
+      "meergr*",
+      "kruidenboter"
+     ],
+     "c": [
+      "Brood",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Paneermeel",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "paneermeel"
+     ],
+     "x": [
+      "peterselie"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kaneel (gemalen)",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden gemalen kaneel",
+      "gemalen kaneel"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Meng het paneermeel met 3 eetlepels vocht van de feta of water en laat 2 minuten staan. Kneed er het gehakt, de komijn en wat peper door en rol er een twintigtal kleine balletjes van.",
+    "Bak de balletjes in de olie in een ruime pan 5 minuten op vrij hoog vuur, tot ze rondom bruin zijn. Bak de grof gesneden ui de laatste 3 minuten mee. Bak intussen het brood af volgens de verpakking.",
+    "Voeg de geperste look en de kaneel toe en daarna de tomaten (gepelde plet je met een lepel). Laat 10 minuten pruttelen, tot de saus indikt en de balletjes gaar zijn.",
+    "Roer de afgespoelde bonen en een scheutje citroensap erdoor en laat nog 3 minuten opwarmen. Kruid met peper en weinig zout, want de feta is al zout.",
+    "Verkruimel de feta erover, strooi er de peterselie op en laat 2 minuten staan met het deksel op de pan. Serveer met het brood."
+   ]
   }
  ]
 }
