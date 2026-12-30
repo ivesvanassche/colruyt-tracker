@@ -22339,6 +22339,237 @@
     "Warm de wraps intussen enkele seconden per kant op in een droge pan.",
     "Pluk de zalm in stukken. Beleg de wraps met de groenten, de zalm en de avocado, schep er wat yoghurtsaus over en vouw ze dicht."
    ]
+  },
+  {
+   "id": "pasta-champignons-rode-pesto-room",
+   "naam": "Romige pasta met champignons en rode pesto",
+   "tijd": 20,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Penne",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "penne rigate",
+      "penne"
+     ],
+     "x": [
+      "volkoren",
+      "brochettepennen",
+      "pesto",
+      "groen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Champignons",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Rode pesto",
+     "q": 95,
+     "u": "g",
+     "z": [
+      "rode pesto"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 70,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 200,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet het pastawater op. Bak de champignons in plakjes in de olie in een ruime pan op hoog vuur 7 à 8 minuten, tot het vocht verdampt is en ze bruin kleuren. Kruid pas daarna met peper en zout.",
+    "Kook intussen de pasta 1 minuut korter dan op de verpakking staat. Hou een kop kookvocht apart en giet af.",
+    "Bak de fijngesneden ui 3 minuten mee met de champignons. Voeg de geperste look, de tomatenpuree en de tijm toe en bak nog 1 minuut.",
+    "Verkruimel het bouillonblokje erover, giet er 200 ml water bij en laat 3 minuten inkoken. Zet het vuur laag en roer de rode pesto en de room erdoor.",
+    "Meng de pasta, de kaas en een scheutje citroensap door de saus. Maak ze smeuïg met wat kookvocht en serveer met extra peper."
+   ]
   }
  ]
 }
