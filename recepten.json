@@ -20118,6 +20118,194 @@
     "Bak 20 minuten, tot de saus borrelt en de feta kleurt. Bak het brood de laatste minuten mee, volgens de verpakking.",
     "Hak de pinda's grof, strooi ze erover en werk af met de honing. Serveer met het brood om de saus op te deppen."
    ]
+  },
+  {
+   "id": "ovenplaat-harissakip-pompoen-couscous",
+   "naam": "Ovenplaat met harissa-honingkip, pompoen en couscous",
+   "tijd": 35,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kippendijfilet",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kippendijfilet"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ],
+     "x": [
+      "ikbal"
+     ]
+    },
+    {
+     "n": "Pompoenblokjes (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "pompoen blokjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Broccoli",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "broccoli in roosjes",
+      "broccoli roosjes",
+      "broccoli"
+     ],
+     "x": [
+      "puree",
+      "aardappelpuree",
+      "mix",
+      "kalkoen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Couscous",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "couscous"
+     ],
+     "x": [
+      "groenten",
+      "wokgroenten",
+      "volkoren",
+      "builtje"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Harissa",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "harissa"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "groen",
+      "abrikoos"
+     ]
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 30,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Klop de olie, de honing, de azijn, de tijm en vier vijfde van de harissa los met peper en zout.",
+    "Snijd de kip in grote stukken. Verdeel de kip, de bevroren pompoen en de bevroren broccoli over een bakplaat met bakpapier. Schep de saus erdoor en spreid alles goed uit.",
+    "Bak 25 minuten, tot de kip gaar is en de groenten kleuren. Schep halfweg om en giet het vocht weg als er veel op de plaat staat.",
+    "Overgiet de couscous intussen met 300 ml kokend water en een snuf zout. Laat 5 minuten afgedekt wellen en roer los.",
+    "Roer de rest van de harissa door de yoghurt. Schep de couscous door de groenten op de plaat, zodat hij de saus opneemt, en serveer met de yoghurt."
+   ]
   }
  ]
 }
