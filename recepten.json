@@ -18472,6 +18472,187 @@
     "Meng de rucola met de olie, het citroensap en wat peper.",
     "Druppel de honing over de pizzettes en leg de rucola erop."
    ]
+  },
+  {
+   "id": "risotto-kip-mais-sojasaus",
+   "naam": "Risotto met kip, maïs en sojasaus",
+   "tijd": 30,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Risottorijst",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni rijst risotto",
+      "rijst risotto"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "original"
+     ]
+    },
+    {
+     "n": "Kippendijfilet",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "kippendijfilet"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ],
+     "x": [
+      "ikbal"
+     ]
+    },
+    {
+     "n": "Maïs (blik)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "zoete mais",
+      "mais blik"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (kip)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon kip"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "gratin mix kaas geraspt",
+      "geraspt kaas"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Los de bouillonblokjes op in 1 liter kokend water. Snijd de kip in reepjes en bak ze in de olie in een ruime pan 5 minuten goudbruin en haal ze eruit.",
+    "Fruit de fijngesneden ui 4 minuten in dezelfde pan. Bak de geperste look en de rijst 1 minuut mee, tot de korrels glanzen.",
+    "Giet er drie kwart van de bouillon bij en laat onder deksel 12 minuten zachtjes koken. Roer af en toe en giet bouillon bij als het droog wordt.",
+    "Voeg de kip en de uitgelekte maïs toe en laat nog 5 minuten koken, tot de rijst beetgaar en smeuïg is en de kip gaar.",
+    "Roer van het vuur de boter, de sojasaus en de kaas erdoor. Werk af met peper en citroensap. Proef voor je zout toevoegt."
+   ]
   }
  ]
 }
