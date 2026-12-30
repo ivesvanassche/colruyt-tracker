@@ -22992,6 +22992,214 @@
     "Roer de azijn en de bulgur erdoor en kruid met peper en eventueel zout. Snijd de uitgelekte rode biet in reepjes en schep ze er op het einde kort door, anders kleurt alles roze.",
     "Verdeel de chorizo en de peterselie erover. Serveer warm of lauw."
    ]
+  },
+  {
+   "id": "tortellinilasagne-spinazie",
+   "naam": "Snelle lasagne van tortellini en spinazie",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Tortellini met kaas (vers)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "boni tortellini kaas",
+      "boni tortellini ricotta"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Spinazie (diepvries)",
+     "q": 450,
+     "u": "g",
+     "z": [
+      "bladspinazie in porties",
+      "spinazie in porties",
+      "bladspinazie"
+     ],
+     "x": [
+      "roomsaus",
+      "room",
+      "puree",
+      "aardappelpuree",
+      "gehakte",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 125,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Italiaanse kruiden",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "italiaanse kruiden",
+      "kruiden italiaanse"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 5,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Fruit de fijngesneden ui 5 minuten in de olie in een ruime pan. Bak de geperste look, de kruiden en de sambal 1 minuut mee.",
+    "Voeg de tomaten toe (gepelde plet je met een lepel), samen met de honing en de bevroren spinazie. Laat 10 minuten pruttelen zonder deksel, tot de spinazie los is en de saus dik. Kruid met peper en zout.",
+    "Verwarm intussen de ovengrill voor. Kook de tortellini 1 minuut korter dan op de verpakking staat en giet ze goed af.",
+    "Meng de room met twee derde van de kaas en wat peper. Schep de helft van de saus in een ovenschaal, leg de tortellini erop en verdeel de rest van de saus erover.",
+    "Giet de kaasroom erover, strooi de rest van de kaas erop en zet 4 à 6 minuten onder de grill, tot de bovenkant goudbruin is en borrelt. Blijf in de buurt, want dat gaat snel."
+   ]
   }
  ]
 }
