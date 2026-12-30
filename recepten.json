@@ -21643,6 +21643,254 @@
     "Doe het gehakt terug in de pan met de sojasaus, de honing en de sambal. Laat 2 minuten pruttelen met een scheut kookvocht.",
     "Schep de noedels erdoor tot ze overal met saus bedekt zijn. Strooi het sesamzaad erover en zet extra sambal op tafel."
    ]
+  },
+  {
+   "id": "snelle-kip-kikkererwtentajine",
+   "naam": "Snelle kip-kikkererwtentajine met couscous",
+   "tijd": 30,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Kikkererwten (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "kikkererwten"
+     ],
+     "c": [
+      "Conserven"
+     ],
+     "x": [
+      "oro",
+      "bio"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Couscous",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "couscous"
+     ],
+     "x": [
+      "groenten",
+      "wokgroenten",
+      "volkoren",
+      "builtje"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Rozijnen",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "everyday rozijnen",
+      "rozijnen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "cranberry",
+      "golden",
+      "bio"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Harissa",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "harissa"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "groen",
+      "abrikoos"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (kip)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon kip"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kaneel (gemalen)",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden gemalen kaneel",
+      "gemalen kaneel"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kurkuma",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kurkuma"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "thee",
+      "shot",
+      "capsule*"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige",
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de kipfilet in grote stukken en meng ze met de harissa en een beetje zout. Bak ze in de olie in een ruime pan 3 minuten op hoog vuur, tot ze rondom kleuren. Schep ze eruit, ze garen straks verder.",
+    "Fruit de fijngesneden ui 5 minuten in dezelfde pan. Bak de kaneel, de komijn en de kurkuma een halve minuut mee.",
+    "Voeg de tomaten toe (gepelde plet je met een lepel), samen met de rozijnen, de afgespoelde kikkererwten, het bouillonblokje en 200 ml water. Laat 10 minuten pruttelen zonder deksel, tot de saus indikt.",
+    "Leg de kip erbij en laat nog 5 à 7 minuten zachtjes garen. Overgiet intussen de couscous met 360 ml kokend water, laat 5 minuten afgedekt wellen en roer los.",
+    "Proef, kruid met peper en zout en serveer de tajine op de couscous."
+   ]
   }
  ]
 }
