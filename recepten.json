@@ -19482,6 +19482,217 @@
     "Spoel de linzen af en laat ze uitlekken. Doe alle courgette in de pan, bak de geperste look 1 minuut mee en warm de linzen er 2 minuten bij op. Kruid met peper en zout.",
     "Schep alles op een grote schaal en lepel de saus erover. Serveer lauw, met het brood erbij."
    ]
+  },
+  {
+   "id": "risotto-pompoen-bonen-harissaboter",
+   "naam": "Risotto met pompoen, witte bonen en harissaboter",
+   "tijd": 30,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Risottorijst",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni rijst risotto",
+      "rijst risotto"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "original"
+     ]
+    },
+    {
+     "n": "Pompoenblokjes (diepvries)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "pompoen blokjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Witte bonen (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Harissa",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "harissa"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "groen",
+      "abrikoos"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Los de bouillonblokjes op in 1 liter kokend water. Prak de zachte boter met de harissa en zet klaar.",
+    "Fruit de fijngesneden ui 4 minuten in de olie in een ruime pan. Bak de geperste look, de tijm en de rijst 1 minuut mee, tot de korrels glanzen.",
+    "Voeg de bevroren pompoenblokjes en drie kwart van de bouillon toe. Breng aan de kook en laat onder deksel 15 minuten zachtjes koken. Roer af en toe en giet bouillon bij als het droog wordt.",
+    "Roer de afgespoelde bonen erdoor en laat nog 3 à 5 minuten koken, tot de rijst beetgaar is. Plet een deel van de pompoen tegen de rand van de pan, dat maakt de risotto smeuïg.",
+    "Roer van het vuur de kaas, de harissaboter en het citroensap erdoor. Laat 2 minuten rusten, roer nog eens om en kruid met peper en zout."
+   ]
   }
  ]
 }
