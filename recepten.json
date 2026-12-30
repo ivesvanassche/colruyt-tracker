@@ -23429,6 +23429,219 @@
     "Snijd intussen het stokbrood in blokjes en bak ze in de olie in een koekenpan op middelhoog vuur 6 à 8 minuten goudbruin. Strooi er de laatste minuut het sesamzaad en wat peper bij.",
     "Mix de soep glad met de sojasaus en proef voor je zout toevoegt. Is ze te dik, giet er dan water bij. Serveer met een lepel yoghurt en de croutons."
    ]
+  },
+  {
+   "id": "pittige-noedels-kippengehakt-paksoi",
+   "naam": "Pittige noedels met kippengehakt, champignons en paksoi",
+   "tijd": 20,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Eiernoedels",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "eiermie",
+      "mie"
+     ],
+     "x": [
+      "kip",
+      "curry",
+      "teriyaki",
+      "kung",
+      "sesame",
+      "spicy",
+      "rijstnoedels"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Kippengehakt",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "kippengehakt"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Champignons",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Paksoi",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "paksoi"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio",
+      "mini"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 50,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 10,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 25,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 25,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de noedels volgens de verpakking (± 4 minuten). Hou een kopje kookvocht apart, giet af en spoel ze kort onder koud water.",
+    "Bak het gehakt in de olie in een wok op hoog vuur 5 minuten rul en bruin. Voeg de champignons in plakjes toe en bak nog 4 minuten.",
+    "Snijd de witte stukken van de paksoi in dunne reepjes en het groen grof. Bak de ui in halve ringen, het wit van de paksoi, de geperste look, de gember en de sambal 3 minuten mee.",
+    "Voeg de noedels, het groen van de paksoi, de sojasaus, de honing en een scheutje citroensap toe. Schep 1 à 2 minuten om tot het groen geslonken is, met wat kookvocht als het te droog wordt.",
+    "Proef en voeg eventueel nog sojasaus of sambal toe."
+   ]
   }
  ]
 }
