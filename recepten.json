@@ -17880,6 +17880,152 @@
     "Spoel de linzen, laat ze uitlekken en schep ze samen met de sla door de dressing.",
     "Verdeel over de borden met de warme kip en de uitgelekte bietjes. Verkruimel de geitenkaas erover en serveer met brood als je dat wilt."
    ]
+  },
+  {
+   "id": "gnocchi-worst-venkel",
+   "naam": "Gnocchi-ovenschotel met worst en venkel",
+   "tijd": 30,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gnocchi",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "gnocchi"
+     ],
+     "x": [
+      "bakken",
+      "rana"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Chipolata (varken)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "chipolata varken"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ],
+     "x": [
+      "mix",
+      "boerenchipolata",
+      "kip"
+     ]
+    },
+    {
+     "n": "Venkel",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "venkel"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Verse roomkaas natuur",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "verse roomkaas natuur",
+      "roomkaas natuur"
+     ],
+     "x": [
+      "light",
+      "kruiden",
+      "look",
+      "bieslook",
+      "vegan",
+      "plan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Duw het vlees in kleine bolletjes uit het vel van de worsten en bak ze in de olie in 8 minuten bruin en gaar in een grote ovenvaste pan. Haal ze eruit en laat het vet in de pan.",
+    "Snijd intussen de venkel in dunne plakjes. Bak ze met een snufje zout 6 à 8 minuten zacht in het bakvet en bak de fijngesneden look de laatste minuut mee.",
+    "Voeg de gnocchi en 300 ml water toe en laat 4 à 5 minuten koken. Zet intussen de ovengrill op de hoogste stand.",
+    "Roer de roomkaas en het citroensap erdoor en kruid met peper en zout. Schep het vlees er weer door.",
+    "Strooi de kaas erover en zet de pan 6 à 8 minuten onder de grill tot de bovenkant goudbruin is. Geen ovenvaste pan? Schep alles dan eerst in een ovenschaal."
+   ]
   }
  ]
 }
