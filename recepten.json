@@ -18193,6 +18193,159 @@
     "Roer de roomkaas erdoor en kruid met peper, zout en eventueel een snufje suiker.",
     "Strooi de kaas erover en serveer meteen."
    ]
+  },
+  {
+   "id": "noedels-prei-sesamei",
+   "naam": "Noedels met gekaramelliseerde prei en sesamei",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Eiernoedels",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "eiermie",
+      "mie"
+     ],
+     "x": [
+      "kip",
+      "curry",
+      "teriyaki",
+      "kung",
+      "sesame",
+      "spicy",
+      "rijstnoedels"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Prei",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "prei"
+     ],
+     "x": [
+      "room",
+      "brik",
+      "bio",
+      "preiwit"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Eieren",
+     "q": 4,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sojasaus",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 28,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de prei in dunne ringen, was ze en laat goed uitlekken. Bak ze met een snufje zout in 2 eetlepels olie 10 à 12 minuten goudbruin en zacht. Haal ze uit de pan.",
+    "Kook intussen de noedels volgens de verpakking. Hou een half kopje kookvocht apart en giet ze af.",
+    "Klop de sojasaus, honing, azijn en 6 eetlepels van het kookvocht tot een saus.",
+    "Bak de eieren in de rest van de olie, strooi er het sesamzaad over en bak tot ze naar je zin gaar zijn.",
+    "Schep de noedels en de prei door de saus en leg op elke portie een ei. Lekker met wat chili-olie of chilivlokken als je die in huis hebt."
+   ]
   }
  ]
 }
