@@ -21891,6 +21891,246 @@
     "Leg de kip erbij en laat nog 5 à 7 minuten zachtjes garen. Overgiet intussen de couscous met 360 ml kokend water, laat 5 minuten afgedekt wellen en roer los.",
     "Proef, kruid met peper en zout en serveer de tajine op de couscous."
    ]
+  },
+  {
+   "id": "kleverige-sojakip-gebakken-rijst",
+   "naam": "Kleverige sojakip met gebakken rijst en spitskool",
+   "tijd": 25,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Basmatirijst (builtjes)",
+     "q": 375,
+     "u": "g",
+     "z": [
+      "boni rijst basmati"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio",
+      "express"
+     ]
+    },
+    {
+     "n": "Spitskool",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "spitskool"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "rode",
+      "bio"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 70,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 40,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 40,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de rijst volgens de verpakking, giet af en laat uitdampen. Roer de sojasaus, de honing, de sambal, de gember en het citroensap door elkaar.",
+    "Bak de ui in halve ringen en de spitskool in dunne reepjes 6 minuten in de helft van de olie, op hoog vuur in een wok. Bak de geperste look even mee.",
+    "Snijd intussen de kip in reepjes, kruid met peper en meng ze met de bloem. Bak ze in een tweede pan in de rest van de olie 5 à 6 minuten, tot ze goudbruin en gaar zijn.",
+    "Giet twee derde van de saus bij de kip en laat 1 à 2 minuten inkoken, tot ze kleverig wordt. Blijf erbij, want de honing brandt snel aan.",
+    "Schep de rijst bij de kool en bak 3 minuten mee met de rest van de saus. Leg de kip erop en strooi het sesamzaad erover. Extra sambal kan altijd."
+   ]
   }
  ]
 }
