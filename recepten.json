@@ -698,7 +698,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -1773,7 +1775,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -8099,7 +8103,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -8628,7 +8634,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -8818,7 +8826,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -9000,7 +9010,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -9222,7 +9234,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -11023,7 +11037,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -12281,7 +12297,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -18778,7 +18796,9 @@
       "plk",
       "pluk",
       "ketchup",
-      "chips", "spread", "aubergine"
+      "chips",
+      "spread",
+      "aubergine"
      ],
      "c": [
       "Kruidenierswaren",
@@ -18876,6 +18896,208 @@
     "Voeg de orzo toe en kook ze gaar volgens de verpakking (± 9 minuten). Roer af en toe, want orzo plakt snel aan de bodem.",
     "Spoel de bonen af en laat ze de laatste 3 minuten meewarmen. Is de soep te dik, giet er dan wat water bij.",
     "Haal de laurier eruit en breng op smaak met citroensap, peper en zout. Schep in elke kom een lepeltje harissa."
+   ]
+  },
+  {
+   "id": "pasta-fagioli-tomatenroomsaus-spinazie",
+   "naam": "Pasta e fagioli in tomatenroomsaus met spinazie",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Macaroni",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "macaroni"
+     ],
+     "x": [
+      "ham",
+      "kaas",
+      "kazen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Witte bonen (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Passata",
+     "q": 500,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 70,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Spinazie (diepvries)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "bladspinazie in porties",
+      "spinazie in porties",
+      "bladspinazie"
+     ],
+     "x": [
+      "roomsaus",
+      "room",
+      "puree",
+      "aardappelpuree",
+      "gehakte",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Basilicum (gedroogd)",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden basilicum"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet water op voor de pasta. Laat intussen de spinazie ontdooien in de microgolf en knijp ze goed uit.",
+    "Fruit de ui in halve ringen 5 minuten in de olie in een ruime pan. Bak de geperste look, de tomatenpuree en eventueel een snuf chilipoeder of cayennepeper 2 minuten mee.",
+    "Voeg de uitgelekte bonen, de passata en het basilicum toe. Plet een derde van de bonen met een lepel of pureestamper en laat 10 minuten zachtjes pruttelen. Kook intussen de pasta beetgaar.",
+    "Schep een kop pastawater uit de pot en giet de pasta af. Zet het vuur onder de saus laag en roer er eerst een flinke scheut pastawater door, dan pas beetje bij beetje de room. Laat niet meer koken, dan schift de saus niet.",
+    "Roer de spinazie, de kaas en de pasta erdoor. Voeg nog wat pastawater toe als het te droog is en kruid met peper en zout."
    ]
   }
  ]
