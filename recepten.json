@@ -21050,6 +21050,261 @@
     "Hou een grote kop pastawater apart en giet de pasta af. Plet de helft van de pompoen in de pan met een stamper en roer er pastawater door tot je een smeuïge saus hebt.",
     "Meng de pasta en de erwtjes door de saus en kruid met peper. Verdeel de salami erover en proef voor je zout toevoegt."
    ]
+  },
+  {
+   "id": "wortelfrittata-kruidenyoghurt",
+   "naam": "Wortelfrittata met dilleyoghurt, tomaatjes en komijnboter",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Eieren",
+     "q": 8,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte wortelen",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "boni geraspte wortelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Aardappelschijfjes (voorgekookt)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "aardappelschijf gaar"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kerstomaten",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "kerstomaten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Dille (vers)",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "boni dille"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Pinda's (geroosterd en gezouten)",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "pinda s geroosterd",
+      "pindas geroosterd",
+      "pinda geroosterd"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "jumbo"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak de aardappelschijfjes en de ui in dunne ringen 5 minuten op hoog vuur in de olie, in een grote koekenpan met antiaanbaklaag. Voeg de wortelen toe en bak nog 5 minuten. Kruid met peper en zout.",
+    "Klop de eieren los met peper en zout en giet ze over de groenten. Zet het vuur laag en laat 8 à 10 minuten met een deksel op de pan garen, tot ook de bovenkant gestold is. Omdraaien is dan niet nodig.",
+    "Roer de yoghurt intussen los met de fijngehakte dille, de geperste look, het citroensap en een snufje zout. Halveer de tomaatjes en hak de pinda's grof.",
+    "Smelt de boter in een pannetje en laat de komijn en het paprikapoeder er een halve minuut in bakken. Haal meteen van het vuur, want de kruiden verbranden snel.",
+    "Laat de frittata op een groot bord glijden en bestrijk met de yoghurt. Verdeel de tomaatjes en de pinda's erover en bedruip met de komijnboter."
+   ]
   }
  ]
 }
