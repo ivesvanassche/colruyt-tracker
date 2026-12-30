@@ -19296,6 +19296,192 @@
     "Roer het sinaasappelsap door de bonen en kruid met peper en zout. Meng de yoghurt met de rest van de olie en een snufje zout.",
     "Strijk de yoghurt uit over de borden en schep de bonen erop. Werk af met de sinaasappel en de crunch en serveer met het brood."
    ]
+  },
+  {
+   "id": "linzen-courgette-sauce-vierge",
+   "naam": "Lauwe linzen met gebakken courgette en sauce vierge",
+   "tijd": 20,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Linzen (blik)",
+     "q": 795,
+     "u": "g",
+     "z": [
+      "blonde linzen",
+      "linzen blik"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Courgettes",
+     "q": 700,
+     "u": "g",
+     "z": [
+      "courgetten",
+      "courgette"
+     ],
+     "x": [
+      "ronde",
+      "gele",
+      "schijfjes",
+      "bio",
+      "olvarit",
+      "kip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Tomaten",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "tomaten extra",
+      "trostomaten",
+      "tomaten"
+     ],
+     "x": [
+      "gepeld",
+      "blokjes",
+      "stukjes",
+      "passata",
+      "pulp",
+      "saus",
+      "puree",
+      "gedroogde",
+      "zongedroogde",
+      "bonen",
+      "soep",
+      "ketchup"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Stokbrood",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "stokbrood wit voorgebakken",
+      "wit stokbrood",
+      "stokbrood"
+     ],
+     "x": [
+      "zuurdes*",
+      "meergr*",
+      "kruidenboter"
+     ],
+     "c": [
+      "Brood",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kappertjes",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "kappertjes azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 60,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak het brood af volgens de verpakking. Meng voor de saus de tomaten in kleine blokjes (vel en pitjes mogen erin blijven) met de heel fijn gesneden ui, de gehakte kappertjes, de peterselie, het citroensap en twee derde van de olie. Kruid met flink wat peper en een beetje zout.",
+    "Snijd de courgettes in schijfjes van een halve centimeter. Bak ze in de rest van de olie op hoog vuur in een ruime pan, in twee keer als de pan vol ligt, 3 minuten per kant, tot ze mooi bruin en net gaar zijn.",
+    "Spoel de linzen af en laat ze uitlekken. Doe alle courgette in de pan, bak de geperste look 1 minuut mee en warm de linzen er 2 minuten bij op. Kruid met peper en zout.",
+    "Schep alles op een grote schaal en lepel de saus erover. Serveer lauw, met het brood erbij."
+   ]
   }
  ]
 }
