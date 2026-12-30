@@ -16735,6 +16735,169 @@
     "Roer de noedels, sojasaus en honing erdoor en warm nog 1 minuut op.",
     "Proef voor je zout toevoegt, want het gehakt is al gekruid."
    ]
+  },
+  {
+   "id": "quiche-bloemkool-paprika-kip",
+   "naam": "Snelle quiche met bloemkool, paprika en kip",
+   "tijd": 45,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Bladerdeeg",
+     "q": 230,
+     "u": "g",
+     "z": [
+      "bladerdeeg"
+     ],
+     "x": [
+      "pasteitjes",
+      "hapjes",
+      "glut",
+      "bladerdeeghapjes",
+      "bio"
+     ],
+     "c": [
+      "Bereidingen",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Bloemkoolroosjes (diepvries)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "bloemkool roosjes",
+      "bloemkoolroosjes"
+     ],
+     "x": [
+      "bio",
+      "roomsaus"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Paprika",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "rode paprika",
+      "paprika mix",
+      "paprika"
+     ],
+     "x": [
+      "chips",
+      "gegrilde",
+      "reepjes",
+      "poeder",
+      "saus",
+      "kruiden",
+      "gevuld*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kipfilet (sneetjes)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "kipfilet sneetjes"
+     ],
+     "x": [
+      "tuinkr",
+      "halal",
+      "spit",
+      "bio"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Eieren",
+     "q": 4,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Halfvolle melk",
+     "q": 100,
+     "u": "ml",
+     "z": [
+      "halfvolle melk"
+     ],
+     "x": [
+      "choco*",
+      "chocomelk"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Oregano",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Ontdooi de bloemkool 5 minuten in de microgolfoven (of kook ze 4 minuten), laat goed uitlekken en dep droog.",
+    "Snijd intussen de paprika en de kip in dunne reepjes.",
+    "Bekleed een taartvorm met het bladerdeeg en prik er gaatjes in. Verdeel de bloemkool, paprika en kip erover.",
+    "Klop de eieren los met de melk, kaas, oregano, peper en een snufje zout en giet dat over de vulling.",
+    "Bak de quiche 30 à 35 minuten, tot het ei gestold is en de rand goudbruin ziet. In de airfryer (kleine vorm) 40 minuten op 160 °C."
+   ]
   }
  ]
 }
