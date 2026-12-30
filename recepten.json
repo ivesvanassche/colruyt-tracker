@@ -22995,21 +22995,20 @@
   },
   {
    "id": "tortellinilasagne-spinazie",
-   "naam": "Snelle lasagne van tortellini en spinazie",
+   "naam": "Snelle lasagne van verse ravioli en spinazie",
    "tijd": 25,
    "eiwit": "vega",
    "personen": 4,
    "ing": [
     {
-     "n": "Tortellini met kaas (vers)",
-     "q": 500,
+     "n": "Verse ravioli (ricotta-spinazie)",
+     "q": 400,
      "u": "g",
      "z": [
-      "boni tortellini kaas",
-      "boni tortellini ricotta"
+      "rana ravioli"
      ],
-     "c": [
-      "Bereidingen"
+     "x": [
+      "blik"
      ]
     },
     {
@@ -23196,8 +23195,8 @@
    "stappen": [
     "Fruit de fijngesneden ui 5 minuten in de olie in een ruime pan. Bak de geperste look, de kruiden en de sambal 1 minuut mee.",
     "Voeg de tomaten toe (gepelde plet je met een lepel), samen met de honing en de bevroren spinazie. Laat 10 minuten pruttelen zonder deksel, tot de spinazie los is en de saus dik. Kruid met peper en zout.",
-    "Verwarm intussen de ovengrill voor. Kook de tortellini 1 minuut korter dan op de verpakking staat en giet ze goed af.",
-    "Meng de room met twee derde van de kaas en wat peper. Schep de helft van de saus in een ovenschaal, leg de tortellini erop en verdeel de rest van de saus erover.",
+    "Verwarm intussen de ovengrill voor. Kook de ravioli 1 minuut korter dan op de verpakking staat en giet ze voorzichtig af, zodat ze heel blijven.",
+    "Meng de room met twee derde van de kaas en wat peper. Schep de helft van de saus in een ovenschaal, leg de ravioli er in een laag op en verdeel de rest van de saus erover.",
     "Giet de kaasroom erover, strooi de rest van de kaas erop en zet 4 à 6 minuten onder de grill, tot de bovenkant goudbruin is en borrelt. Blijf in de buurt, want dat gaat snel."
    ]
   }
