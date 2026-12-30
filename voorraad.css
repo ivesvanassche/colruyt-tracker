@@ -1,0 +1,46 @@
+/* Voorraad: gedeeld door de site, de gsm-pagina, de boodschappenlijst en de kookweergave */
+.vr-add { position:relative; display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+.vr input, .vr select, .vr-dlg input, .vr-dlg select, .vr-dlg textarea { font:inherit; font-size:16px; padding:9px 11px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); min-width:0; }
+.vr-add input { flex:1 1 200px; }
+.vr-add select { flex:0 1 190px; }
+.vr-btn { font:inherit; font-size:15px; padding:9px 14px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+.vr-btn.main { background:var(--accent); border-color:var(--accent); color:#fff; }
+.vr-btn.weg { color:var(--accent); }
+.vr-sug { position:absolute; z-index:4; top:46px; left:0; right:0; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; box-shadow:0 6px 20px rgba(0,0,0,.15); }
+.vr-sug:empty { display:none; }
+.vr-sug button { display:block; width:100%; text-align:left; font:inherit; font-size:15px; padding:9px 12px; border:0; border-bottom:1px solid var(--line); background:none; color:var(--ink); cursor:pointer; }
+.vr-bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:6px; }
+.vr-bar input { flex:1 1 140px; }
+.vr-seg { display:inline-flex; border:1px solid var(--line); border-radius:10px; overflow:hidden; flex:none; }
+.vr-seg button { border:0; border-right:1px solid var(--line); background:var(--card); color:var(--ink); font:inherit; font-size:14px; padding:9px 10px; cursor:pointer; }
+.vr-seg button:last-child { border-right:0; }
+.vr-seg button.on { background:var(--ink); color:var(--card); font-weight:600; }
+.vr-seg button.on.l1 { background:#f59e0b; color:#111; }
+.vr-seg button.on.l0 { background:var(--accent); color:#fff; }
+.vr h3 { font-size:15px; margin:18px 4px 8px; display:flex; align-items:center; gap:8px; }
+.vr h3 .vr-m { font-weight:400; flex:1; }
+.vr-m { color:var(--muted); font-size:13px; }
+.vr-i { display:flex; align-items:center; gap:10px; flex-wrap:wrap; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 12px; margin-bottom:6px; }
+.vr-i .vr-t { flex:1 1 130px; min-width:0; text-align:left; border:0; background:none; color:inherit; font:inherit; padding:4px 0; cursor:pointer; overflow-wrap:anywhere; }
+.vr-i .vr-t b { display:block; font-weight:600; }
+.vr-i.leeg .vr-t { opacity:.6; }
+.vr-q { display:flex; align-items:center; gap:4px; flex:none; }
+.vr-q button { width:44px; height:44px; border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:22px; line-height:1; cursor:pointer; }
+.vr-q b { min-width:34px; text-align:center; font-size:18px; }
+.vr-let { color:var(--accent); font-weight:600; }
+.vr-tag { display:inline-block; font-size:12px; font-weight:400; padding:1px 7px; border-radius:8px; background:#bbf7d0; color:#14532d; white-space:nowrap; }
+.vr-leeg { text-align:center; color:var(--muted); padding:30px 12px; }
+.vr-dlg { width:min(560px, 95vw); max-height:88vh; overflow:auto; border:0; border-radius:16px; padding:18px; background:var(--card); color:var(--ink); font-size:16px; }
+.vr-dlg::backdrop { background:rgba(0,0,0,.45); }
+.vr-dlg h2 { font-size:19px; margin:0 0 6px; color:var(--ink); }
+.vr-dlg p { margin:0 0 12px; }
+.vr-dlg label { display:grid; gap:4px; font-size:14px; margin-bottom:10px; }
+.vr-dlg textarea { width:100%; }
+.vr-r { display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:9px 0; border-top:1px solid var(--line); }
+.vr-r > span:first-child { flex:1 1 180px; min-width:0; }
+.vr-r select { flex:1 1 170px; }
+.vr-r input { flex:1; }
+.vr-foot { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; margin-top:14px; }
+.vr-foot .weg { margin-right:auto; }
+#vrToast { position:fixed; left:50%; bottom:80px; transform:translateX(-50%); background:var(--ink); color:var(--card); padding:10px 16px; border-radius:10px; opacity:0; transition:.25s; pointer-events:none; z-index:30; font-size:15px; }
+#vrToast.show { opacity:1; }

@@ -5,11 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colruyt-prijzen</title>
 <link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="voorraad.css?v=1">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
 <script src="sync.js?v=8" defer></script>
-<script src="app.js?v=10" defer></script>
-<script src="tickets.js?v=9" defer></script>
+<script src="voorraad.js?v=1" defer></script>
+<script src="app.js?v=11" defer></script>
+<script src="tickets.js?v=10" defer></script>
 </head>
 <body>
 <header>
@@ -27,6 +29,7 @@
   <nav id="tabs">
     <button data-tab="zoeken" class="active">Zoeken</button>
     <button data-tab="menu">Weekmenu</button>
+    <button data-tab="voorraad">Voorraad</button>
     <button data-tab="diepvries">Diepvries</button>
     <button data-tab="movers">Stijgers &amp; dalers</button>
     <button data-tab="promos">Promo's</button>
@@ -95,12 +98,18 @@
     <div id="allRecipes" class="list" style="margin-top:10px"></div>
   </section>
 
+  <section id="tab-voorraad" class="tab">
+    <p class="summary">Wat ligt er in je kasten en je diepvries? <a href="voorraad.html">Gsm-versie openen</a></p>
+    <div id="vrBox"></div>
+  </section>
+
   <section id="tab-diepvries" class="tab">
     <p class="summary">Wat haal je uit de diepvries (of heb je nog liggen)? Je krijgt recepten die het gebruiken, met wat je nog moet kopen.</p>
     <div class="toolbar">
       <input id="dvQ" type="search" placeholder="bv. gehakt, of: kip, broccoli" autocomplete="off">
       <label class="inline">Personen <select id="dvPersons"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
       <button id="dvGo" class="primary">Zoek recepten</button>
+      <button id="dvStock" class="ghost">Kijk in mijn voorraad</button>
     </div>
     <div id="dvChips" class="chips"></div>
     <p id="dvSummary" class="summary" style="margin-top:14px"></p>
@@ -187,6 +196,7 @@
         <button id="tkRaw" class="ghost">Ruwe tekst bekijken</button>
         <span class="spacer"></span>
         <label class="inline"><input type="checkbox" id="tkTickOff" checked> Gekochte producten van mijn lijstje halen</label>
+        <label class="inline"><input type="checkbox" id="tkStock" checked> In mijn voorraad zetten</label>
         <button id="tkCancel" class="ghost">Annuleren</button>
         <button id="tkSave" class="primary">Opslaan</button>
       </div>
@@ -211,6 +221,7 @@
     <div class="toolbar">
       <label class="inline"><input type="checkbox" id="walkSort" checked> Sorteren volgens looproute in de winkel</label>
       <span class="spacer"></span>
+      <button id="stockChecked" class="ghost hidden">Afgevinkte naar voorraad</button>
       <button id="removeChecked" class="ghost hidden">Afgevinkte verwijderen</button>
       <button id="copyList" class="ghost">Kopieer als tekst</button>
       <button id="clearList" class="ghost danger">Leegmaken</button>

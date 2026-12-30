@@ -139,6 +139,7 @@ function startReview(text, bron) {
   const t = parseTicket(text);
   t.regels.forEach(r => { const m = matchLine(r.t); r.pid = m ? m.pid : null; r.zeker = m ? m.sure : false; });
   tkDraft = { ...t, bron, raw: text };
+  $("#tkStock").checked = !t.datum || (Date.now() - new Date(t.datum)) / 864e5 < 8; // oud ticket: is al opgegeten
   tkStatus(t.regels.length ? `${t.regels.length} regels gevonden. Kijk ze na en sla op.` : "Geen productregels herkend. Voeg ze manueel toe of plak de tekst opnieuw.", !t.regels.length);
   renderReview();
 }
@@ -213,6 +214,11 @@ function saveDraft() {
     const ch = loadChecked();
     for (const r of t.regels) if (r.pid && list[r.pid] != null) { delete list[r.pid]; delete ch[r.pid]; removed++; }
     if (removed) { lsSet("colruyt-afgevinkt", ch); saveList(); }
+  }
+  if ($("#tkStock").checked) {
+    const per = {};
+    for (const r of t.regels) if (r.pid && P[r.pid] && r.b >= 0) { const l = per[r.pid] ||= { ...stockLine(r.pid, 0), q: 0 }; l.q += r.kg ? 1 : Math.max(1, Math.round(+r.q || 1)); }
+    Voorraad.purchase(Object.values(per), { ticketDate: ticket.datum });
   }
   tkDraft = null; renderReview();
   tkStatus(`Ticket van ${fmtDate(ticket.datum)} opgeslagen (${eur(ticket.totaal)}).${removed ? ` ${removed} product(en) van je lijstje gehaald.` : ""}`);

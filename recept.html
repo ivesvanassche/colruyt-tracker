@@ -49,12 +49,14 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
 .big { display:block; width:100%; font:inherit; font-size:17px; padding:12px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--ink); margin-top:14px; cursor:pointer; }
 .klaar { text-align:center; font-size:1.2em; padding:14px; color:var(--ok); font-weight:700; }
 </style>
+<link rel="stylesheet" href="voorraad.css?v=1">
 </head>
 <body>
 <header><a id="back" href="#" class="hidden" aria-label="Terug">←</a><h1 id="title">Recepten</h1><a href="lijst.html" id="toList">🛒 Lijst</a></header>
 <main id="main"><p class="empty">Laden…</p></main>
 
 <script src="sync.js?v=8"></script>
+<script src="voorraad.js?v=1"></script>
 <script>
 {
   const $ = (s) => document.querySelector(s);
@@ -132,8 +134,9 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
     const cur = r.stappen.findIndex((_, i) => !pr.s.includes(i));
     $("#title").textContent = r.naam; $("#back").classList.remove("hidden");
     document.title = r.naam;
+    const stock = Voorraad.all(), thuis = (e) => { const x = stock.length && Voorraad.inHuis(e, stock); return x ? " " + Voorraad.tag(x) : ""; };
     const ings = r.ing.map((e, i) => `<div class="ing${pr.i.includes(i) ? " done" : ""}" data-i="${i}">
-      <span class="q">${fmtAmt(e.q * n / (r.personen || 4), e.u)}</span><span class="nm">${esc(e.n)}${e.v ? ' <span class="x">(voorraadkast)</span>' : ""}</span></div>`).join("");
+      <span class="q">${fmtAmt(e.q * n / (r.personen || 4), e.u)}</span><span class="nm">${esc(e.n)}${e.v ? ' <span class="x">(voorraadkast)</span>' : ""}${thuis(e)}</span></div>`).join("");
     const steps = r.stappen.map((s, i) => `<div class="step${pr.s.includes(i) ? " done" : ""}${i === cur ? " cur" : ""}" data-s="${i}">
       <span class="nr">${pr.s.includes(i) ? "✓" : i + 1}</span><span class="tx">${esc(s)}</span></div>`).join("");
     $("#main").innerHTML = `
@@ -146,6 +149,7 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
       <h2>Ingrediënten <span class="muted">· tik om af te vinken</span></h2>${ings}
       <h2>Bereiding <span class="muted">· tik als een stap klaar is</span></h2>${steps}
       ${cur === -1 ? `<div class="klaar">Klaar! Smakelijk 🍽</div>` : ""}
+      ${stock.length ? `<button class="big" id="cooked">🍽 Gekookt: voorraad bijwerken</button>` : ""}
       <button class="big" id="reset">Opnieuw beginnen (vinkjes wissen)</button>`;
     const setN = (v) => { const p = params(); p.set("n", Math.max(1, Math.min(12, v))); history.replaceState(null, "", "#" + p.toString()); renderRecipe(id); };
     $("#pMin").onclick = () => setN(n - 1);
@@ -154,6 +158,7 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
     $("#aMin").onclick = () => size(-1);
     $("#aPlus").onclick = () => size(1);
     $("#wake").onclick = () => setLock(!lock);
+    if ($("#cooked")) $("#cooked").onclick = () => Voorraad.cooked(r, n);
     $("#reset").onclick = () => { saveProgress(id, { i: [], s: [] }); renderRecipe(id); window.scrollTo({ top: 0 }); };
     $("#main").onclick = (e) => {
       const el = e.target.closest("[data-i],[data-s]"); if (!el) return;
@@ -179,7 +184,7 @@ input[type=search] { width:100%; font:inherit; font-size:17px; padding:11px 13px
   fetch("data/recipes.json", { cache: "no-cache" }).then(r => r.json()).then(d => { R = d; route(); })
     .catch(() => { $("#main").innerHTML = `<p class="empty">Kon de recepten niet laden.</p>`; });
   // weekmenu en aantal personen komen via de synchronisatie van je pc
-  Sync.onChange(() => { if (R && !params().get("r")) renderList(); });
+  Sync.onChange(() => { if (!R) return; const id = params().get("r"); if (id) renderRecipe(id); else renderList(); });
   if (Sync.enabled) Sync.syncNow();
 }
 </script>

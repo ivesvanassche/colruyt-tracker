@@ -78,6 +78,14 @@ async function init() {
     const ch = loadChecked(); for (const k of Object.keys(ch)) delete list[k];
     lsSet("colruyt-afgevinkt", {}); saveList(); renderList();
   };
+  $("#stockChecked").onclick = () => {
+    const ch = loadChecked(), ks = Object.keys(ch).filter(k => k in list);
+    const lines = ks.map(k => stockLine(k, list[k]));
+    for (const k of Object.keys(ch)) delete list[k];
+    lsSet("colruyt-afgevinkt", {}); saveList(); renderList();
+    Voorraad.purchase(lines);
+  };
+  initStock();
   initSyncUI();
   $("#copyList").onclick = copyList;
   document.addEventListener("click", onGlobalClick);
@@ -97,12 +105,30 @@ async function init() {
   if (tab && document.getElementById("tab-" + tab)) showTab(tab);
 }
 
+// ---------- voorraad (voorraad.js) ----------
+function stockLine(k, v) {
+  if (k.startsWith("t:")) return { n: v.t, q: v.n || 1 };
+  const p = P[k] || { n: k };
+  return { pid: k, n: p.n, q: typeof v === "number" ? v : 1, cat: p.cat || "", c: p.c || "" };
+}
+function initStock() {
+  Voorraad.hooks.onList = () => list;
+  Voorraad.hooks.toList = (x) => { const k = x.pid || "t:" + x.n; if (!list[k]) { list[k] = x.pid ? 1 : { t: x.n, n: 1 }; saveList(); } };
+  Voorraad.hooks.search = (q) => {
+    const ts = norm(q).split(/\s+/).filter(Boolean), out = [];
+    for (const [id, t] of searchIndex) if (P[id].ls === latest && ts.every(w => t.includes(w))) out.push(P[id]);
+    return out.sort((a, b) => a.n.length - b.n.length).slice(0, 7).map(p => ({ pid: p.id, n: p.n, c: p.c, cat: p.cat }));
+  };
+  Voorraad.mount($("#vrBox"));
+}
+
 function showTab(t) {
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("active", b.dataset.tab === t));
   document.querySelectorAll(".tab").forEach(s => s.classList.toggle("active", s.id === "tab-" + t));
   history.replaceState(null, "", "#" + t);
   if (t === "evolutie") renderIndex();
   if (t === "lijst") renderList();
+  if (t === "voorraad") Voorraad.refresh();
   if (t === "menu") renderMenu();
   if (t === "basis") renderBasis();
   if (t === "tickets" && window.renderTickets) renderTickets();
@@ -354,7 +380,7 @@ function renderList() {
       <div><div class="name"><button class="tick" data-tick="${esc(x.k)}" title="Afvinken">${ch[x.k] ? "✓" : ""}</button>${esc(x.t)}</div><div class="sub">geen Colruyt-product gekoppeld</div></div><div class="price">–</div>
       <div class="qty"><button data-qty="-1" data-id="${esc(x.k)}">−</button><b>${x.n}</b><button data-qty="1" data-id="${esc(x.k)}">+</button></div></div>`).join(""));
   $("#listTotal").textContent = `Totaal (basisprijzen): ${eur(total)}${tx.length ? " + " + tx.length + " product(en) zonder prijs" : ""}`;
-  $("#removeChecked").classList.toggle("hidden", !Object.keys(ch).some(k => k in list));
+  for (const b of ["#removeChecked", "#stockChecked"]) $(b).classList.toggle("hidden", !Object.keys(ch).some(k => k in list));
 }
 function listSub(p, v) { return typeof v === "object" ? (p.p || 0) * v.g / 1000 : (p.p || 0) * v; }
 async function copyList() {
@@ -554,6 +580,7 @@ function pantryItems(ids) {
 }
 function openRecipe(id, have, nOverride) {
   const r = recipeById(id); if (!r) return;
+  const stock = have ? [] : Voorraad.all(), thuis = r.ing.map(e => stock.length ? Voorraad.inHuis(e, stock) : null);
   have = have || new Set();
   const n = nOverride || persons(), c = recipeCost(r, n, have), ids = currentMenu();
   const rows = r.ing.map((e, i) => {
@@ -562,7 +589,7 @@ function openRecipe(id, have, nOverride) {
     const prod = k ? `<div class="prod">${esc(k.p.n)}${k.p.pr ? ' <span class="b promo">promo</span>' : ""}</div>` : `<div class="prod">geen product gevonden</div>`;
     const buy = !k ? "" : k.packs == null ? `± ${fmtAmt(need, e.u)} à ${eur(k.p.p)}/kg` : `${k.packs} × ${eur(k.p.p)}`;
     return `<tr class="${e.v ? "v" : ""}"><td class="amt">${fmtAmt(need, e.u)}</td>
-      <td>${esc(e.n)}${e.v ? ' <span class="muted small">(voorraadkast)</span>' : ""}${prod}</td>
+      <td>${esc(e.n)}${e.v ? ' <span class="muted small">(voorraadkast)</span>' : ""}${thuis[i] ? " " + Voorraad.tag(thuis[i]) : ""}${prod}</td>
       <td class="prc">${k ? eur(k.used) : "–"}<div class="prod">${buy}</div>${e.v && k ? pantryBtn(k.p.id) : ""}</td></tr>`;
   }).join("");
   $("#recipeBody").innerHTML = `<h2 style="margin:0 30px 4px 0">${esc(r.naam)}</h2>
@@ -570,6 +597,8 @@ function openRecipe(id, have, nOverride) {
       <b>${eur(c.pp)}</b> per portie${have.size ? " (zonder wat je al hebt)" : ""} · in de winkel ± ${eur(c.cart)}</p>
     <div class="rtools">
       <button class="ghost" id="rToList">${have.size ? "Ontbrekende ingrediënten op lijstje" : "Ingrediënten op lijstje"}</button>
+      ${thuis.some((x, i) => x && !r.ing[i].v) ? '<button class="ghost" id="rMissing">Enkel wat ik niet in huis heb op lijstje</button>' : ""}
+      <button class="ghost" id="rCooked">🍽 Gekookt: voorraad bijwerken</button>
       <button class="ghost" id="rPhone" title="Grote kookweergave op je gsm">📱 Op gsm tonen</button>
       ${ids.includes(r.id) ? "" : `<select id="rDay"><option value="">In weekmenu zetten op…</option>${DAYS.map((d, i) => `<option value="${i}">${d}</option>`).join("")}</select>`}
     </div>
@@ -578,6 +607,8 @@ function openRecipe(id, have, nOverride) {
     <p class="muted small">Prijs per ingrediënt = het deel dat je gebruikt. Daaronder: wat je in de winkel koopt.</p>
     <h3>Bereiding</h3><ol class="steps">${r.stappen.map(x => `<li>${esc(x)}</li>`).join("")}</ol>`;
   $("#rToList").onclick = () => addToList([r.id], { [r.id]: have }, n);
+  if ($("#rMissing")) $("#rMissing").onclick = () => addToList([r.id], { [r.id]: new Set(thuis.flatMap((x, i) => x ? [i] : [])) }, n);
+  $("#rCooked").onclick = () => { $("#recipeDlg").close(); Voorraad.cooked(r, n); };
   $("#rPhone").onclick = () => showRecipeQr(r.id, n);
   const sel = $("#rDay");
   if (sel) sel.onchange = () => { if (sel.value === "") return; const m = currentMenu().slice(); m[Number(sel.value)] = r.id; setMenu(m); $("#recipeDlg").close(); };
@@ -802,9 +833,12 @@ function initFreezer() {
     const b = e.target.closest("[data-dv]"); if (!b) return;
     const cur = $("#dvQ").value.split(",").map(x => x.trim()).filter(Boolean);
     if (!cur.some(x => norm(x) === norm(b.dataset.dv))) cur.push(b.dataset.dv);
+    dvStock = false;
     $("#dvQ").value = cur.join(", "); runFreezer();
   };
-  $("#dvGo").onclick = runFreezer;
+  $("#dvGo").onclick = () => { dvStock = false; runFreezer(); };
+  $("#dvStock").onclick = () => { dvStock = true; $("#dvQ").value = ""; runFreezer(); };
+  $("#dvQ").addEventListener("input", () => { dvStock = false; });
   $("#dvQ").addEventListener("keydown", e => { if (e.key === "Enter") runFreezer(); });
   $("#dvPersons").onchange = runFreezer;
   $("#dvResults").addEventListener("click", (e) => {
@@ -814,7 +848,7 @@ function initFreezer() {
     if (o) { e.stopPropagation(); const r = dvLast.find(x => x.r.id === o.dataset.dvopen); openRecipe(r.r.id, r.have, dvN()); }
   }, true);
 }
-let dvLast = [];
+let dvLast = [], dvStock = false; // dvStock: zoeken met wat er in de voorraad zit
 const dvN = () => Number($("#dvPersons").value) || 2;
 function ingWords(e) {
   const p = e.pid && P[e.pid];
@@ -830,6 +864,7 @@ function termHits(term, words) {
 function runFreezer() {
   const terms = $("#dvQ").value.split(/[,;\n]| en /).map(x => x.trim()).filter(Boolean);
   const n = dvN();
+  if (dvStock) return runFromStock(n);
   if (!terms.length) { $("#dvSummary").textContent = "Typ een product of kies er hierboven een."; $("#dvResults").innerHTML = ""; dvLast = []; return; }
   const res = [];
   for (const r of R.recepten) {
@@ -852,11 +887,29 @@ function runFreezer() {
     $("#dvResults").innerHTML = ""; return;
   }
   $("#dvSummary").innerHTML = `${res.length} recept${res.length > 1 ? "en" : ""} met <b>${esc(terms.join(", "))}</b>, voor ${n} ${n === 1 ? "persoon" : "personen"}. Bovenaan: recepten die het meeste gebruiken, dan met je product in de naam, dan die het minst bijkopen vragen.`;
+  renderFreezerRows(res, terms.length);
+}
+// recepten waarvoor je het meeste al in huis hebt (olie en kruiden tellen niet mee)
+function runFromStock(n) {
+  const items = Voorraad.all().filter(Voorraad.has), res = [];
+  if (!items.length) { dvLast = []; $("#dvSummary").textContent = "Je voorraad is nog leeg. Vul eerst het tabblad Voorraad."; $("#dvResults").innerHTML = ""; return; }
+  for (const r of R.recepten) {
+    if (r.mist.length) continue;
+    const have = new Set();
+    r.ing.forEach((e, i) => { if (!e.v && Voorraad.inHuis(e, items)) have.add(i); });
+    if (have.size) res.push({ r, have, used: have, c: recipeCost(r, n, have), rest: r.ing.filter(e => !e.v).length - have.size });
+  }
+  res.sort((a, b) => a.rest - b.rest || b.have.size - a.have.size || a.c.cart - b.c.cart);
+  dvLast = res;
+  $("#dvSummary").textContent = res.length ? `${res.length} recepten met iets uit je voorraad. Bovenaan staat waarvoor je het minst moet bijkopen. Kijk zelf nog na of je genoeg hebt.` : "Geen recept gevonden met wat er in je voorraad zit.";
+  renderFreezerRows(res, 0);
+}
+function renderFreezerRows(res, nTerms) {
   $("#dvResults").innerHTML = res.slice(0, 40).map(({ r, have, used, c }) => {
     const haveNames = [...have].map(i => r.ing[i].n);
     const toBuy = r.ing.filter((e, i) => !e.v && !have.has(i)).map(e => e.n);
     return `<div class="row rrow" data-dvopen="${r.id}">
-      <div><div class="name">${esc(r.naam)} ${terms.length > 1 ? `<span class="b">${used.size}/${terms.length} gebruikt</span>` : ""}</div>
+      <div><div class="name">${esc(r.naam)} ${nTerms > 1 ? `<span class="b">${used.size}/${nTerms} gebruikt</span>` : ""}</div>
         <div class="sub">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit} · <span class="chg down">heb je al: ${esc(haveNames.join(", "))}</span></div>
         <div class="sub">nog kopen: ${esc(toBuy.join(", ")) || "niets"}</div>
         <div style="margin-top:6px"><button class="ghost small" data-dvlist="${r.id}">Ontbrekende op lijstje</button></div></div>

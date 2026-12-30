@@ -97,6 +97,17 @@ Tabblad **Tickets**: sleep een PDF of screenshot van je digitale kasticket erin 
 - gekochte producten verdwijnen van je lijstje
 - producten die je vaak koopt, worden voorgesteld voor je basislijst
 
+## Voorraad
+
+Tabblad **Voorraad** (op de gsm: `voorraad.html`): wat er in je kasten en je diepvries ligt, per plaats.
+- Pakken, blikken en diepvries tel je met + en −. Olie, bloem en kruiden staan op genoeg, bijna op of op. Tik op een naam om dat, de plaats of een datum aan te passen.
+- **Aankopen erbij:** op de gsm-lijst met "Klaar: in mijn voorraad zetten", of bij het opslaan van een kasticket. Wat al via de lijst binnenkwam, telt bij het ticket niet opnieuw mee.
+- **Gekookt:** onderaan een recept stelt de site voor wat eraf mag. Jij bevestigt.
+- **Diepvries → Kijk in mijn voorraad:** recepten waarvoor je het minst moet bijkopen.
+- **Lijst inladen:** één product per regel, `plaats | naam | aantal`.
+
+Elk product heeft een eigen sleutel in de synchronisatie (`colruyt-vr-…`), zodat pc en gsm elkaar niet overschrijven.
+
 ## Later
 - Andere supermarkten (AH, Jumbo, Carrefour, Lidl/Aldi-promo's)
 - Eventueel een eigen scraper voor je eigen Colruyt-winkel
