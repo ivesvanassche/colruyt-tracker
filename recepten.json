@@ -20896,6 +20896,160 @@
     "Warm intussen de puree op volgens de verpakking. Roer er de boter en de mosterd door.",
     "Schep de puree op de borden en verdeel de spruiten en het spek erover. Proef voor je zout toevoegt, want het spek is al zout."
    ]
+  },
+  {
+   "id": "penne-pompoensaus-salami",
+   "naam": "Penne in pompoensaus met krokante salami en erwtjes",
+   "tijd": 25,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Penne",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "penne rigate",
+      "penne"
+     ],
+     "x": [
+      "volkoren",
+      "brochettepennen",
+      "pesto",
+      "groen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Pompoenblokjes (diepvries)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "pompoen blokjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Salami (sneetjes)",
+     "q": 225,
+     "u": "g",
+     "z": [
+      "everyday salami sneetjes",
+      "salami sneetjes"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Erwten (diepvries)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "erwten extra fijn",
+      "erwten"
+     ],
+     "x": [
+      "spliterwten",
+      "wortelen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 70,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Italiaanse kruiden",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "italiaanse kruiden",
+      "kruiden italiaanse"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de salami in reepjes en bak ze zonder extra vet krokant in een ruime pan. Schep ze eruit en laat het vet in de pan.",
+    "Bak de ui in dunne parten 4 minuten in het salamivet met de olie. Bak de geperste look, de tomatenpuree en de kruiden 1 minuut mee.",
+    "Voeg de bevroren pompoen en 150 ml water toe en laat 10 à 12 minuten onder deksel koken, tot de pompoen zacht is. Kook intussen de penne beetgaar en doe de laatste 3 minuten de erwtjes mee in het water.",
+    "Hou een grote kop pastawater apart en giet de pasta af. Plet de helft van de pompoen in de pan met een stamper en roer er pastawater door tot je een smeuïge saus hebt.",
+    "Meng de pasta en de erwtjes door de saus en kruid met peper. Verdeel de salami erover en proef voor je zout toevoegt."
+   ]
   }
  ]
 }
