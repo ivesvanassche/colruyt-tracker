@@ -21305,6 +21305,182 @@
     "Smelt de boter in een pannetje en laat de komijn en het paprikapoeder er een halve minuut in bakken. Haal meteen van het vuur, want de kruiden verbranden snel.",
     "Laat de frittata op een groot bord glijden en bestrijk met de yoghurt. Verdeel de tomaatjes en de pinda's erover en bedruip met de komijnboter."
    ]
+  },
+  {
+   "id": "pestobonen-krokante-kip",
+   "naam": "Pestobonen met erwtjes en krokante kip",
+   "tijd": 20,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Witte bonen (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Erwten (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "erwten extra fijn",
+      "erwten"
+     ],
+     "x": [
+      "spliterwten",
+      "wortelen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Groene pesto",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "groene pesto",
+      "pesto"
+     ],
+     "x": [
+      "dressing",
+      "rode",
+      "siciliana",
+      "spaghetteria",
+      "girasoli",
+      "penne"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Paneermeel",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "paneermeel"
+     ],
+     "x": [
+      "peterselie"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Mosterd",
+     "q": 25,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de kipfilet in brede repen, kruid met peper en zout en meng ze met de mosterd. Wentel ze door het paneermeel en druk het goed aan.",
+    "Bak de kip in de olie in een ruime koekenpan op middelhoog vuur, 3 à 4 minuten per kant, tot ze goudbruin en gaar is. Laat uitlekken op keukenpapier.",
+    "Kook intussen de erwtjes 3 minuten in 150 ml water in een ruime pan. Voeg de afgespoelde bonen toe en warm ze 3 minuten mee op.",
+    "Hou 2 eetlepels pesto apart en roer de rest van het vuur door de bonen, met een scheutje citroensap en peper. Plet een paar lepels bonen als je het wat romiger wilt.",
+    "Schep de bonen in diepe borden en leg de kip erop. Werk af met de kaas en de rest van de pesto."
+   ]
   }
  ]
 }
