@@ -23642,6 +23642,254 @@
     "Voeg de noedels, het groen van de paksoi, de sojasaus, de honing en een scheutje citroensap toe. Schep 1 à 2 minuten om tot het groen geslonken is, met wat kookvocht als het te droog wordt.",
     "Proef en voeg eventueel nog sojasaus of sambal toe."
    ]
+  },
+  {
+   "id": "pokebowl-sticky-tofu",
+   "naam": "Pokébowl met kleverige tofu",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Tofureepjes",
+     "q": 340,
+     "u": "g",
+     "z": [
+      "tofu reepjes"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Sushirijst",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni rijst sushi"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Rode kool (vers)",
+     "q": 0.5,
+     "u": "st",
+     "z": [
+      "rode kool"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "appelen",
+      "appel",
+      "bio",
+      "gesneden"
+     ]
+    },
+    {
+     "n": "Erwten (diepvries)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "erwten extra fijn",
+      "erwten"
+     ],
+     "x": [
+      "spliterwten",
+      "wortelen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Geraspte wortelen",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "boni geraspte wortelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Komkommer",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "komkommer"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mini",
+      "bio"
+     ]
+    },
+    {
+     "n": "Mayonaise",
+     "q": 80,
+     "u": "ml",
+     "z": [
+      "mayonaise eieren",
+      "mayonaise met eieren",
+      "mayonaise"
+     ],
+     "x": [
+      "olijfolie",
+      "light"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sojasaus",
+     "q": 50,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 30,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 25,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Spoel de rijst en kook ze gaar volgens de verpakking. Laat ze daarna 5 minuten afgedekt rusten.",
+    "Snijd de kool in flinterdunne reepjes en kneed ze een minuutje met het citroensap en een snuf zout, dan wordt ze zachter. Kook de erwtjes 3 minuten en spoel ze koud. Snijd de komkommer in halve plakjes.",
+    "Roer de sambal door de mayonaise. Meng in een ander kommetje de sojasaus met de honing en de geperste look.",
+    "Dep de tofu droog, meng ze met de bloem en wat peper en bak ze in de olie 5 à 6 minuten op vrij hoog vuur, tot ze rondom krokant is. Giet de sojasaus erbij en roer 1 à 2 minuten, tot de saus kleverig is.",
+    "Verdeel de rijst over vier kommen en leg de tofu en de groenten er in vakjes op. Werk af met de pittige mayonaise en het sesamzaad."
+   ]
   }
  ]
 }
