@@ -1,7 +1,7 @@
 // Voorraad: wat er in de voorraadkasten en de diepvries zit.
 // Elk product heeft een eigen sleutel (colruyt-vr-<id>), zodat pc en gsm elkaars wijzigingen niet overschrijven.
 (function () {
-  const PRE = "colruyt-vr-", K_PL = "colruyt-vrplaatsen", K_KEUZE = "colruyt-vrkeuze", K_GEKOCHT = "colruyt-vrgekocht";
+  const PRE = "colruyt-vr-", K_PL = "colruyt-vrplaatsen", K_KEUZE = "colruyt-vrkeuze", K_GEKOCHT = "colruyt-vrgekocht", K_OP = "colruyt-vropeten", K_OPV = "colruyt-vropeten-v";
   const LV = ["op", "bijna op", "genoeg"];
   const STD_PL = [{ id: "kast", n: "Voorraadkast", s: "kast" }, { id: "vries", n: "Diepvries", s: "vries" }];
   const hooks = { toList: null, onList: null, search: null }; // de site vult deze in; op de gsm gelden de standaarden
@@ -256,15 +256,54 @@
     };
   }
 
+  // ---- leegeten: afvinklijst met gerechten om een lade of kast leeg te eten ----
+  // lijst: { id, t titel, r: [{ t gerecht, s uitleg, k [bij te kopen] }] }; vinkjes apart: { id, v: { rijnummer: datum } }
+  // komt binnen via een link (#leegeten=...), zodat de inhoud niet in de publieke repo staat
+  let opOpen = true;
+  function takePlan() {
+    const m = location.hash.match(/leegeten=([\w-]+)/); if (!m) return;
+    history.replaceState(null, "", location.pathname);
+    try {
+      const b = atob(m[1].replace(/-/g, "+").replace(/_/g, "/")), pl = JSON.parse(new TextDecoder().decode(Uint8Array.from(b, c => c.charCodeAt(0))));
+      if (!pl.id || !Array.isArray(pl.r)) throw 0;
+      put(K_OP, pl); // zelfde id opnieuw geopend: vinkjes blijven staan
+      setTimeout(() => toast("Afvinklijst toegevoegd."), 300);
+    } catch { setTimeout(() => toast("Deze link is niet volledig. Open hem opnieuw."), 300); }
+  }
+  const ticks = (pl) => { const v = get(K_OPV, null); return v && v.id === pl.id ? v.v : {}; };
+  function planHtml() {
+    const pl = get(K_OP, null); if (!pl) return "";
+    const v = ticks(pl), rs = pl.r.map((x, i) => ({ ...x, i })), todo = rs.filter(x => !v[x.i]), done = rs.filter(x => v[x.i]);
+    const li = (x) => {
+      const koop = v[x.i] ? [] : (x.k || []), op = koop.length > 0 && koop.every(n => onList({ n }));
+      return `<div class="vr-i vr-p${v[x.i] ? " af" : ""}" data-p="${x.i}"><button type="button" class="vr-t" data-vink role="checkbox" aria-checked="${!!v[x.i]}"><span class="vr-box">${v[x.i] ? "✓" : ""}</span><span><b>${esc(x.t)}</b>${x.s ? `<span class="vr-m">${esc(x.s)}</span>` : ""}${koop.length ? `<br><span class="vr-m">Nog nodig: ${esc(koop.join(", ").toLowerCase())}</span>` : ""}</span></button>
+        ${koop.length ? `<button type="button" class="vr-btn" data-koop${op ? " disabled" : ""}>${op ? "✓ op lijstje" : "Op lijstje"}</button>` : ""}</div>`;
+    };
+    return `<details class="vr-plan"${opOpen ? " open" : ""}><summary><b>${esc(pl.t)}</b> <span class="vr-m">${done.length} van ${rs.length} op</span></summary>
+      ${todo.length ? "" : `<p class="vr-klaar">Alles is op! Laat het weten in je thread, dan doen we de volgende lade.</p>`}
+      ${todo.map(li).join("")}${done.length ? `<h3>Op <span class="vr-m">${done.length}</span></h3>${done.map(li).join("")}` : ""}
+      ${todo.length ? "" : `<button type="button" class="vr-btn" data-planweg>Lijst weghalen</button>`}</details>`;
+  }
+  function planClick(e) {
+    const b = e.target.closest("button"), pl = get(K_OP, null); if (!b || !pl) return;
+    if ("planweg" in b.dataset) { put(K_OP, null); put(K_OPV, null); draw(); return; }
+    const i = b.closest("[data-p]").dataset.p;
+    if ("koop" in b.dataset) { const k = pl.r[i].k; k.forEach(n => toList({ n })); toast(`${k.join(", ")} op je lijstje gezet.`); }
+    else { const v = { ...ticks(pl) }; if (v[i]) delete v[i]; else v[i] = vandaag(); put(K_OPV, { id: pl.id, v }); }
+    draw();
+  }
+
   // ---- overzicht ----
   let root = null, filter = "alles", q = "", lastPl = null;
   function refresh() { if (root) draw(); }
   function mount(el) {
-    root = el; el.classList.add("vr");
-    el.innerHTML = `<form class="vr-add"><input data-new placeholder="Product toevoegen…" autocomplete="off" enterkeyhint="done" aria-label="Product toevoegen"><select data-pl aria-label="Plaats"></select><button class="vr-btn main">Toevoegen</button><div class="vr-sug"></div></form>
+    root = el; el.classList.add("vr"); takePlan();
+    el.innerHTML = `<div data-plan></div><form class="vr-add"><input data-new placeholder="Product toevoegen…" autocomplete="off" enterkeyhint="done" aria-label="Product toevoegen"><select data-pl aria-label="Plaats"></select><button class="vr-btn main">Toevoegen</button><div class="vr-sug"></div></form>
       <div class="vr-bar"><span class="vr-seg" data-seg><button type="button" data-f="alles">Alles</button><button type="button" data-f="kast">Kast</button><button type="button" data-f="vries">Diepvries</button></span>
         <input type="search" data-q placeholder="Zoek in je voorraad…" autocomplete="off" aria-label="Zoek in je voorraad">
         <button type="button" class="vr-btn" data-plaatsen>Plaatsen</button><button type="button" class="vr-btn" data-laden>Lijst inladen</button></div><div data-out></div>`;
+    const plan = el.querySelector("[data-plan]");
+    plan.onclick = planClick;
     const inp = el.querySelector("[data-new]"), sug = el.querySelector(".vr-sug"), sel = el.querySelector("[data-pl]");
     let found = [];
     const addNew = (o) => {
@@ -303,6 +342,9 @@
       ${x.m === "niv" ? seg(x.lv, "data-l") : `<span class="vr-q"><button type="button" data-d="-1" aria-label="Eentje minder">−</button><b>${x.q}</b><button type="button" data-d="1" aria-label="Eentje meer">+</button></span>`}</div>`;
   }
   function draw() {
+    const plan = root.querySelector("[data-plan]"), open = plan.querySelector("details");
+    if (open) opOpen = open.open;
+    plan.innerHTML = planHtml();
     const pls = places(), sel = root.querySelector("[data-pl]"), keep = sel.value || lastPl;
     sel.innerHTML = opts(pls.some(p => p.id === keep) ? keep : pls[0].id);
     root.querySelectorAll("[data-seg] button").forEach(b => b.classList.toggle("on", b.dataset.f === filter));

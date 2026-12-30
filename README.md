@@ -104,6 +104,7 @@ Tabblad **Voorraad** (op de gsm: `voorraad.html`): wat er in je kasten en je die
 - **Aankopen erbij:** op de gsm-lijst met "Klaar: in mijn voorraad zetten", of bij het opslaan van een kasticket. Wat al via de lijst binnenkwam, telt bij het ticket niet opnieuw mee.
 - **Gekookt:** onderaan een recept stelt de site voor wat eraf mag. Jij bevestigt.
 - **Diepvries → Kijk in mijn voorraad:** recepten waarvoor je het minst moet bijkopen.
+- **Leegeten:** een afvinklijst met gerechten om een lade leeg te eten. Ze komt binnen via een link (`voorraad.html#leegeten=…`) en staat dus niet in de repo.
 - **Lijst inladen:** één product per regel, `plaats | naam | aantal`.
 
 Elk product heeft een eigen sleutel in de synchronisatie (`colruyt-vr-…`), zodat pc en gsm elkaar niet overschrijven.

@@ -44,3 +44,11 @@
 .vr-foot .weg { margin-right:auto; }
 #vrToast { position:fixed; left:50%; bottom:80px; transform:translateX(-50%); background:var(--ink); color:var(--card); padding:10px 16px; border-radius:10px; opacity:0; transition:.25s; pointer-events:none; z-index:30; font-size:15px; }
 #vrToast.show { opacity:1; }
+.vr-plan { margin:0 0 18px; }
+.vr-plan summary { cursor:pointer; padding:8px 4px; font-size:17px; }
+.vr-p .vr-t { display:flex; gap:12px; align-items:flex-start; }
+.vr-p .vr-t > span:last-child { min-width:0; }
+.vr-box { flex:none; width:28px; height:28px; border-radius:8px; border:2px solid var(--line); display:grid; place-items:center; color:#fff; font-size:18px; }
+.vr-p.af { opacity:.55; } .vr-p.af b { text-decoration:line-through; }
+.vr-p.af .vr-box { background:#15803d; border-color:#15803d; }
+.vr-klaar { text-align:center; font-weight:600; padding:12px; }
