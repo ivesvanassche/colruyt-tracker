@@ -18653,6 +18653,230 @@
     "Voeg de kip en de uitgelekte maïs toe en laat nog 5 minuten koken, tot de rijst beetgaar en smeuïg is en de kip gaar.",
     "Roer van het vuur de boter, de sojasaus en de kaas erdoor. Werk af met peper en citroensap. Proef voor je zout toevoegt."
    ]
+  },
+  {
+   "id": "bonensoep-orzo-savooikool-harissa",
+   "naam": "Pittige bonensoep met orzo, savooikool en harissa",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Witte bonen (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Orzo",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "orzo pasta"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Soepgroenten (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "soepgroenten"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Savooikool",
+     "q": 0.5,
+     "u": "st",
+     "z": [
+      "savooikool",
+      "groen kool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Harissa",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "harissa"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "groen",
+      "abrikoos"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Laurier",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "laurierblaadjes",
+      "laurier"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak de soepgroenten met de geperste look 4 minuten in de olie in een soeppan. Bak de komijn heel even mee.",
+    "Giet er 1,3 liter kokend water bij met de bouillonblokjes, tijm en laurier. Voeg de kool in dunne reepjes toe en laat 5 minuten koken.",
+    "Voeg de orzo toe en kook ze gaar volgens de verpakking (± 9 minuten). Roer af en toe, want orzo plakt snel aan de bodem.",
+    "Spoel de bonen af en laat ze de laatste 3 minuten meewarmen. Is de soep te dik, giet er dan wat water bij.",
+    "Haal de laurier eruit en breng op smaak met citroensap, peper en zout. Schep in elke kom een lepeltje harissa."
+   ]
   }
  ]
 }
