@@ -20332,6 +20332,190 @@
     "Overgiet de couscous intussen met 300 ml kokend water en een snuf zout. Laat 5 minuten afgedekt wellen en roer los.",
     "Roer de rest van de harissa door de yoghurt. Schep de couscous door de groenten op de plaat, zodat hij de saus opneemt, en serveer met de yoghurt."
    ]
+  },
+  {
+   "id": "noedels-krokant-gehakt-broccoli",
+   "naam": "Noedels met krokant gehakt en broccoli",
+   "tijd": 20,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Eiernoedels",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "eiermie",
+      "mie"
+     ],
+     "x": [
+      "kip",
+      "curry",
+      "teriyaki",
+      "kung",
+      "sesame",
+      "spicy",
+      "rijstnoedels"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Broccoli",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "broccoli in roosjes",
+      "broccoli roosjes",
+      "broccoli"
+     ],
+     "x": [
+      "puree",
+      "aardappelpuree",
+      "mix",
+      "kalkoen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 50,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 20,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet een ruime pan water op. Bak het gehakt in de olie in een wok op hoog vuur 8 à 10 minuten, tot het bruin en krokant is. Roer het los en laat het tussendoor even liggen, zodat het kan kleuren.",
+    "Snijd de broccoli in kleine roosjes en de steel in blokjes. Roer de sojasaus, de honing, de gember en flink wat peper door elkaar.",
+    "Schep het gehakt uit de wok en bak de ui in halve ringen 3 minuten in het bakvet. Bak de geperste look nog even mee.",
+    "Kook de broccoli 2 minuten in het water. Voeg de noedels toe en laat ze samen gaar worden volgens de verpakking (± 4 minuten). Hou een kopje kookvocht apart en giet af.",
+    "Doe de noedels, de broccoli, het gehakt en de saus in de wok. Schep alles 1 minuut om op hoog vuur, met een scheut kookvocht om de saus te binden. Lekker met wat sambal."
+   ]
   }
  ]
 }
