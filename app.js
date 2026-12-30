@@ -41,10 +41,25 @@ function saveListView() {
 }
 function loadChecked() { return lsGet("colruyt-afgevinkt", {}); }
 
+// no-cache: een pas toegevoegd recept moet meteen te vinden zijn
+async function fetchRecipes() {
+  try { return await fetch("data/recipes.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null); } catch { return null; }
+}
+// pagina bleef openstaan: bij terugkeren de recepten verversen
+async function refreshRecipes() {
+  if (document.visibilityState !== "visible" || !R) return;
+  const old = JSON.stringify(R), nw = await fetchRecipes();
+  if (!nw || JSON.stringify(nw) === old) return;
+  R = nw;
+  renderSearchRecipes();
+  if ($("#tab-menu").classList.contains("active")) renderMenu();
+  if ($("#tab-diepvries").classList.contains("active")) runFreezer();
+}
+
 async function init() {
   const [pr, st] = await Promise.all([fetch("data/products.json").then(r => r.json()), fetch("data/stats.json").then(r => r.json())]);
   P = pr.products; S = st; latest = st.latest;
-  try { R = await fetch("data/recipes.json").then(r => r.ok ? r.json() : null); } catch { R = null; }
+  R = await fetchRecipes();
   for (const [id, p] of Object.entries(P)) { p.id = id; searchIndex.push([id, norm(`${p.n} ${p.b} ${p.cat} ${p.c}`)]); }
   $("#meta").textContent = `${S.count.toLocaleString("nl-BE")} producten · prijzen van ${fmtDate(latest)} · geschiedenis sinds ${fmtDate(S.first)}`;
   const cs = $("#cat");
@@ -66,6 +81,7 @@ async function init() {
   initSyncUI();
   $("#copyList").onclick = copyList;
   document.addEventListener("click", onGlobalClick);
+  document.addEventListener("visibilitychange", refreshRecipes);
 
   initMenu();
   await initBasis();
@@ -180,6 +196,21 @@ function runSearch() {
   lastResults = res.map(r => r[0]);
   $("#resultCount").textContent = `${lastResults.length.toLocaleString("nl-BE")} resultaten`;
   renderResults(true);
+  renderSearchRecipes();
+}
+// passende recepten boven de producten
+function renderSearchRecipes() {
+  const q = $("#q").value.trim(), box = $("#qRecipes");
+  const rs = R && norm(q).length >= 3 ? findRecipes(q) : [];
+  box.classList.toggle("hidden", !rs.length);
+  if (!rs.length) { box.innerHTML = ""; return; }
+  box.innerHTML = `<h3>Recepten</h3><div class="list">${rs.slice(0, 3).map(x => recipeRow(x)).join("")}</div>
+    ${rs.length > 3 ? `<button class="ghost small" id="qRecipesAll">Alle ${rs.length} recepten tonen</button>` : ""}<h3>Producten</h3>`;
+  const b = $("#qRecipesAll");
+  if (b) b.onclick = () => {
+    $("#rq").value = q; setEiwit(""); showTab("menu");
+    $("#allRecipesTitle").scrollIntoView({ block: "start" });
+  };
 }
 function lowScore(p) { return p.min && p.max > p.min ? (p.p - p.min) / (p.max - p.min) : 9; }
 function renderResults(reset) {
@@ -350,10 +381,12 @@ function initMenu() {
   $("#menuToList").onclick = () => addToList(currentMenu());
   $("#menuChoose").onclick = chooseMenu;
   $("#menuShuffle").onclick = shuffleMenu;
-  document.querySelectorAll("#eiwitFilter button").forEach(b => b.onclick = () => {
-    document.querySelectorAll("#eiwitFilter button").forEach(x => x.classList.toggle("active", x === b));
-    eiwitFilter = b.dataset.e; renderAllRecipes();
-  });
+  document.querySelectorAll("#eiwitFilter button").forEach(b => b.onclick = () => { setEiwit(b.dataset.e); renderAllRecipes(); });
+  $("#rq").addEventListener("input", renderAllRecipes);
+}
+function setEiwit(e) {
+  eiwitFilter = e;
+  document.querySelectorAll("#eiwitFilter button").forEach(x => x.classList.toggle("active", x.dataset.e === e));
 }
 function currentMenu() {
   const own = lsGet("colruyt-menu-" + R.week, null);
@@ -477,14 +510,30 @@ function swapDay(i) {
   ids[i] = options[swapPos[i]];
   setMenu(ids);
 }
+// Recepten waarin elk zoekwoord voorkomt (naam, soort of ingrediënt).
+// Volgorde: meeste zoekwoorden in de naam, dan wat volledig te koop is, dan de goedkoopste.
+function findRecipes(q, eiwit) {
+  const terms = norm(q).split(/[^a-z0-9]+/).filter(Boolean), n = persons();
+  // heel korte woorden ("ui", "ei") enkel als heel woord of meervoud, anders passen ze overal ("uit", "fruit")
+  const hit = (text, t) => t.length < 3 ? new RegExp(` ${t}(en|eren|tjes)? `).test(text) : text.includes(t);
+  const flat = (s) => ` ${norm(s).replace(/[^a-z0-9]+/g, " ")} `;
+  return R.recepten.filter(r => !eiwit || r.eiwit === eiwit).map(r => {
+    const naam = flat(r.naam), alles = naam + flat(`${EIWIT[r.eiwit] || r.eiwit} ${r.ing.map(e => e.n).join(" ")}`);
+    return terms.every(t => hit(alles, t)) ? [r, recipeCost(r, n), terms.filter(t => hit(naam, t)).length] : null;
+  }).filter(Boolean).sort((a, b) => b[2] - a[2] || (a[0].mist.length > 0) - (b[0].mist.length > 0) || a[1].pp - b[1].pp);
+}
 function renderAllRecipes() {
-  const n = persons(), inMenu = new Set(currentMenu());
-  const rs = R.recepten.filter(r => !eiwitFilter || r.eiwit === eiwitFilter)
-    .map(r => [r, recipeCost(r, n)]).sort((a, b) => (a[0].mist.length > 0) - (b[0].mist.length > 0) || a[1].pp - b[1].pp);
-  $("#allRecipes").innerHTML = rs.map(([r, c]) => `<div class="row rrow" data-recipe="${r.id}">
-      <div><div class="name">${esc(r.naam)}${inMenu.has(r.id) ? ' <span class="b">in weekmenu</span>' : ""}</div>
+  const q = $("#rq").value.trim(), inMenu = new Set(currentMenu());
+  const rs = findRecipes(q, eiwitFilter);
+  $("#rqCount").textContent = q ? `${rs.length} ${rs.length === 1 ? "recept" : "recepten"}` : "";
+  $("#allRecipes").innerHTML = rs.length ? rs.map(x => recipeRow(x, inMenu.has(x[0].id))).join("")
+    : `<p class="muted">Geen recept gevonden${q ? ` met "${esc(q)}"` : ""}${eiwitFilter ? ` bij ${EIWIT[eiwitFilter]}` : ""}.</p>`;
+}
+function recipeRow([r, c], inMenu) {
+  return `<div class="row rrow" data-recipe="${r.id}">
+      <div><div class="name">${esc(r.naam)}${inMenu ? ' <span class="b">in weekmenu</span>' : ""}</div>
       <div class="sub">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · ${c.promo} ingrediënt(en) in promo` : ""}${r.mist.length ? ` · ontbreekt: ${esc(r.mist.join(", "))}` : ""}</div></div>
-      <div class="price">${eur(c.pp)}<small>per portie</small></div></div>`).join("");
+      <div class="price">${eur(c.pp)}<small>per portie</small></div></div>`;
 }
 document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-recipe]");
@@ -793,15 +842,16 @@ function runFreezer() {
     });
     if (!have.size) continue;
     const c = recipeCost(r, n, have);
-    res.push({ r, have, used, c });
+    const naam = norm(r.naam).split(/[^a-z0-9]+/).filter(w => w.length > 2);
+    res.push({ r, have, used, c, inNaam: terms.filter(t => termHits(t, naam)).length });
   }
-  res.sort((a, b) => b.used.size - a.used.size || a.c.cart - b.c.cart);
+  res.sort((a, b) => b.used.size - a.used.size || b.inNaam - a.inNaam || a.c.cart - b.c.cart);
   dvLast = res;
   if (!res.length) {
     $("#dvSummary").innerHTML = `Geen recept gevonden met <b>${esc(terms.join(", "))}</b>. Probeer een algemener woord (bv. "vis" of "kip"), of vraag om een recept toe te voegen.`;
     $("#dvResults").innerHTML = ""; return;
   }
-  $("#dvSummary").innerHTML = `${res.length} recept${res.length > 1 ? "en" : ""} met <b>${esc(terms.join(", "))}</b>, voor ${n} ${n === 1 ? "persoon" : "personen"}. Bovenaan: recepten die het meeste gebruiken en het minst bijkopen vragen.`;
+  $("#dvSummary").innerHTML = `${res.length} recept${res.length > 1 ? "en" : ""} met <b>${esc(terms.join(", "))}</b>, voor ${n} ${n === 1 ? "persoon" : "personen"}. Bovenaan: recepten die het meeste gebruiken, dan met je product in de naam, dan die het minst bijkopen vragen.`;
   $("#dvResults").innerHTML = res.slice(0, 40).map(({ r, have, used, c }) => {
     const haveNames = [...have].map(i => r.ing[i].n);
     const toBuy = r.ing.filter((e, i) => !e.v && !have.has(i)).map(e => e.n);
