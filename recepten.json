@@ -19693,6 +19693,232 @@
     "Roer de afgespoelde bonen erdoor en laat nog 3 à 5 minuten koken, tot de rijst beetgaar is. Plet een deel van de pompoen tegen de rand van de pan, dat maakt de risotto smeuïg.",
     "Roer van het vuur de kaas, de harissaboter en het citroensap erdoor. Laat 2 minuten rusten, roer nog eens om en kruid met peper en zout."
    ]
+  },
+  {
+   "id": "preisoep-aardappel-kaasdippers",
+   "naam": "Prei-aardappelsoep met sesam-kaasdippers",
+   "tijd": 20,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Prei (diepvries, gesneden)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "preiwit gesneden",
+      "prei gesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Aardappelschijfjes (voorgekookt)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "aardappelschijf gaar"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 100,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Stokbrood",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "stokbrood wit voorgebakken",
+      "wit stokbrood",
+      "stokbrood"
+     ],
+     "x": [
+      "zuurdes*",
+      "meergr*",
+      "kruidenboter"
+     ],
+     "c": [
+      "Brood",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sojasaus",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C. Stoof de bevroren prei 5 minuten in de olie in een soeppan. Bak de geperste look en de tijm even mee.",
+    "Voeg de aardappelschijfjes, 1 liter kokend water en de bouillonblokjes toe. Laat 8 minuten zachtjes koken.",
+    "Snijd intussen het stokbrood overlangs open en bestrijk de snijkant dun met mosterd. Verdeel de kaas en het sesamzaad erover en bak 8 à 10 minuten, tot de kaas goudbruin is en borrelt.",
+    "Mix de soep glad en roer de room en de sojasaus erdoor. Is ze te dik, giet er dan wat water bij. Proef en kruid met peper en eventueel zout.",
+    "Snijd het brood in repen en serveer ze bij de soep om in te dippen."
+   ]
   }
  ]
 }
