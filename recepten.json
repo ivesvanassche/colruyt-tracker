@@ -20703,6 +20703,199 @@
     "Bak de fijngesneden ui 3 minuten in dezelfde pan. Voeg 200 ml heet water met het bouillonblokje, het citroensap en de kappertjes toe en laat 3 minuten inkoken.",
     "Roer van het vuur de rest van de boter door de saus. Serveer de vis op de puree en schep de saus erover."
    ]
+  },
+  {
+   "id": "geroosterde-spruiten-spek-puree",
+   "naam": "Geroosterde kruidige spruiten met spek en mosterdpuree",
+   "tijd": 35,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Spruiten (diepvries)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "spruiten"
+     ],
+     "x": [
+      "gekuist"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Aardappelpuree (diepvries)",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "aardappelpuree"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "spinazie",
+      "wortel",
+      "broccoli",
+      "zoete"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kaneel (gemalen)",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden gemalen kaneel",
+      "gemalen kaneel"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 10,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Mosterd",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C) en laat de bakplaat mee opwarmen.",
+    "Meng de bevroren spruiten met de olie, de kaneel, de gember en flink wat peper. Spreid ze uit op de hete plaat en rooster ze 10 minuten.",
+    "Voeg de spekblokjes, de ui in grove stukken en de geplette look toe. Schep om en rooster nog 15 à 20 minuten, tot de spruiten bruine randjes hebben en het spek krokant is. Meng er de laatste 5 minuten de honing door.",
+    "Warm intussen de puree op volgens de verpakking. Roer er de boter en de mosterd door.",
+    "Schep de puree op de borden en verdeel de spruiten en het spek erover. Proef voor je zout toevoegt, want het spek is al zout."
+   ]
   }
  ]
 }
