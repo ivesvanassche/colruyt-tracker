@@ -21437,6 +21437,212 @@
     "Hou 2 eetlepels pesto apart en roer de rest van het vuur door de bonen, met een scheutje citroensap en peper. Plet een paar lepels bonen als je het wat romiger wilt.",
     "Schep de bonen in diepe borden en leg de nuggets erop. Werk af met de kaas en de rest van de pesto."
    ]
+  },
+  {
+   "id": "pikante-gehaktnoedels-prei",
+   "naam": "Pikante gehaktnoedels met prei",
+   "tijd": 20,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Eiernoedels",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "eiermie",
+      "mie"
+     ],
+     "x": [
+      "kip",
+      "curry",
+      "teriyaki",
+      "kung",
+      "sesame",
+      "spicy",
+      "rijstnoedels"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Prei (diepvries, gesneden)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "preiwit gesneden",
+      "prei gesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 60,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 15,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak het gehakt in de olie in een wok of ruime pan op hoog vuur 6 à 8 minuten, tot het rul en goudbruin is. Schep het uit de pan en laat het vet erin.",
+    "Bak de fijngesneden ui 3 minuten in het bakvet. Voeg de geperste look, de gember en de bevroren prei toe en bak 6 minuten op hoog vuur, tot het vocht verdampt is.",
+    "Kook intussen de noedels volgens de verpakking (± 4 minuten). Hou een kopje kookvocht apart en giet af.",
+    "Doe het gehakt terug in de pan met de sojasaus, de honing en de sambal. Laat 2 minuten pruttelen met een scheut kookvocht.",
+    "Schep de noedels erdoor tot ze overal met saus bedekt zijn. Strooi het sesamzaad erover en zet extra sambal op tafel."
+   ]
   }
  ]
 }
