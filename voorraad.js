@@ -282,11 +282,17 @@
     return `<details class="vr-plan"${opOpen ? " open" : ""}><summary><b>${esc(pl.t)}</b> <span class="vr-m">${done.length} van ${rs.length} op</span></summary>
       ${todo.length ? "" : `<p class="vr-klaar">Alles is op! Laat het weten in je thread, dan doen we de volgende lade.</p>`}
       ${todo.map(li).join("")}${done.length ? `<h3>Op <span class="vr-m">${done.length}</span></h3>${done.map(li).join("")}` : ""}
+      ${done.length ? `<button type="button" class="vr-btn" data-planwis>Opnieuw beginnen (vinkjes wissen)</button>` : ""}
       ${todo.length ? "" : `<button type="button" class="vr-btn" data-planweg>Lijst weghalen</button>`}</details>`;
   }
   function planClick(e) {
     const b = e.target.closest("button"), pl = get(K_OP, null); if (!b || !pl) return;
     if ("planweg" in b.dataset) { put(K_OP, null); put(K_OPV, null); draw(); return; }
+    if ("planwis" in b.dataset) {
+      const d = dialog(`<h2>Alle vinkjes wissen?</h2><p>Alle gerechten komen terug op de lijst.</p><div class="vr-foot"><button class="vr-btn" data-dicht>Annuleren</button><button class="vr-btn main" data-ok>Wissen</button></div>`);
+      d.querySelector("[data-ok]").onclick = () => { put(K_OPV, null); d.close(); draw(); toast("Alle vinkjes zijn gewist."); };
+      return;
+    }
     const i = b.closest("[data-p]").dataset.p;
     if ("koop" in b.dataset) { const k = pl.r[i].k; k.forEach(n => toList({ n })); toast(`${k.join(", ")} op je lijstje gezet.`); }
     else { const v = { ...ticks(pl) }; if (v[i]) delete v[i]; else v[i] = vandaag(); put(K_OPV, { id: pl.id, v }); }
