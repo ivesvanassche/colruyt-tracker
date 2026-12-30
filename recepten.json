@@ -20516,6 +20516,193 @@
     "Kook de broccoli 2 minuten in het water. Voeg de noedels toe en laat ze samen gaar worden volgens de verpakking (± 4 minuten). Hou een kopje kookvocht apart en giet af.",
     "Doe de noedels, de broccoli, het gehakt en de saus in de wok. Schep alles 1 minuut om op hoog vuur, met een scheut kookvocht om de saus te binden. Lekker met wat sambal."
    ]
+  },
+  {
+   "id": "pollakpiccata-preipuree",
+   "naam": "Pollakpiccata met romige preipuree",
+   "tijd": 25,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Alaska pollak (diepvries, 5 stuks)",
+     "q": 640,
+     "u": "g",
+     "z": [
+      "alaska pollak graatl"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "gepan*",
+      "gepaneerde"
+     ]
+    },
+    {
+     "n": "Aardappelpuree (diepvries)",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "aardappelpuree"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "spinazie",
+      "wortel",
+      "broccoli",
+      "zoete"
+     ]
+    },
+    {
+     "n": "Prei (diepvries, gesneden)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "preiwit gesneden",
+      "prei gesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Kappertjes",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "kappertjes azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de vis vooraf ontdooien in de koelkast. Neem vier van de vijf filets, dep ze goed droog, kruid met peper en een beetje zout en wentel ze door de bloem.",
+    "Bak de bevroren prei 8 minuten in de olie in een ruime pot, tot het vocht verdampt is. Voeg de puree toe en warm ze op laag vuur op volgens de verpakking. Roer er op het einde de kaas en wat peper door.",
+    "Smelt de helft van de boter in een koekenpan. Bak de vis zodra de boter schuimt 3 minuten per kant, tot hij goudbruin is en makkelijk uit elkaar valt. Schep op een bord.",
+    "Bak de fijngesneden ui 3 minuten in dezelfde pan. Voeg 200 ml heet water met het bouillonblokje, het citroensap en de kappertjes toe en laat 3 minuten inkoken.",
+    "Roer van het vuur de rest van de boter door de saus. Serveer de vis op de puree en schep de saus erover."
+   ]
   }
  ]
 }
