@@ -22812,6 +22812,186 @@
     "Roer de afgespoelde bonen en een scheutje citroensap erdoor en laat nog 3 minuten opwarmen. Kruid met peper en weinig zout, want de feta is al zout.",
     "Verkruimel de feta erover, strooi er de peterselie op en laat 2 minuten staan met het deksel op de pan. Serveer met het brood."
    ]
+  },
+  {
+   "id": "bulgur-chorizo-rode-biet",
+   "naam": "Warme bulgur met chorizo, savooikool en rode biet",
+   "tijd": 20,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Bulgur",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "bulgur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "builtjes",
+      "builtje"
+     ]
+    },
+    {
+     "n": "Chorizo (stuk)",
+     "q": 225,
+     "u": "g",
+     "z": [
+      "boni chorizo pikant",
+      "boni chorizo zacht"
+     ],
+     "c": [
+      "Bereidingen"
+     ],
+     "x": [
+      "sneetjes",
+      "pizza",
+      "iberico"
+     ]
+    },
+    {
+     "n": "Savooikool",
+     "q": 0.5,
+     "u": "st",
+     "z": [
+      "savooikool",
+      "groen kool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Paprikareepjes (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "paprika reepjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Rode biet (schijven)",
+     "q": 340,
+     "u": "g",
+     "z": [
+      "rode biet schijven"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 25,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 10,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de bulgur met het bouillonblokje gaar volgens de verpakking (± 10 minuten) en giet af als er nog water over is.",
+    "Snijd de chorizo in dunne plakjes en bak ze in de olie in een grote pan 4 à 5 minuten krokant. Schep ze eruit en laat het rode vet in de pan.",
+    "Bak de ui in dunne ringen en de kool in fijne reepjes 5 minuten in dat vet. Voeg de geplette look en de bevroren paprika toe en bak nog 5 minuten op hoog vuur, tot het vocht verdampt is.",
+    "Roer de azijn en de bulgur erdoor en kruid met peper en eventueel zout. Snijd de uitgelekte rode biet in reepjes en schep ze er op het einde kort door, anders kleurt alles roze.",
+    "Verdeel de chorizo en de peterselie erover. Serveer warm of lauw."
+   ]
   }
  ]
 }
