@@ -16898,6 +16898,201 @@
     "Klop de eieren los met de melk, kaas, oregano, peper en een snufje zout en giet dat over de vulling.",
     "Bak de quiche 30 à 35 minuten, tot het ei gestold is en de rand goudbruin ziet. In de airfryer (kleine vorm) 40 minuten op 160 °C."
    ]
+  },
+  {
+   "id": "minestrone-balletjes-pesto",
+   "naam": "Snelle minestrone met balletjes en pesto",
+   "tijd": 25,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Minestronegroenten (diepvries)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "groenten minestrone",
+      "soepgroenten"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Gevogelteballetjes (mini)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "mini gevogelte balletjes",
+      "gevogelte balletjes",
+      "mini balletjes"
+     ],
+     "x": [
+      "groenten"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Witte bonen (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Macaroni",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "macaroni"
+     ],
+     "x": [
+      "ham",
+      "kaas",
+      "kazen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Groene pesto",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "groene pesto",
+      "pesto"
+     ],
+     "x": [
+      "dressing",
+      "rode",
+      "siciliana",
+      "spaghetteria",
+      "girasoli",
+      "penne"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Oregano",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak de balletjes in een grote soeppan 3 à 4 minuten rondom bruin in de olie. Haal ze eruit.",
+    "Bak de fijngesneden look kort in hetzelfde vet. Voeg de diepvriesgroenten, tomaten (gepelde plet je even met een lepel), oregano, bouillonblokjes en 1 liter water toe en breng aan de kook.",
+    "Voeg de macaroni, de uitgelekte bonen en de balletjes toe en laat 10 minuten zachtjes koken, tot de pasta en de groenten gaar zijn en de balletjes door en door heet.",
+    "Proef en kruid met peper en eventueel wat zout, een scheutje azijn of een snufje suiker.",
+    "Schep in kommen en werk elke kom af met een eetlepel pesto."
+   ]
   }
  ]
 }
