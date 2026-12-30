@@ -22131,6 +22131,215 @@
     "Giet twee derde van de saus bij de kip en laat 1 à 2 minuten inkoken, tot ze kleverig wordt. Blijf erbij, want de honing brandt snel aan.",
     "Schep de rijst bij de kool en bak 3 minuten mee met de rest van de saus. Leg de kip erop en strooi het sesamzaad erover. Extra sambal kan altijd."
    ]
+  },
+  {
+   "id": "vistacos-soja-sesam",
+   "naam": "Vistaco's met soja-sesamvis, avocado en komkommer",
+   "tijd": 20,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Alaska pollak (diepvries, 5 stuks)",
+     "q": 480,
+     "u": "g",
+     "z": [
+      "alaska pollak graatl"
+     ],
+     "c": [
+      "Diepvries"
+     ],
+     "x": [
+      "gepan*",
+      "gepaneerde"
+     ]
+    },
+    {
+     "n": "Wraps (8 stuks)",
+     "q": 480,
+     "u": "g",
+     "z": [
+      "tortillas",
+      "wraps",
+      "tortilla wraps"
+     ],
+     "x": [
+      "chips",
+      "nacho",
+      "cheese",
+      "sweet",
+      "chili"
+     ],
+     "c": [
+      "Brood",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Avocado",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "hass avocado"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio",
+      "ingevroren"
+     ]
+    },
+    {
+     "n": "Komkommer",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "komkommer"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mini",
+      "bio"
+     ]
+    },
+    {
+     "n": "Geraspte wortelen",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "boni geraspte wortelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 20,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de vis vooraf ontdooien in de koelkast. Dep ze goed droog en snijd ze in grote stukken. Roer de sojasaus met de honing, het sesamzaad en een lepel citroensap door elkaar.",
+    "Snijd de komkommer in dunne halve plakjes en meng ze met de wortel, een scheut citroensap en een snufje zout. Snijd de avocado in blokjes en besprenkel met citroensap. Roer de sambal door de yoghurt.",
+    "Bak de vis in de olie in een antiaanbakpan 2 à 3 minuten per kant op vrij hoog vuur. Giet de saus erbij en laat ze 1 minuut inkoken, tot de vis glanst en makkelijk uit elkaar valt.",
+    "Warm de wraps intussen enkele seconden per kant op in een droge pan.",
+    "Beleg de wraps met de groenten, de vis en de avocado, schep er wat yoghurtsaus over en vouw ze dicht."
+   ]
   }
  ]
 }
