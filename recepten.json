@@ -4208,20 +4208,19 @@
      ]
     },
     {
-     "n": "Bruin bier",
-     "q": 330,
-     "u": "ml",
+     "n": "Bouillonblokje (vlees)",
+     "q": 1,
+     "u": "st",
      "z": [
-      "abdijbier bruin",
-      "tafelbier bruin",
-      "bruin bier"
+      "bouillon vlees"
      ],
      "x": [
-      "bak"
+      "brik"
      ],
      "c": [
-      "Dranken"
-     ]
+      "Kruidenierswaren"
+     ],
+     "v": 1
     },
     {
      "n": "Peperkoek",
@@ -4327,7 +4326,7 @@
    "stappen": [
     "Bak het vlees in porties bruin in boter en haal uit de pot.",
     "Stoof de ui in dezelfde pot tot ze zacht en lichtbruin is.",
-    "Doe het vlees terug, giet het bier erover, voeg tijm toe en leg de sneden peperkoek besmeerd met mosterd erbovenop.",
+    "Doe het vlees terug, los het bouillonblokje op in 350 ml heet water en giet het erover, voeg tijm toe en leg de sneden peperkoek besmeerd met mosterd erbovenop.",
     "Laat afgedekt 2 uur zachtjes stoven, roer af en toe. Kruid met peper en zout.",
     "Maak op het einde puree van de gekookte aardappelen met boter en melk."
    ]
@@ -12386,25 +12385,19 @@
      ]
     },
     {
-     "n": "Donker abdijbier (dubbel)",
-     "q": 330,
-     "u": "ml",
+     "n": "Bouillonblokje (vlees)",
+     "q": 1,
+     "u": "st",
      "z": [
-      "abdijbier dubbel",
-      "trappist dubbel",
-      "dubbel"
+      "bouillon vlees"
      ],
      "x": [
-      "tripel",
-      "blond",
-      "alcoholvrij",
-      "0",
-      "puree",
-      "tomatenpuree"
+      "brik"
      ],
      "c": [
-      "Dranken"
-     ]
+      "Kruidenierswaren"
+     ],
+     "v": 1
     },
     {
      "n": "Peperkoek",
@@ -12558,7 +12551,7 @@
     "Snij het vlees in blokken van 4 cm, dep droog, kruid met peper en zout en bestuif licht met bloem.",
     "Bak het vlees in 2 porties bruin in de helft van de boter en schep uit de pot.",
     "Fruit de uien in ringen 10 minuten in de rest van de boter tot ze goudbruin zijn.",
-    "Doe het vlees terug, giet het bier erover, voeg laurier en tijm toe en leg de peperkoek, dik besmeerd met mosterd, bovenop.",
+    "Doe het vlees terug, los het bouillonblokje op in 350 ml heet water en giet het erover, voeg laurier en tijm toe en leg de peperkoek, dik besmeerd met mosterd, bovenop.",
     "Laat afgedekt 2 tot 2,5 uur heel zacht stoven tot het vlees uit elkaar valt. Roer de peperkoek erdoor; die bindt de saus.",
     "Bak de kroketten in de oven of airfryer volgens de verpakking en serveer met appelmoes."
    ]
@@ -18025,6 +18018,180 @@
     "Voeg de gnocchi en 300 ml water toe en laat 4 à 5 minuten koken. Zet intussen de ovengrill op de hoogste stand.",
     "Roer de roomkaas en het citroensap erdoor en kruid met peper en zout. Schep het vlees er weer door.",
     "Strooi de kaas erover en zet de pan 6 à 8 minuten onder de grill tot de bovenkant goudbruin is. Geen ovenvaste pan? Schep alles dan eerst in een ovenschaal."
+   ]
+  },
+  {
+   "id": "eenpanspenne-harissa-bonen",
+   "naam": "Eenpanspenne met harissa en witte bonen",
+   "tijd": 20,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Penne",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "penne"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "volkoren",
+      "spelt",
+      "bio",
+      "saus",
+      "kip",
+      "pastasaus",
+      "glutenvrij"
+     ]
+    },
+    {
+     "n": "Witte bonen (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Harissa",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "harissa"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "groen",
+      "abrikoos"
+     ]
+    },
+    {
+     "n": "Verse roomkaas natuur",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "verse roomkaas natuur",
+      "roomkaas natuur"
+     ],
+     "x": [
+      "light",
+      "kruiden",
+      "look",
+      "bieslook",
+      "vegan",
+      "plan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak de fijngesneden look en de harissa 1 minuut zachtjes in de olie in een grote, diepe pan. Hou je niet van pikant, begin dan met de helft van de harissa.",
+    "Voeg de tomaten toe (gepelde plet je met een lepel), samen met 600 ml water en het bouillonblokje. Breng aan de kook.",
+    "Voeg de penne en de uitgelekte bonen toe en laat 12 à 14 minuten zachtjes koken. Roer regelmatig en voeg een scheutje water toe als het te droog wordt.",
+    "Roer de roomkaas erdoor en kruid met peper, zout en eventueel een snufje suiker.",
+    "Strooi de kaas erover en serveer meteen."
    ]
   }
  ]
