@@ -19099,6 +19099,203 @@
     "Schep een kop pastawater uit de pot en giet de pasta af. Zet het vuur onder de saus laag en roer er eerst een flinke scheut pastawater door, dan pas beetje bij beetje de room. Laat niet meer koken, dan schift de saus niet.",
     "Roer de spinazie, de kaas en de pasta erdoor. Voeg nog wat pastawater toe als het te droog is en kruid met peper en zout."
    ]
+  },
+  {
+   "id": "witte-bonen-yoghurt-sinaasappel-crunch",
+   "naam": "Witte bonen op yoghurt met sinaasappel en pindacrunch",
+   "tijd": 15,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Witte bonen (blik)",
+     "q": 1200,
+     "u": "g",
+     "z": [
+      "witte bonen blik"
+     ],
+     "x": [
+      "tomaten",
+      "tomatensaus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Sinaasappelen",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "boni sinaasappelen",
+      "sinaasappelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "pers"
+     ]
+    },
+    {
+     "n": "Stokbrood",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "stokbrood wit voorgebakken",
+      "wit stokbrood",
+      "stokbrood"
+     ],
+     "x": [
+      "zuurdes*",
+      "meergr*",
+      "kruidenboter"
+     ],
+     "c": [
+      "Brood",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Pinda's (geroosterd en gezouten)",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "pinda s geroosterd",
+      "pindas geroosterd",
+      "pinda geroosterd"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "jumbo"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Paneermeel",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "paneermeel"
+     ],
+     "x": [
+      "peterselie"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Bak het brood af volgens de verpakking. Hak intussen de pinda's grof en rooster ze met het paneermeel 2 à 3 minuten in een derde van de olie, tot alles goudbruin is. Zet opzij.",
+    "Stoof de ui in flinterdunne ringen 5 minuten zachtjes in dezelfde pan in nog een derde van de olie. Bak de geperste look en de tijm even mee.",
+    "Voeg de afgespoelde, uitgelekte bonen toe en warm ze 3 minuten op. Schil intussen de sinaasappels dik, snijd ze in blokjes en vang het sap op.",
+    "Roer het sinaasappelsap door de bonen en kruid met peper en zout. Meng de yoghurt met de rest van de olie en een snufje zout.",
+    "Strijk de yoghurt uit over de borden en schep de bonen erop. Werk af met de sinaasappel en de crunch en serveer met het brood."
+   ]
   }
  ]
 }
