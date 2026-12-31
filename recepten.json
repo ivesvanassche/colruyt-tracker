@@ -25211,6 +25211,264 @@
     "Voeg de tomaten toe, plet ze fijn en laat 8 minuten pruttelen. Roer de room en de honing erdoor. Wil je een gladde saus, mix ze dan nu.",
     "Doe de kip terug in de saus en laat nog 4 à 5 minuten zachtjes koken, tot ze door en door gaar is. Proef en kruid bij met zout en citroensap. Warm intussen het naanbrood op zoals op de verpakking staat. Serveer met de rijst en de raita."
    ]
+  },
+  {
+   "id": "snelle-boeuf-bourguignon",
+   "naam": "Snelle boeuf bourguignon zonder wijn, met krieltjes",
+   "tijd": 35,
+   "eiwit": "rund",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Biefstuk",
+     "q": 450,
+     "u": "g",
+     "z": [
+      "biefstuk cat ii",
+      "biefstuk"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Champignons",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Sjalotten",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "everyday sjalotten",
+      "sjalotten"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio",
+      "vlecht"
+     ]
+    },
+    {
+     "n": "Wortelschijfjes (diepvries)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "wortelen schijfjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Voorgekookte krieltjes",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "krieltje voorgekookt",
+      "krieltjes voorgekookt",
+      "minikrieltjes"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 70,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Balsamicoazijn",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "balsamico azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "witte"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (vlees)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon vlees"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Laurier",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "laurierblaadjes",
+      "laurier"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de biefstuk dwars op de draad in dunne reepjes, kruid met peper en zout en laat op kamertemperatuur komen. Pel de sjalotten en halveer ze, snijd grote champignons in twee.",
+    "Bak de krieltjes in de helft van de boter in een aparte pan, 15 minuten op middelhoog vuur, tot ze goudbruin zijn.",
+    "Bak intussen de spekblokjes krokant in een grote stoofpan en haal ze eruit. Schroei het vlees in twee porties in het spekvet, telkens 1 minuut op hoog vuur. Leg het bij het spek.",
+    "Bak de sjalotten en de champignons 6 minuten in dezelfde pan. Voeg de geperste look en de tomatenpuree toe en bak 1 minuut mee. Strooi de bloem erover en roer goed.",
+    "Blus met de balsamicoazijn en 500 ml water en verkruimel het bouillonblokje erin. Voeg de wortelen, de tijm, de laurier en de honing toe en laat 12 minuten pruttelen, tot de saus dik is en de sjalotten zacht zijn.",
+    "Zet het vuur laag, doe het vlees en het spek erbij en warm nog 1 à 2 minuten op. Laat het niet meer koken, dan blijft het vlees mals. Haal de laurier eruit, proef voor je nog zout toevoegt en serveer met de krieltjes."
+   ]
   }
  ]
 }
