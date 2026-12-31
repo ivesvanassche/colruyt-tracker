@@ -24907,7 +24907,7 @@
   },
   {
    "id": "snelle-butter-chicken-rijst-raita",
-   "naam": "Snelle butter chicken met rijst en komkommerraita",
+   "naam": "Snelle butter chicken met rijst, naan en komkommerraita",
    "tijd": 30,
    "eiwit": "kip",
    "personen": 4,
@@ -25003,6 +25003,17 @@
      ]
     },
     {
+     "n": "Naanbrood",
+     "q": 240,
+     "u": "g",
+     "z": [
+      "naanbrood look koriander"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
      "n": "Komkommer",
      "q": 1,
      "u": "st",
@@ -25089,11 +25100,11 @@
      "v": 1
     },
     {
-     "n": "Currypoeder",
+     "n": "Garam masala",
      "q": 12,
      "u": "g",
      "z": [
-      "kruiden curry"
+      "garam masala"
      ],
      "x": [
       "saus",
@@ -25109,19 +25120,6 @@
      "c": [
       "Kruidenierswaren",
       "Overige"
-     ],
-     "v": 1
-    },
-    {
-     "n": "Kaneel (gemalen)",
-     "q": 1,
-     "u": "g",
-     "z": [
-      "kruiden gemalen kaneel",
-      "gemalen kaneel"
-     ],
-     "c": [
-      "Kruidenierswaren"
      ],
      "v": 1
     },
@@ -25206,12 +25204,12 @@
     }
    ],
    "stappen": [
-    "Snijd de kip in blokjes. Meng ze met de helft van de yoghurt, een derde van het currypoeder, de helft van de geperste look, een scheut citroensap en wat zout. Laat staan terwijl je de rest klaarmaakt.",
+    "Snijd de kip in blokjes. Meng ze met de helft van de yoghurt, een derde van de garam masala, de helft van de geperste look, een scheut citroensap en wat zout. Laat staan terwijl je de rest klaarmaakt.",
     "Kook de rijst. Rasp intussen de komkommer, knijp het vocht eruit en meng hem met de rest van de yoghurt en een snufje zout. Dat is je raita.",
     "Bak de kip in de olie 5 à 6 minuten op hoog vuur tot ze kleurt en haal ze uit de pan.",
-    "Smelt de boter in dezelfde pan en bak de fijngesneden ui 5 minuten. Voeg de rest van de look en het currypoeder, de kaneel, de gember en de sambal toe en bak 1 minuut mee.",
+    "Smelt de boter in dezelfde pan en bak de fijngesneden ui 5 minuten. Voeg de rest van de look en de garam masala, de gember en de sambal toe en bak 1 minuut mee.",
     "Voeg de tomaten toe, plet ze fijn en laat 8 minuten pruttelen. Roer de room en de honing erdoor. Wil je een gladde saus, mix ze dan nu.",
-    "Doe de kip terug in de saus en laat nog 4 à 5 minuten zachtjes koken, tot ze door en door gaar is. Proef en kruid bij met zout en citroensap. Serveer met de rijst en de raita."
+    "Doe de kip terug in de saus en laat nog 4 à 5 minuten zachtjes koken, tot ze door en door gaar is. Proef en kruid bij met zout en citroensap. Warm intussen het naanbrood op zoals op de verpakking staat. Serveer met de rijst en de raita."
    ]
   }
  ]
