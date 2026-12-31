@@ -23890,6 +23890,265 @@
     "Dep de tofu droog, meng ze met de bloem en wat peper en bak ze in de olie 5 à 6 minuten op vrij hoog vuur, tot ze rondom krokant is. Giet de sojasaus erbij en roer 1 à 2 minuten, tot de saus kleverig is.",
     "Verdeel de rijst over vier kommen en leg de tofu en de groenten er in vakjes op. Werk af met de pittige mayonaise en het sesamzaad."
    ]
+  },
+  {
+   "id": "mediterraanse-kipbowl-orzo",
+   "naam": "Mediterraanse kipbowl met orzo en komkommersalade",
+   "tijd": 25,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 450,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Orzo",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "orzo pasta"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Komkommer",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "komkommer"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mini",
+      "bio"
+     ]
+    },
+    {
+     "n": "Tomaten",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "tomaten extra",
+      "trostomaten",
+      "tomaten"
+     ],
+     "x": [
+      "gepeld",
+      "blokjes",
+      "stukjes",
+      "passata",
+      "pulp",
+      "saus",
+      "puree",
+      "gedroogde",
+      "zongedroogde",
+      "bonen",
+      "soep",
+      "ketchup"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Dille (vers)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "boni dille"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kurkuma",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "kurkuma"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "thee",
+      "shot",
+      "capsule*"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige",
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de kipfilet in repen. Meng ze met de helft van de yoghurt, de geperste look, de helft van de kurkuma, de komijn, peper en zout. Laat staan terwijl je de rest klaarzet.",
+    "Kook de orzo gaar volgens de verpakking (± 9 minuten), giet af en roer er een scheutje olie door.",
+    "Snijd de komkommer en de tomaten in blokjes en meng ze met de fijngehakte dille, de azijn en een snufje zout.",
+    "Bak de ui in ringen 5 minuten in een derde van de olie met de rest van de kurkuma, tot ze zacht en goudbruin is. Schep ze door de orzo.",
+    "Bak de kip in dezelfde pan in de rest van de olie 6 à 8 minuten op vrij hoog vuur, tot ze bruin en gaar is. In de airfryer kan ook: ± 12 minuten op 190 °C, halverwege omschudden.",
+    "Verdeel de orzo, de kip en de salade over vier kommen en werk af met de rest van de yoghurt."
+   ]
   }
  ]
 }
