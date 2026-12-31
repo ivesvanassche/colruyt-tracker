@@ -24149,6 +24149,200 @@
     "Bak de kip in dezelfde pan in de rest van de olie 6 à 8 minuten op vrij hoog vuur, tot ze bruin en gaar is. In de airfryer kan ook: ± 12 minuten op 190 °C, halverwege omschudden.",
     "Verdeel de orzo, de kip en de salade over vier kommen en werk af met de rest van de yoghurt."
    ]
+  },
+  {
+   "id": "thaise-roerbak-gehakt-basilicum",
+   "naam": "Thaise roerbak met gehakt, boontjes en basilicum",
+   "tijd": 20,
+   "eiwit": "gehakt",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gehakt (varken-rund)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "gehakt varken rund",
+      "bereid gehakt rund varken",
+      "bh bereid gehakt varken",
+      "gehakt"
+     ],
+     "x": [
+      "tartaar",
+      "boerengehakt",
+      "kalf",
+      "vegan",
+      "tuinboonbl",
+      "parmentier",
+      "witloof",
+      "gehaktschotel"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Sperziebonen (diepvries)",
+     "q": 450,
+     "u": "g",
+     "z": [
+      "sperziebonen extra fijn",
+      "sperziebonen zeer fijn",
+      "sperziebonen"
+     ],
+     "x": [
+      "bio",
+      "bokaal"
+     ],
+     "c": [
+      "Diepvries",
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Basmatirijst (builtjes)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni rijst basmati"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio",
+      "express"
+     ]
+    },
+    {
+     "n": "Basilicum (vers)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "basilicum plant"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 60,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 15,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet de rijst op en kook ze volgens de verpakking. Kook de bevroren boontjes 4 minuten in gezouten water en giet af, zo blijven ze nog wat knapperig.",
+    "Roer de sojasaus, de honing, 2 eetlepels water en wat geraspte citroenschil door elkaar.",
+    "Bak de ui in ringen 3 minuten in de olie in een wok. Voeg de geperste look en de sambal toe en bak nog 1 minuut.",
+    "Voeg het gehakt toe en bak het op hoog vuur 6 minuten rul en bruin. Doe de boontjes en de saus erbij en roerbak 3 minuten.",
+    "Haal van het vuur en roer er de gescheurde basilicumblaadjes en een scheutje citroensap door. Serveer met de rijst, en met extra sambal als je van pittig houdt."
+   ]
   }
  ]
 }
