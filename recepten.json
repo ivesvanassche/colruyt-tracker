@@ -24904,6 +24904,315 @@
     "Dep de garnalen droog en meng ze met de mango, de ui, de sojascheuten en de rest van de sambal. Kruid met peper en zout.",
     "Warm de wraps enkele seconden per kant op in een droge pan. Verdeel de vulling erover, rol ze strak op, snijd ze door en serveer met de pindadip."
    ]
+  },
+  {
+   "id": "snelle-butter-chicken-rijst-raita",
+   "naam": "Snelle butter chicken met rijst en komkommerraita",
+   "tijd": 30,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Tomatenblokjes (blik)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "tomaten blokjes",
+      "tomatenblokjes",
+      "tomatenstukjes",
+      "tomaten gepeld",
+      "tomaten pulp stukjes"
+     ],
+     "x": [
+      "chili",
+      "basilicum",
+      "knoflook"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 200,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Basmatirijst (builtjes)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni rijst basmati"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio",
+      "express"
+     ]
+    },
+    {
+     "n": "Komkommer",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "komkommer"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mini",
+      "bio"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 40,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Currypoeder",
+     "q": 12,
+     "u": "g",
+     "z": [
+      "kruiden curry"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Kaneel (gemalen)",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden gemalen kaneel",
+      "gemalen kaneel"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gember",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de kip in blokjes. Meng ze met de helft van de yoghurt, een derde van het currypoeder, de helft van de geperste look, een scheut citroensap en wat zout. Laat staan terwijl je de rest klaarmaakt.",
+    "Kook de rijst. Rasp intussen de komkommer, knijp het vocht eruit en meng hem met de rest van de yoghurt en een snufje zout. Dat is je raita.",
+    "Bak de kip in de olie 5 à 6 minuten op hoog vuur tot ze kleurt en haal ze uit de pan.",
+    "Smelt de boter in dezelfde pan en bak de fijngesneden ui 5 minuten. Voeg de rest van de look en het currypoeder, de kaneel, de gember en de sambal toe en bak 1 minuut mee.",
+    "Voeg de tomaten toe, plet ze fijn en laat 8 minuten pruttelen. Roer de room en de honing erdoor. Wil je een gladde saus, mix ze dan nu.",
+    "Doe de kip terug in de saus en laat nog 4 à 5 minuten zachtjes koken, tot ze door en door gaar is. Proef en kruid bij met zout en citroensap. Serveer met de rijst en de raita."
+   ]
   }
  ]
 }
