@@ -24732,6 +24732,178 @@
     "Schep de spaghetti en de erwtjes erdoor met een scheut kookvocht en de kaas. Roer goed tot de saus glanst en doe er kookvocht bij als het te droog is.",
     "Werk af met citroensap, de peterselie en extra peper."
    ]
+  },
+  {
+   "id": "wraps-garnalen-mango-pindadip",
+   "naam": "Wraps met garnalen, mango en pittige pindadip",
+   "tijd": 15,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Roze garnalen (gekookt en gepeld)",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "roze garnalen gepeld"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Sojascheuten (taugé)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "sojascheuten"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Mango",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "mango ready to eat"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Wraps (8 stuks)",
+     "q": 480,
+     "u": "g",
+     "z": [
+      "tortillas",
+      "wraps",
+      "tortilla wraps"
+     ],
+     "x": [
+      "chips",
+      "nacho",
+      "cheese",
+      "sweet",
+      "chili"
+     ],
+     "c": [
+      "Brood",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Rode ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "rode uien"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Pindakaas",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "boni pindakaas"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "x": [
+      "crunchy",
+      "plan"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 15,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Roer voor de dip de pindakaas los met de sojasaus, de honing, de azijn, twee derde van de sambal en 3 à 4 lepels warm water, tot hij smeuïg is.",
+    "Snijd de ui in dunne halve ringen en meng ze met het citroensap en een snufje zout. Schil de mango en snijd hem in reepjes.",
+    "Dompel de sojascheuten 1 minuut in kokend water, spoel ze koud en laat ze heel goed uitlekken.",
+    "Dep de garnalen droog en meng ze met de mango, de ui, de sojascheuten en de rest van de sambal. Kruid met peper en zout.",
+    "Warm de wraps enkele seconden per kant op in een droge pan. Verdeel de vulling erover, rol ze strak op, snijd ze door en serveer met de pindadip."
+   ]
   }
  ]
 }
