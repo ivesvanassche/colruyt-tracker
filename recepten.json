@@ -24574,6 +24574,164 @@
     "Roer de yoghurt los met een scheut citroensap, peper en zout. Snijd de avocado in plakjes. Warm de wraps enkele seconden per kant op in een droge pan.",
     "Beleg de wraps met de champignons, de bonen en de avocado. Werk af met de yoghurtsaus en de uitgelekte ui en vouw ze dicht."
    ]
+  },
+  {
+   "id": "spaghetti-surimi-look",
+   "naam": "Spaghetti met surimi, look en erwtjes",
+   "tijd": 15,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Spaghetti",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "spaghetti"
+     ],
+     "x": [
+      "volkoren",
+      "volkorenspaghetti",
+      "bio",
+      "spaghettipompoen",
+      "pompoen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Surimisticks",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "surimisticks",
+      "surimi msc"
+     ],
+     "c": [
+      "Bereidingen"
+     ],
+     "x": [
+      "salade"
+     ]
+    },
+    {
+     "n": "Erwten (diepvries)",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "erwten extra fijn",
+      "erwten"
+     ],
+     "x": [
+      "spliterwten",
+      "wortelen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    }
+   ],
+   "stappen": [
+    "Kook de spaghetti in gezouten water. Doe de laatste 3 minuten de erwtjes erbij. Hou voor je afgiet een kop kookvocht apart.",
+    "Smelt intussen de boter in een grote pan en bak de fijngesneden ui 4 minuten op middelhoog vuur, met een snufje zout en flink wat peper. Voeg de geperste look toe en bak nog 1 minuut mee.",
+    "Trek de surimi in draadjes en warm ze 1 minuut mee op laag vuur. Langer hoeft niet, want surimi is al gaar en wordt anders taai.",
+    "Schep de spaghetti en de erwtjes erdoor met een scheut kookvocht en de kaas. Roer goed tot de saus glanst en doe er kookvocht bij als het te droog is.",
+    "Werk af met citroensap, de peterselie en extra peper."
+   ]
   }
  ]
 }
