@@ -24342,6 +24342,238 @@
     "Voeg het gehakt toe en bak het op hoog vuur 6 minuten rul en bruin. Doe de boontjes en de saus erbij en roerbak 3 minuten.",
     "Haal van het vuur en roer er de gescheurde basilicumblaadjes en een scheutje citroensap door. Serveer met de rijst, en met extra sambal als je van pittig houdt."
    ]
+  },
+  {
+   "id": "champignontacos-zwarte-bonen",
+   "naam": "Krokante champignontaco's met zwarte bonen en ingelegde ui",
+   "tijd": 20,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Champignons",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Zwarte bonen (blik)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "zwarte bonen"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Wraps (8 stuks)",
+     "q": 480,
+     "u": "g",
+     "z": [
+      "tortillas",
+      "wraps",
+      "tortilla wraps"
+     ],
+     "x": [
+      "chips",
+      "nacho",
+      "cheese",
+      "sweet",
+      "chili"
+     ],
+     "c": [
+      "Brood",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Avocado",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "hass avocado"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio",
+      "ingevroren"
+     ]
+    },
+    {
+     "n": "Rode ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "rode uien"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Azijn",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Snijd de ui in dunne halve ringen. Roer ze in een kommetje met de azijn, de sambal, een theelepel suiker en een snufje zout en laat staan terwijl je de rest maakt.",
+    "Scheur of snijd de champignons in stukken. Bak ze in de olie in een grote, hete pan 8 à 10 minuten op hoog vuur. Roer weinig en doe er nog geen zout bij, dan worden ze bruin en krokant in plaats van waterig. Is je pan klein, bak ze dan in twee keer.",
+    "Spoel de bonen, laat ze goed uitlekken en bak ze de laatste 3 minuten mee met de komijn en het paprikapoeder. Kruid nu met peper en zout.",
+    "Roer de yoghurt los met een scheut citroensap, peper en zout. Snijd de avocado in plakjes. Warm de wraps enkele seconden per kant op in een droge pan.",
+    "Beleg de wraps met de champignons, de bonen en de avocado. Werk af met de yoghurtsaus en de uitgelekte ui en vouw ze dicht."
+   ]
   }
  ]
 }
