@@ -25871,6 +25871,190 @@
     "Laat 11 à 13 minuten zachtjes koken met het deksel schuin op de pan, tot de penne beetgaar is. Roer regelmatig en voeg een scheutje water toe als het te droog wordt.",
     "Doe de worstballetjes terug in de pan en warm 2 minuten door. Proef voor je zout toevoegt, kruid met peper en strooi de kaas erover."
    ]
+  },
+  {
+   "id": "empanadas-garnalen-chorizo",
+   "naam": "Snelle empanada's met garnalen, chorizo en paprika",
+   "tijd": 40,
+   "eiwit": "vis",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Bladerdeeg",
+     "q": 690,
+     "u": "g",
+     "z": [
+      "bladerdeeg"
+     ],
+     "x": [
+      "pasteitjes",
+      "hapjes",
+      "glut",
+      "bladerdeeghapjes",
+      "bio"
+     ],
+     "c": [
+      "Bereidingen",
+      "Overige"
+     ]
+    },
+    {
+     "n": "Roze garnalen (gekookt en gepeld)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "roze garnalen gepeld"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Chorizo pikant (sneetjes)",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "chorizo pikant sneetjes",
+      "chorizo zacht sneetjes"
+     ],
+     "c": [
+      "Bereidingen"
+     ],
+     "x": [
+      "pizza"
+     ]
+    },
+    {
+     "n": "Paprikareepjes (diepvries)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "paprika reepjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Ui fijngesneden (diepvries)",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "ui fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Eieren",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Slamix",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "slamix"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C (hetelucht 180 °C). Snijd de chorizo in reepjes en bak ze 2 minuten in een pan zonder vet.",
+    "Voeg de ui en de paprikareepjes toe en bak 6 minuten op hoog vuur, tot het vocht verdampt is. Hak grote stukken paprika fijn met je spatel.",
+    "Roer de geperste look, de tomatenpuree en het paprikapoeder erdoor en bak 1 minuut mee. Neem van het vuur, schep de garnalen erdoor en kruid met peper. Laat even afkoelen op een bord.",
+    "Rol de 3 vellen bladerdeeg uit en snijd elk vel in 4 punten. Leg op één helft van elke punt een lepel vulling, maak de randen nat met water, vouw dicht en druk goed aan met een vork.",
+    "Leg de 12 empanada's op bakpapier, bestrijk ze met losgeklopt ei en strooi er sesamzaad over. Prik er met een vork een paar gaatjes in en bak ze 18 à 20 minuten goudbruin.",
+    "Serveer 3 empanada's per persoon met de sla."
+   ]
   }
  ]
 }
