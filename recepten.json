@@ -26055,6 +26055,178 @@
     "Leg de 12 empanada's op bakpapier, bestrijk ze met losgeklopt ei en strooi er sesamzaad over. Prik er met een vork een paar gaatjes in en bak ze 18 à 20 minuten goudbruin.",
     "Serveer 3 empanada's per persoon met de sla."
    ]
+  },
+  {
+   "id": "farfalle-courgette-ricotta",
+   "naam": "Romige farfalle met courgette, rode ui en ricotta",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Farfalle",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "farfalle"
+     ],
+     "x": [
+      "veggie",
+      "bio"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Courgette",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "courgetten",
+      "courgette"
+     ],
+     "x": [
+      "ronde",
+      "gele",
+      "schijfjes",
+      "bio",
+      "olvarit",
+      "kip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Rode ui",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "rode uien"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Ricotta",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "ricotta"
+     ],
+     "x": [
+      "tortellini",
+      "lasagne",
+      "girasoli",
+      "ravioli"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte harde Italiaanse kaas",
+     "q": 75,
+     "u": "g",
+     "z": [
+      "geraspt grattug",
+      "pecorino romano"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Balsamicoazijn",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "balsamico azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "witte"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Oregano",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet een grote pan gezouten water op voor de pasta. Snijd de courgettes in halve plakjes van een halve centimeter en de rode uien in dunne partjes.",
+    "Verhit de olie in een ruime pan en bak de courgette en de ui 10 à 12 minuten op hoog vuur, tot ze goudbruin zijn. Roer niet te vaak, dan kleuren ze beter.",
+    "Kook intussen de farfalle beetgaar volgens de verpakking. Houd een kopje kookwater apart en giet de pasta af.",
+    "Voeg de geperste look en de oregano toe aan de groenten en bak 1 minuut mee. Blus met de balsamicoazijn en laat die even inkoken.",
+    "Zet het vuur laag en roer de ricotta met een flinke scheut kookwater door de groenten tot een romige saus. Schep de pasta en de helft van de kaas erdoor.",
+    "Kruid met peper en zout en strooi de rest van de kaas erover."
+   ]
   }
  ]
 }
