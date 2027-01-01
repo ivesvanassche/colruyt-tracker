@@ -25733,6 +25733,144 @@
     "Breng de melk met 500 ml water en het tweede bouillonblokje aan de kook. Strooi de griesmeel er al kloppend in en laat 3 à 5 minuten zachtjes koken. Blijf roeren en voeg een scheutje water toe als het te dik wordt.",
     "Klop de boter en de kaas door de griesmeel en proef voor je zout toevoegt. Schep in diepe borden, lepel de ragù erop en strooi het krokante kruim erover."
    ]
+  },
+  {
+   "id": "penne-chipolata-eenpans",
+   "naam": "Eenpanspenne met worstballetjes en tomaat",
+   "tijd": 25,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Chipolata (varken)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "chipolata varken"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ],
+     "x": [
+      "mix",
+      "boerenchipolata",
+      "kip"
+     ]
+    },
+    {
+     "n": "Penne",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "penne rigate",
+      "penne"
+     ],
+     "x": [
+      "volkoren",
+      "brochettepennen",
+      "pesto",
+      "groen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Passata",
+     "q": 500,
+     "u": "ml",
+     "z": [
+      "passata"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Geraspte harde Italiaanse kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "geraspt grattug",
+      "pecorino romano"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Italiaanse kruiden",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "italiaanse kruiden",
+      "kruiden italiaanse"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verhit de olie in een ruime, diepe pan. Knijp het worstvlees in kleine balletjes uit het vel, rechtstreeks in de pan.",
+    "Bak de balletjes 8 minuten op middelhoog vuur, tot ze rondom goudbruin en gaar zijn. Schep ze uit de pan en laat het bakvet erin.",
+    "Bak de geperste look en de Italiaanse kruiden een halve minuut in het bakvet. Voeg de passata, 600 ml water, het verkruimelde bouillonblokje en de penne toe en breng aan de kook.",
+    "Laat 11 à 13 minuten zachtjes koken met het deksel schuin op de pan, tot de penne beetgaar is. Roer regelmatig en voeg een scheutje water toe als het te droog wordt.",
+    "Doe de worstballetjes terug in de pan en warm 2 minuten door. Proef voor je zout toevoegt, kruid met peper en strooi de kaas erover."
+   ]
   }
  ]
 }
