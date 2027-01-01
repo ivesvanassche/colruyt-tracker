@@ -26227,6 +26227,163 @@
     "Schep de pasta in de ovenschaal en meng alles tot een romig geheel, met een scheut kookwater als het te droog is. Strooi de kaas erover.",
     "Snelle versie zonder korstje (25 minuten): bak de groenten 10 à 12 minuten in een ruime pan op hoog vuur en roer de ricotta er op laag vuur door met een scheut kookwater."
    ]
+  },
+  {
+   "id": "orzo-pompoen-gorgonzola-walnoten",
+   "naam": "Eenpansorzo met pompoen, gorgonzola en walnoten",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Orzo",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "orzo pasta"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Pompoenblokjes (diepvries)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "pompoen blokjes"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Gorgonzola",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "gorgonzola"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Walnoten (gepeld)",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "walnootpitten"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 10,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Hak de walnoten grof en rooster ze 2 minuten in de olie in een ruime pan. Schep ze eruit en laat de olie in de pan.",
+    "Bak de fijngesneden ui en de bevroren pompoenblokjes 6 minuten in dezelfde olie op middelhoog vuur.",
+    "Voeg de orzo en de tijm toe en bak 1 minuut al roerend mee. Voeg 900 ml water en de verkruimelde bouillonblokjes toe en breng aan de kook.",
+    "Laat 10 à 12 minuten zachtjes koken tot de orzo gaar is. Roer regelmatig, want orzo plakt snel aan, en voeg een scheut water toe als het te droog wordt.",
+    "Roer de azijn en de helft van de gorgonzola erdoor. Proef voor je zout toevoegt en kruid met peper.",
+    "Schep in diepe borden en verdeel de rest van de gorgonzola en de walnoten erover."
+   ]
   }
  ]
 }
