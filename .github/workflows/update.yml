@@ -10,7 +10,7 @@ on:
         default: "40"
   push:
     branches: [main]
-    paths: ["*.html", "*.js", "style.css", "basislijst.json", "recepten.json", "scripts/**"]
+    paths: ["*.html", "*.js", "style.css", "basislijst.json", "recepten.json", "seizoen.json", "scripts/**"]
 
 permissions:
   contents: write

@@ -419,22 +419,41 @@ function currentMenu() {
   const ids = (own && own.length === 5 ? own : R.menu).filter(recipeById);
   return ids.length ? ids : R.menu;
 }
-// hele menu in één keer wisselen: goedkope recepten met wat toeval, 1 vegetarisch, max. 2 per soort eiwit
+// ---- seizoensgroenten (maanden komen uit seizoen.json) ----
+const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+function menuMonth() { // maand van de maandag van het weekmenu
+  const [y, w] = R.week.split("-W").map(Number), d = new Date(Date.UTC(y, 0, 4));
+  d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7 + (w - 1) * 7);
+  return d.getUTCMonth() + 1;
+}
+const inSeason = (g) => ((R.seizoen || {})[g.replace("*", "")] || []).includes(menuMonth());
+const seasonVeg = (r) => (r.gr || []).filter(inSeason).map(g => g.replace("*", ""));
+// kleiner dan 1 = voorrang; houd dit gelijk met season_factor() in scripts/update.py
+function seasonFactor(r) {
+  const bad = (r.gr || []).filter(g => !g.startsWith("*") && !inSeason(g)).length;
+  return 0.75 ** Math.min(seasonVeg(r).length, 2) * 1.25 ** Math.min(bad, 2);
+}
+function seasonBadge(r) {
+  const v = seasonVeg(r);
+  return v.length ? ` · <span class="b bio" title="Seizoensgroente in ${MAANDEN[menuMonth() - 1]}">seizoen: ${esc(v.join(", "))}</span>` : "";
+}
+// hele menu in één keer wisselen: goedkope recepten en seizoensgroenten met wat toeval, 1 vegetarisch, max. 2 per soort eiwit
 function shuffleMenu() {
   const n = persons(), now = new Set(currentMenu());
   const pool = R.recepten.filter(r => !r.mist.length)
-    .map(r => [r, recipeCost(r, n).pp * (0.7 + Math.random() * 0.8)])
+    .map(r => [r, recipeCost(r, n).pp * (0.7 + Math.random() * 0.8) * seasonFactor(r)])
     .sort((a, b) => a[1] - b[1]).map(x => x[0]);
   const fresh = pool.filter(r => !now.has(r.id));
   const kind = (r) => /pasta|penne|spaghetti|macaroni|lasagne|tagliatelle|gnocchi|ravioli|linten/i.test(r.naam) ? "pasta"
     : /soep/i.test(r.naam) ? "soep" : /rijst|risotto|nasi|bami|curry|dahl/i.test(r.naam) ? "rijst" : "ander";
   const maxKind = { pasta: 2, soep: 1, rijst: 2, ander: 5 };
-  const menu = [], per = {}, perKind = {};
+  const menu = [], per = {}, perKind = {}, veg = (r) => (r.gr || []).map(g => g.replace("*", ""));
   const take = (r) => { menu.push(r); per[r.eiwit] = (per[r.eiwit] || 0) + 1; perKind[kind(r)] = (perKind[kind(r)] || 0) + 1; };
   const vega = fresh.find(r => r.eiwit === "vega"); if (vega) take(vega);
   for (const r of fresh.concat(pool)) {
     if (menu.length === 5) break;
     if (menu.includes(r) || (per[r.eiwit] || 0) >= 2 || (perKind[kind(r)] || 0) >= maxKind[kind(r)]) continue;
+    if (veg(r).some(g => menu.some(x => veg(x).includes(g)))) continue; // niet twee keer dezelfde groente
     take(r);
   }
   if (menu.length < 5) return;
@@ -511,7 +530,7 @@ function renderMenu() {
     return `<div class="card">
       <div class="day">${DAYS[i]}</div>
       <div class="title" data-recipe="${r.id}">${esc(r.naam)}</div>
-      <div class="meta">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · <span class="b promo">${c.promo} in promo</span>` : ""}</div>
+      <div class="meta">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · <span class="b promo">${c.promo} in promo</span>` : ""}${seasonBadge(r)}</div>
       <div><span class="cost">${eur(c.pp)}</span> <span class="muted small">per portie</span></div>
       <div class="actions"><button class="ghost" data-recipe="${r.id}">Recept</button><button class="ghost" data-swap="${i}">Ander recept</button></div>
     </div>`;
@@ -519,7 +538,8 @@ function renderMenu() {
   const agg = aggregate(ids, n), weekCart = agg.reduce((s, x) => s + x.c.cart, 0);
   const portions = ids.reduce((s, id) => s + recipeCost(recipeById(id), n).used, 0);
   $("#menuSummary").innerHTML = `5 avondmaaltijden voor ${n} ${n === 1 ? "persoon" : "personen"}: <b>${eur(portions / (5 * n))}</b> per portie gemiddeld.
-    Boodschappen voor de hele week: ongeveer <b>${eur(weekCart)}</b> (hele verpakkingen, zonder voorraadkast zoals olie en kruiden).`;
+    Boodschappen voor de hele week: ongeveer <b>${eur(weekCart)}</b> (hele verpakkingen, zonder voorraadkast zoals olie en kruiden).`
+    + (R.seizoen ? `<br>Groenten van het seizoen in ${MAANDEN[menuMonth() - 1]}: ${esc(Object.keys(R.seizoen).filter(inSeason).join(", "))}.` : "");
   const pantry = pantryItems(ids);
   $("#menuPantry").innerHTML = pantry.length ? `<h3>Voorraadkast deze week <span class="muted small">(tik op + als iets op is)</span></h3>
     <div class="pantry">${pantry.map(x => `<div class="pitem">${pantryBtn(x.pid)}<div><div>${esc(x.n)}</div><div class="muted small">${esc(x.p.n)} · ${eur(x.p.p)}</div></div></div>`).join("")}</div>` : "";
@@ -529,7 +549,7 @@ function renderMenu() {
 }
 function swapDay(i) {
   const n = persons(), ids = currentMenu().slice();
-  const ranked = R.recepten.filter(r => !r.mist.length).map(r => [r, recipeCost(r, n).pp]).sort((a, b) => a[1] - b[1]).map(x => x[0].id);
+  const ranked = R.recepten.filter(r => !r.mist.length).map(r => [r, recipeCost(r, n).pp * seasonFactor(r)]).sort((a, b) => a[1] - b[1]).map(x => x[0].id);
   const options = ranked.filter(id => !ids.includes(id));
   if (!options.length) return;
   swapPos[i] = ((swapPos[i] ?? -1) + 1) % options.length;
@@ -558,7 +578,7 @@ function renderAllRecipes() {
 function recipeRow([r, c], inMenu) {
   return `<div class="row rrow" data-recipe="${r.id}">
       <div><div class="name">${esc(r.naam)}${inMenu ? ' <span class="b">in weekmenu</span>' : ""}</div>
-      <div class="sub">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · ${c.promo} ingrediënt(en) in promo` : ""}${r.mist.length ? ` · ontbreekt: ${esc(r.mist.join(", "))}` : ""}</div></div>
+      <div class="sub">${r.tijd} min · ${EIWIT[r.eiwit] || r.eiwit}${c.promo ? ` · ${c.promo} ingrediënt(en) in promo` : ""}${seasonBadge(r)}${r.mist.length ? ` · ontbreekt: ${esc(r.mist.join(", "))}` : ""}</div></div>
       <div class="price">${eur(c.pp)}<small>per portie</small></div></div>`;
 }
 document.addEventListener("click", (e) => {

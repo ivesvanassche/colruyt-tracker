@@ -503,8 +503,29 @@ def match_ingredient(ing, current):
     return ranked
 
 
+def season_veg(r, seizoen):
+    """Seizoensgroenten in een recept. Een * vooraan: diepvries of blik, dus nooit 'buiten het seizoen'."""
+    out = {}
+    for ing in r["ing"]:
+        name = ing["n"].lower()
+        kept = bool(re.search(r"diepvries|blik", name))
+        for veg, s in seizoen.items():
+            if re.fullmatch(s["z"], re.sub(r"\s*\(.*", "", name)):
+                out[veg] = out.get(veg, True) and kept
+    return [("*" if kept else "") + veg for veg, kept in out.items()]
+
+
+def season_factor(gr, seizoen, month):
+    """Kleiner dan 1 = voorrang. Houd dit gelijk met seasonFactor() in app.js."""
+    good = sum(month in seizoen[g.lstrip("*")]["m"] for g in gr)
+    bad = sum(not g.startswith("*") and month not in seizoen[g]["m"] for g in gr)
+    return 0.75 ** min(good, 2) * 1.25 ** min(bad, 2)
+
+
 def compute_recipes(products, latest, today):
     src = load_json(ROOT / "recepten.json", None)
+    seizoen = load_json(ROOT / "seizoen.json", {})
+    maanden = {k: v["m"] for k, v in seizoen.items()}
     if not src:
         return None
     current = [(pid, p, tokens(p.get("n", ""))) for pid, p in products.items()
@@ -530,20 +551,23 @@ def compute_recipes(products, latest, today):
             ings.append(e)
         out.append({"id": r["id"], "naam": r["naam"], "tijd": r.get("tijd"), "eiwit": r.get("eiwit"),
                     "personen": base, "ing": ings, "stappen": r.get("stappen", []),
-                    "cpp": round(cpp / base, 2), "kar": round(cart, 2), "promo": promos, "mist": missing})
+                    "cpp": round(cpp / base, 2), "kar": round(cart, 2), "promo": promos, "mist": missing,
+                    "gr": season_veg(r, seizoen)})
 
     # ---- weekmenu: 5 recepten, wisselend per week ----
     # het menu loopt van maandag tot vrijdag: in het weekend plannen we al de komende week
     plan_day = today + dt.timedelta(days=7 - today.weekday()) if today.weekday() >= 5 else today
     y, w, _ = plan_day.isocalendar()
     week = f"{y}-W{w:02d}"
+    month = dt.date.fromisocalendar(y, w, 1).month
     menus = load_json(DATA / "menus.json", {})
     if week not in menus:
         recent = {rid for k in sorted(menus)[-2:] for rid in menus[k]}
         rnd = random.Random(week)
         pool = [r for r in out if not r["mist"]]
         def score(r):
-            return r["cpp"] * rnd.uniform(0.8, 1.25) * (1 - 0.08 * min(r["promo"], 3))
+            return r["cpp"] * rnd.uniform(0.8, 1.25) * (1 - 0.08 * min(r["promo"], 3)) \
+                * season_factor(r["gr"], seizoen, month)
         ranked = sorted(pool, key=score)
         fresh = [r for r in ranked if r["id"] not in recent] or ranked
         menu, per_eiwit = [], {}
@@ -555,14 +579,19 @@ def compute_recipes(products, latest, today):
                 break
             if r in menu or per_eiwit.get(r["eiwit"], 0) >= 2:
                 continue
+            # niet twee keer dezelfde groente of twee keer soep in één week
+            if {g.lstrip("*") for g in r["gr"]} & {g.lstrip("*") for x in menu for g in x["gr"]}:
+                continue
+            if "soep" in r["naam"].lower() and any("soep" in x["naam"].lower() for x in menu):
+                continue
             menu.append(r); per_eiwit[r["eiwit"]] = per_eiwit.get(r["eiwit"], 0) + 1
         chosen = [r["id"] for r in sorted(menu, key=lambda r: rnd.random())]
         if len(chosen) < 5:  # te weinig bruikbare recepten: niets vastleggen
-            return {"latest": latest, "week": week, "menu": chosen, "recepten": out}
+            return {"latest": latest, "week": week, "menu": chosen, "seizoen": maanden, "recepten": out}
         menus[week] = chosen
         menus = {k: menus[k] for k in sorted(menus)[-12:]}
         save_json(DATA / "menus.json", menus, pretty=True)
-    return {"latest": latest, "week": week, "menu": menus[week], "recepten": out}
+    return {"latest": latest, "week": week, "menu": menus[week], "seizoen": maanden, "recepten": out}
 
 
 # --------------------------------------------------------------------------
