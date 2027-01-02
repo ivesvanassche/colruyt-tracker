@@ -26384,6 +26384,232 @@
     "Roer de azijn en de helft van de gorgonzola erdoor. Proef voor je zout toevoegt en kruid met peper.",
     "Schep in diepe borden en verdeel de rest van de gorgonzola en de walnoten erover."
    ]
+  },
+  {
+   "id": "pastinaaksoep-spek-kaas",
+   "naam": "Romige pastinaaksoep met krokant spek en kaas",
+   "tijd": 30,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Pastinaak",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "pastinaak"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte harde Italiaanse kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "geraspt grattug",
+      "pecorino romano"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Stokbrood",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "stokbrood wit voorgebakken",
+      "wit stokbrood",
+      "stokbrood"
+     ],
+     "x": [
+      "zuurdes*",
+      "meergr*",
+      "kruidenboter"
+     ],
+     "c": [
+      "Brood",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Schil de pastinaken en aardappelen en snijd ze in blokjes van ongeveer 1 cm. Zo zijn ze snel gaar.",
+    "Bak de spekblokjes krokant in een soepketel zonder extra vet. Schep ze eruit en laat het vet in de ketel.",
+    "Stoof de fijngesneden ui en look met de tijm 3 minuten in het spekvet. Heb je rozemarijn in huis, gebruik die dan in plaats van de tijm.",
+    "Voeg de pastinaak, aardappel, 1 liter water en de bouillonblokjes toe. Laat 15 minuten koken onder deksel tot alles zacht is. Bak intussen het stokbrood af.",
+    "Voeg de room toe, mix de soep glad en warm ze nog even op. Is ze te dik, doe er dan een scheut water bij. Kruid met peper en nootmuskaat en proef voor je zout toevoegt, want het spek en de kaas zijn al zout.",
+    "Schep in diepe borden, verdeel het spek en de kaas erover en serveer met het stokbrood."
+   ]
   }
  ]
 }
