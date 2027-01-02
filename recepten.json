@@ -26610,6 +26610,243 @@
     "Voeg de room toe, mix de soep glad en warm ze nog even op. Is ze te dik, doe er dan een scheut water bij. Kruid met peper en nootmuskaat en proef voor je zout toevoegt, want het spek en de kaas zijn al zout.",
     "Schep in diepe borden, verdeel het spek en de kaas erover en serveer met het stokbrood."
    ]
+  },
+  {
+   "id": "veggiebowl-tofuhummus-zoete-aardappel",
+   "naam": "Veggiebowl met tofuhummus, zoete aardappel en rode biet",
+   "tijd": 25,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Zoete aardappelen",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "zoete aardappel los",
+      "zoete aardappel"
+     ],
+     "x": [
+      "kruiden",
+      "oven",
+      "dip"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Tofu",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "tofu bio"
+     ],
+     "x": [
+      "reepjes"
+     ],
+     "c": [
+      "Overige"
+     ]
+    },
+    {
+     "n": "Hummus natuur",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "hummus natuur"
+     ],
+     "c": [
+      "Chips"
+     ]
+    },
+    {
+     "n": "Couscous",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "couscous"
+     ],
+     "x": [
+      "groenten",
+      "wokgroenten",
+      "volkoren",
+      "builtje"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Rode biet (schijven)",
+     "q": 340,
+     "u": "g",
+     "z": [
+      "rode biet schijven"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Geraspte wortelen",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "boni geraspte wortelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Slamix",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "slamix"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sojasaus",
+     "q": 10,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Gemalen komijn",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gemalen komijn",
+      "komijn"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips",
+      "spread",
+      "aubergine"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sesamzaad",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "sesamzaad"
+     ],
+     "c": [
+      "Groenten",
+      "Kruidenierswaren",
+      "Brood",
+      "Overige"
+     ],
+     "x": [
+      "bio",
+      "crackers"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Schil de zoete aardappelen en snijd ze in blokjes van ongeveer 1,5 cm. Bak ze met de komijn, peper en zout in een scheut olie, 12 à 15 minuten op middelhoog vuur met het deksel op de pan. Schep af en toe om en haal op het einde het deksel eraf, zodat ze kleuren.",
+    "Giet intussen 200 ml kokend water over de couscous, laat 5 minuten afgedekt staan en maak los met een vork.",
+    "Mix de uitgelekte tofu met de hummus, look, sojasaus en de helft van het citroensap glad met de staafmixer. Voeg een scheutje water toe als het te dik is.",
+    "Klop de rest van het citroensap met de rest van de olie, de honing en een snufje zout tot een dressing.",
+    "Strijk de tofuhummus uit in vier diepe borden. Verdeel de couscous, zoete aardappel, sla, uitgelekte bietjes en wortel erover.",
+    "Besprenkel met de dressing en strooi het sesamzaad erover."
+   ]
   }
  ]
 }
