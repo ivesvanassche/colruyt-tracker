@@ -29500,6 +29500,205 @@
     "Leg de aardappelschijfjes dakpansgewijs erop. Bestrijk ze met de rest van de olie, kruid met peper en strooi de kaas erover.",
     "Bak nog 25 à 30 minuten, tot de saus bubbelt en de aardappelen goudbruin zijn. Zet extra sambal of tabasco op tafel."
    ]
+  },
+  {
+   "id": "ovenschotel-kip-savooikool-rijst-sinaasappel",
+   "naam": "Ovenschotel met mosterdkip, savooikool, rijst en sinaasappel",
+   "tijd": 55,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Savooikool",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "savooikool",
+      "groen kool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Rijst",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "langkorrelrijst",
+      "rijst basmati",
+      "basmatirijst",
+      "rijst thai"
+     ],
+     "x": [
+      "drink",
+      "rijstpap",
+      "pap",
+      "wafels",
+      "melk"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sinaasappelen",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "eetsinaasappelen",
+      "sinaasappelen"
+     ],
+     "x": [
+      "sap",
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Gember",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "gember"
+     ],
+     "x": [
+      "shot",
+      "pastilles",
+      "vegan",
+      "sinaas"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 40,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C (hetelucht 180 °C) en kook een volle waterkoker. Verwijder de stronk van de savooikool en snijd de kool in fijne reepjes.",
+    "Doe de kool in een vergiet in de gootsteen en giet er 1 liter kokend water over. Zo slinkt hij en past alles in één schaal. Laat goed uitlekken.",
+    "Meng de kool met de rijst, de gember, de nootmuskaat en het sap van een halve sinaasappel in een grote, diepe ovenschaal. Gebruik losse rijst of knip de kookbuiltjes open.",
+    "Los de bouillonblokjes op in 600 ml kokend water en giet dat erover. Duw alle rijst onder het vocht, dek goed af met aluminiumfolie en bak 25 minuten.",
+    "Roer intussen de mosterd, de olie en de bevroren peterselie door elkaar. Bestrijk de kipfilets ermee en kruid met peper en een beetje zout. Snijd de rest van de sinaasappel in dunne halve plakjes.",
+    "Roer de rijst om en giet er een scheut heet water bij als hij droog staat. Leg de kip en de sinaasappelplakjes erop en bak nog 20 à 25 minuten zonder folie, tot de kip vanbinnen nergens meer roze is en de rijst gaar.",
+    "Laat 5 minuten rusten en serveer uit de schaal. Is de kip dik, snijd ze dan vooraf plat open, dan is ze zeker op tijd gaar."
+   ]
   }
  ]
 }
