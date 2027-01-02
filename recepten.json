@@ -27094,6 +27094,228 @@
     "Bak intussen de eieren in de rest van de olie in een tweede pan.",
     "Verdeel de noedels over de borden, leg op elk een spiegelei en strooi het groen van de ui erover. Zet de sambal op tafel voor wie het pikanter wil."
    ]
+  },
+  {
+   "id": "pastagratin-savooikool-ham-emmental",
+   "naam": "Snelle pastagratin met savooikool, ham en emmental",
+   "tijd": 30,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Farfalle",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "farfalle"
+     ],
+     "x": [
+      "veggie",
+      "bio"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Savooikool",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "savooikool",
+      "groen kool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Hamblokjes",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "gekookte hamblokjes",
+      "hamblokjes"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Paneermeel",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "paneermeel"
+     ],
+     "x": [
+      "peterselie"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Zet een grote pot gezouten water op. Snijd de savooikool in vier, verwijder de stronk en snijd de kool in dunne reepjes. Snipper de ui.",
+    "Kook de farfalle 2 minuten korter dan op de verpakking staat. Houd een kop kookwater apart en giet af.",
+    "Bak intussen de ui, look en hamblokjes 4 minuten in de olie in een ruime pan. Voeg de kool, 150 ml water en het verkruimelde bouillonblokje toe en laat 8 minuten stoven onder deksel.",
+    "Zet de ovengrill aan op de hoogste stand. Roer de room, twee derde van de kaas en de pasta door de kool. Kruid met peper en nootmuskaat en proef voor je zout toevoegt. Voeg een scheut kookwater toe als het te droog is.",
+    "Schep alles in een ovenschaal en strooi de rest van de kaas en het paneermeel erover. Zet 5 minuten onder de grill tot het korstje goudbruin is en blijf erbij, want het gaat snel.",
+    "Werk af met de peterselie. Geen zin in de oven? Roer dan alle kaas door de pasta en eet het zo uit de pan."
+   ]
   }
  ]
 }
