@@ -30045,6 +30045,141 @@
     "Schep de rest van de chilisaus over de kip, hussel om en bak nog 4 à 5 minuten, tot de kip plakkerig en vanbinnen gaar is. Strooi de rest van de koriander erover en serveer met de salade.",
     "Airfryer? Dan gaat de kip er 12 minuten in op 190 °C, met de saus erbij voor de laatste 4 minuten."
    ]
+  },
+  {
+   "id": "hasselback-aardappelen-salami-gouda-venkel",
+   "naam": "Hasselback-aardappelen met salami, kaas en geroosterde venkel",
+   "tijd": 45,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Aardappelen",
+     "q": 1200,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Salami (sneetjes)",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "everyday salami z look sneetjes",
+      "everyday salami sneetjes",
+      "salami sneetjes"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Jonge gouda (sneetjes)",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "everyday gouda jong",
+      "gouda jong sneetjes"
+     ],
+     "x": [
+      "bio",
+      "blok",
+      "blokjes",
+      "belegen",
+      "mosterd",
+      "bol",
+      "boni",
+      "noord"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Venkel",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "venkel"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Italiaanse kruiden",
+     "q": 4,
+     "u": "g",
+     "z": [
+      "italiaanse kruiden",
+      "kruiden italiaanse"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C) en bekleed een bakplaat met bakpapier. Kies 8 aardappelen van ongeveer 150 g en was ze goed, want schillen hoeft niet.",
+    "Snijd de aardappelen om de 4 mm in, maar niet helemaal door. Leg er een houten lepel aan elke kant naast, dan stopt je mes vanzelf op tijd.",
+    "Zet ze met een scheutje water in een afgedekte schaal 8 à 10 minuten in de microgolfoven op de hoogste stand, tot ze bijna gaar zijn. Snijd intussen de venkel in dunne parten.",
+    "Meng de olie met de geperste look, de kruiden, peper en een beetje zout. Leg de aardappelen en de venkel op de bakplaat, bestrijk alles met twee derde van de kruidenolie en bak 15 minuten.",
+    "Snijd de salami en de kaas in stukken. Duw ze om beurten in elke tweede inkeping, met de kaas zo diep mogelijk zodat hij niet wegloopt. Gebruik een vork, want de aardappelen zijn heet.",
+    "Druppel de rest van de olie erover, schep de venkel om en bak nog 12 à 15 minuten, tot de kaas gesmolten is en de randjes krokant zijn.",
+    "Geen microgolfoven? Bak de ingesneden aardappelen dan eerst 35 minuten alleen en leg de venkel er pas daarna bij. Airfryer: 20 minuten op 180 °C na de microgolfoven, met de vulling erin vanaf halverwege."
+   ]
   }
  ]
 }
