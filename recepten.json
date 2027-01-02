@@ -27359,6 +27359,192 @@
     "Snijd intussen de komkommer in schijfjes en halveer de kerstomaten. Meng ze met de azijn, de rest van de olie, peper en zout en serveer de salade erbij.",
     "Werk af met de peterselie. Geen zin in de oven? Roer dan alle kaas door de pasta en eet het zo uit de pan."
    ]
+  },
+  {
+   "id": "cordon-bleu-spruiten-roomsaus-aardappelen",
+   "naam": "Cordon bleu met romige spruiten en gebakken aardappelen",
+   "tijd": 30,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Cordon bleu (kip-kalkoen)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "cordon bleu kip kalkoen"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Aardappelschijfjes (voorgekookt)",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "aardappelschijf gaar"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Spruiten (diepvries)",
+     "q": 750,
+     "u": "g",
+     "z": [
+      "spruiten"
+     ],
+     "x": [
+      "gekuist"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Rode ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "rode uien"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Augurken",
+     "q": 80,
+     "u": "g",
+     "z": [
+      "augurkenschijfjes zoetzuur",
+      "augurken zoetzuur",
+      "augurken azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Bieslook (gedroogd)",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "boni bieslook 8g",
+      "boni bieslook"
+     ],
+     "x": [
+      "bio",
+      "plant",
+      "vinaigrette"
+     ],
+     "c": [
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Paprikapoeder",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden paprika"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de bevroren spruiten 8 minuten in gezouten water en giet ze goed af.",
+    "Bak intussen de aardappelschijfjes in de olie in een grote pan, 12 à 15 minuten op middelhoog vuur, tot ze krokant zijn. Keer ze af en toe om.",
+    "Bak de cordon bleus in de boter op middelhoog vuur, zo lang als op de verpakking staat en tot ze door en door gaar zijn. Keer ze regelmatig.",
+    "Snipper de rode ui en bak hem de laatste 4 minuten mee met de aardappelen. Roer er op het einde de augurkenschijfjes door en kruid met peper en zout.",
+    "Doe de spruiten met de room en het paprikapoeder in de kookpot van de spruiten en laat 3 minuten zachtjes inkoken. Kruid met peper en zout.",
+    "Verdeel over de borden en strooi de bieslook erover."
+   ]
   }
  ]
 }
