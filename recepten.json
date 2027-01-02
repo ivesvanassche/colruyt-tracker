@@ -27369,8 +27369,8 @@
   },
   {
    "id": "cordon-bleu-spruiten-roomsaus-aardappelen",
-   "naam": "Cordon bleu met romige spruiten en gebakken aardappelen",
-   "tijd": 30,
+   "naam": "Ovenschotel met cordon bleu, spruiten en aardappelen in roomsaus",
+   "tijd": 45,
    "eiwit": "kip",
    "personen": 4,
    "ing": [
@@ -27512,19 +27512,6 @@
      "v": 1
     },
     {
-     "n": "Boter",
-     "q": 30,
-     "u": "g",
-     "z": [
-      "melkerijboter ongezouten",
-      "boter ongezouten"
-     ],
-     "c": [
-      "Zuivel"
-     ],
-     "v": 1
-    },
-    {
      "n": "Olie",
      "q": 30,
      "u": "ml",
@@ -27545,18 +27532,17 @@
     }
    ],
    "stappen": [
-    "Kook de bevroren spruiten 8 minuten in gezouten water en giet ze goed af.",
-    "Bak intussen de aardappelschijfjes in de olie in een grote pan, 12 à 15 minuten op middelhoog vuur, tot ze krokant zijn. Keer ze af en toe om.",
-    "Bak de cordon bleus in de boter op middelhoog vuur, zo lang als op de verpakking staat en tot ze door en door gaar zijn. Keer ze regelmatig.",
-    "Snipper de rode ui en bak hem de laatste 4 minuten mee met de aardappelen. Roer er op het einde de augurkenschijfjes door en kruid met peper en zout.",
-    "Doe de spruiten met de room en het paprikapoeder in de kookpot van de spruiten en laat 3 minuten zachtjes inkoken. Kruid met peper en zout.",
-    "Verdeel over de borden en strooi de bieslook erover."
+    "Verwarm de oven voor op 210 °C (hetelucht 190 °C). Laat de spruiten 6 minuten ontdooien in de microgolf en giet het vocht weg.",
+    "Snijd de rode ui in halve ringen. Meng hem in een grote ovenschaal met de spruiten, aardappelschijfjes, olie, peper en zout en bak 12 minuten.",
+    "Roer de room los met het paprikapoeder, peper en een snuifje zout en giet hem over de groenten.",
+    "Leg de cordon bleus bovenop, zodat de korst boven de saus blijft. Bak nog 20 à 25 minuten, tot ze goudbruin en door en door gaar zijn. Keer ze halverwege om.",
+    "Verdeel de augurkenschijfjes en de bieslook erover en zet de schaal op tafel."
    ]
   },
   {
    "id": "gnocchi-miniballetjes-broccoli-kaassaus",
-   "naam": "Krokante gnocchi met miniballetjes en broccoli in kaassaus",
-   "tijd": 25,
+   "naam": "Ovenschotel met gnocchi, miniballetjes en broccoli in kaassaus",
+   "tijd": 40,
    "eiwit": "gevogelte",
    "personen": 4,
    "ing": [
@@ -27776,19 +27762,6 @@
      "v": 1
     },
     {
-     "n": "Boter",
-     "q": 30,
-     "u": "g",
-     "z": [
-      "melkerijboter ongezouten",
-      "boter ongezouten"
-     ],
-     "c": [
-      "Zuivel"
-     ],
-     "v": 1
-    },
-    {
      "n": "Olie",
      "q": 15,
      "u": "ml",
@@ -27809,12 +27782,11 @@
     }
    ],
    "stappen": [
-    "Kook de bevroren broccoli 4 minuten in gezouten water en giet goed af.",
-    "Bak intussen de gnocchi in de boter in een grote pan, 8 à 10 minuten op middelhoog vuur, tot ze goudbruin en krokant zijn. Je moet ze niet eerst koken. Kruid met nootmuskaat en een snuifje zout.",
-    "Bak in een tweede, diepe pan de balletjes met de fijngesneden ui in de olie, 6 à 8 minuten, tot ze bruin en door en door warm zijn.",
-    "Strooi de bloem over de balletjes en roer 1 minuut. Voeg al roerend 250 ml water, het verkruimelde bouillonblokje, de room en de mosterd toe en laat 3 minuten zachtjes koken.",
-    "Draai het vuur laag en laat de kaas in de saus smelten. Roer de kappertjes, de broccoli en een scheutje citroensap erdoor. Kruid met peper en proef voor je zout toevoegt.",
-    "Verdeel de gnocchi over de borden en schep de balletjes met saus ernaast, zodat de gnocchi krokant blijven. Lekker met wat veenbessencompote."
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Laat de broccoli 5 minuten ontdooien in de microgolf en giet het vocht weg.",
+    "Klop in een grote ovenschaal de bloem los met een scheutje koud water. Roer er de room, mosterd, nootmuskaat, peper, een scheutje citroensap en het bouillonblokje door, opgelost in 250 ml heet water.",
+    "Snijd de ui heel fijn. Schep de ui, ongekookte gnocchi, balletjes, broccoli, kappertjes en de helft van de kaas door de saus. Duw de gnocchi zoveel mogelijk onder.",
+    "Druppel de olie erover, strooi de rest van de kaas erop en bak 25 à 30 minuten, tot de saus bubbelt, de gnocchi zacht zijn en de balletjes door en door warm.",
+    "Laat 5 minuten rusten, dan wordt de saus dikker. Lekker met wat veenbessencompote."
    ]
   },
   {
