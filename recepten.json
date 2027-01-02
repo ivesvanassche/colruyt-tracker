@@ -28524,6 +28524,216 @@
     "Lepel de zure room in toefjes erover. Leg een derde van de tortillachips en de cheddar in stukjes erop en bak nog 6 à 8 minuten, tot de kaas gesmolten is. Houd het in de gaten, want de chips kleuren snel.",
     "Zet de rest van de tortillachips op tafel om mee te scheppen, met extra sambal voor wie het pikanter wil."
    ]
+  },
+  {
+   "id": "kotelet-bakplaat-champignons-prei-roomsaus",
+   "naam": "Kotelet van de bakplaat met champignons, prei en roomsaus",
+   "tijd": 40,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Varkenskoteletten",
+     "q": 700,
+     "u": "g",
+     "z": [
+      "varkenskoteletten"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Champignons",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Prei",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "prei"
+     ],
+     "x": [
+      "room",
+      "brik",
+      "bio",
+      "preiwit"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kerstomaten",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "kerstomaten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Basmatirijst (builtjes)",
+     "q": 375,
+     "u": "g",
+     "z": [
+      "boni rijst basmati"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio",
+      "express"
+     ]
+    },
+    {
+     "n": "Mosterd",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Oregano",
+     "q": 2,
+     "u": "g",
+     "z": [
+      "kruiden oregano",
+      "oregano"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Neem een diepe bakplaat of grote ovenschaal.",
+    "Snijd de prei in ringen en halveer de champignons en de kerstomaten. Meng ze op de bakplaat met de spekblokjes, de helft van de olie en peper, spreid open en bak 10 minuten.",
+    "Dep intussen de koteletten droog en wrijf ze in met de mosterd, de rest van de olie, peper en een beetje zout.",
+    "Giet de room over de groenten en roer om. Leg de koteletten erop, strooi de kaas en de oregano erover en bak nog 18 à 22 minuten, tot het vlees gaar is (70 °C met een vleesthermometer) en de kaas goudbruin ziet.",
+    "Kook intussen de rijst volgens de verpakking.",
+    "Roer de saus rond het vlees even om, proef of er nog zout bij moet en serveer met de rijst."
+   ]
   }
  ]
 }
