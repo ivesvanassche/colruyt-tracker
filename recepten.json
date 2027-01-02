@@ -27809,6 +27809,254 @@
     "Draai het vuur laag en laat de kaas in de saus smelten. Roer de kappertjes, de broccoli en een scheutje citroensap erdoor. Kruid met peper en proef voor je zout toevoegt.",
     "Verdeel de gnocchi over de borden en schep de balletjes met saus ernaast, zodat de gnocchi krokant blijven. Lekker met wat veenbessencompote."
    ]
+  },
+  {
+   "id": "gepofte-aardappel-vier-kazen-wortelsalade",
+   "naam": "Gepofte aardappel met vier kazen en wortel-appelsalade",
+   "tijd": 30,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Aardappelen",
+     "q": 1200,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Verse roomkaas natuur",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "verse roomkaas natuur",
+      "roomkaas natuur"
+     ],
+     "x": [
+      "light",
+      "kruiden",
+      "look",
+      "bieslook",
+      "vegan",
+      "plan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Zure room",
+     "q": 200,
+     "u": "ml",
+     "z": [
+      "zure room"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Cheddar (sneden)",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "cheddar 10 sneden",
+      "cheddar sneetjes"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte harde Italiaanse kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "geraspt grattug",
+      "pecorino romano"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mozzarella",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "mozzarella"
+     ],
+     "x": [
+      "pizza",
+      "ristorante",
+      "gnocci",
+      "mini",
+      "rana"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte wortelen",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni geraspte wortelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Appels",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "appel jonagold",
+      "jonagold",
+      "appel"
+     ],
+     "x": [
+      "sap",
+      "mousseline",
+      "moes",
+      "bio",
+      "mini",
+      "taart",
+      "koek*",
+      "chips"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Sinaasappelen",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "boni sinaasappelen",
+      "sinaasappelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "pers"
+     ]
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Zonnebloempitten",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "zonnebloempitten"
+     ],
+     "x": [
+      "gez",
+      "geroost"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Paneermeel",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "paneermeel"
+     ],
+     "x": [
+      "peterselie"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kies 4 grote aardappelen van ongeveer 300 g. Was ze, prik er rondom met een vork in en leg ze in de microgolf. Gaar ze 14 à 18 minuten op 800 watt en keer ze halverwege om. Ze zijn klaar als een mes er vlot in gaat.",
+    "Pers intussen de sinaasappel. Klop het sap met de olie, peper en zout los. Rasp de appel grof, meng hem met de geraspte wortel, de peterselie en de dressing en laat intrekken.",
+    "Roer de roomkaas en zure room glad met de sambal, de helft van de Italiaanse kaas en de helft van de cheddar in stukjes. Kruid met peper en proef voor je zout toevoegt.",
+    "Rooster het paneermeel en de zonnebloempitten 3 minuten in de boter in een kleine pan, tot ze goudbruin zijn.",
+    "Zet de ovengrill aan op de hoogste stand. Snijd de aardappelen kruislings in, duw ze open en zet ze in een ovenschaal. Schep de kaassaus erin en verdeel de mozzarella in stukjes en de rest van de kazen erover. Zet 5 minuten onder de grill tot de kaas gesmolten is.",
+    "Strooi het krokante paneermeel erover en serveer met de salade. Zonder microgolf kan het ook: pof de aardappelen dan 1 uur en 15 minuten in de oven op 180 °C."
+   ]
   }
  ]
 }
