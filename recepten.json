@@ -26850,8 +26850,8 @@
   },
   {
    "id": "pindanoedels-champignons-spinazie-ei",
-   "naam": "Pindanoedels met champignons, spinazie en spiegelei",
-   "tijd": 20,
+   "naam": "Pindanoedels van de bakplaat met champignons, spinazie en ei",
+   "tijd": 35,
    "eiwit": "vega",
    "personen": 4,
    "ing": [
@@ -26919,17 +26919,24 @@
      ]
     },
     {
-     "n": "Geraspte wortelen",
-     "q": 200,
+     "n": "Wortelen",
+     "q": 300,
      "u": "g",
      "z": [
-      "boni geraspte wortelen"
+      "wortelen"
+     ],
+     "x": [
+      "geraspte",
+      "erwten",
+      "doperwten",
+      "schijfjes",
+      "loof",
+      "jonge",
+      "puree",
+      "aardappelpuree"
      ],
      "c": [
       "Groenten"
-     ],
-     "x": [
-      "bio"
      ]
     },
     {
@@ -27087,12 +27094,12 @@
     }
    ],
    "stappen": [
-    "Laat de spinazie ontdooien in de microgolf en knijp het meeste vocht eruit. Kook de noedels volgens de verpakking en giet ze af.",
-    "Roer intussen de pindakaas, sojasaus, honing, azijn, geplette look, sambal en het verkruimelde bouillonblokje los met 300 ml heet water.",
-    "Snijd de champignons in vieren en de jonge ui in ringetjes, maar houd het groen apart. Bak de champignons in de helft van de olie 6 minuten op hoog vuur in een wok of ruime pan, tot ze bruin zijn.",
-    "Voeg de wortel en het wit van de ui toe en bak 2 minuten mee. Schep de spinazie, noedels en saus erdoor en warm 2 minuten door, tot de saus aan de noedels kleeft.",
-    "Bak intussen de eieren in de rest van de olie in een tweede pan.",
-    "Verdeel de noedels over de borden, leg op elk een spiegelei en strooi het groen van de ui erover. Zet de sambal op tafel voor wie het pikanter wil."
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Neem een diepe bakplaat of grote ovenschaal. Laat de spinazie ontdooien in de microgolf en knijp het meeste vocht eruit.",
+    "Snijd de wortelen in dunne schuine plakjes en halveer de champignons. Meng ze op de bakplaat met de olie, peper en een beetje zout, spreid ze open en bak 15 minuten.",
+    "Kook intussen de noedels volgens de verpakking en giet ze af. Roer de pindakaas, sojasaus, honing, azijn, geplette look, sambal en het verkruimelde bouillonblokje los met 300 ml heet water.",
+    "Snijd de jonge ui in stukjes en houd het groen apart. Schep het wit onder de groenten en bak nog 5 minuten.",
+    "Schep de noedels, spinazie en saus goed door de groenten. Maak 4 kuiltjes, breek in elk een ei en zet nog 7 à 9 minuten in de oven, tot het eiwit gestold is.",
+    "Strooi het groen van de ui erover en schep op met de saus die op de bakplaat ligt. Zet de sambal op tafel voor wie het pikanter wil."
    ]
   },
   {
