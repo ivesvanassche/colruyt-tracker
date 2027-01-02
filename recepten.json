@@ -28057,6 +28057,240 @@
     "Zet de ovengrill aan op de hoogste stand. Snijd de aardappelen kruislings in, duw ze open en zet ze in een ovenschaal. Schep de kaassaus erin en verdeel de mozzarella in stukjes en de rest van de kazen erover. Zet 5 minuten onder de grill tot de kaas gesmolten is.",
     "Strooi het krokante paneermeel erover en serveer met de salade. Zonder microgolf kan het ook: pof de aardappelen dan 1 uur en 15 minuten in de oven op 180 °C."
    ]
+  },
+  {
+   "id": "hasselback-kip-bakplaat-citroenmayonaise",
+   "naam": "Hasselback-kip van de bakplaat met citroenmayonaise",
+   "tijd": 45,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Voorgekookte krieltjes",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "krieltje voorgekookt",
+      "krieltjes voorgekookt",
+      "minikrieltjes"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Wortelen",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "wortelen"
+     ],
+     "x": [
+      "geraspte",
+      "erwten",
+      "doperwten",
+      "schijfjes",
+      "loof",
+      "jonge",
+      "puree",
+      "aardappelpuree"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Rode paprika",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "rode paprika",
+      "paprika mix",
+      "paprika"
+     ],
+     "x": [
+      "chips",
+      "gegrilde",
+      "reepjes",
+      "poeder",
+      "saus",
+      "kruiden",
+      "gevuld*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Mayonaise",
+     "q": 100,
+     "u": "ml",
+     "z": [
+      "mayonaise eieren",
+      "mayonaise met eieren",
+      "mayonaise"
+     ],
+     "x": [
+      "olijfolie",
+      "light"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Tijm",
+     "q": 3,
+     "u": "g",
+     "z": [
+      "kruiden tijm"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C) en leg bakpapier op de bakplaat.",
+    "Snijd de wortelen in schuine plakjes van een halve centimeter, de paprika in grove stukken en de uien in partjes. Meng ze op de bakplaat met de krieltjes, 2 geplette teentjes look, de tijm, twee derde van de olie, peper en zout. Spreid alles goed open en zet 10 minuten in de oven.",
+    "Dep intussen 4 kipfilets van ongeveer 150 g droog en snijd ze bovenaan 5 keer in, maar niet helemaal door. Snijd een halve citroen in dunne halve plakjes en steek die in de inkepingen. Wrijf de kip in met de rest van de olie, peper en zout.",
+    "Leg de kip tussen de groenten en bak nog 20 à 25 minuten, tot het dikste stuk vanbinnen niet meer roze is (75 °C met een vleesthermometer).",
+    "Roer de mayonaise, yoghurt, 1 fijngesneden teentje look en een scheutje citroensap door elkaar. Kruid met peper en zout.",
+    "Druppel de rest van het citroensap over de bakplaat en serveer met de citroenmayonaise. Heb je rozemarijn, gebruik die dan in plaats van de tijm."
+   ]
   }
  ]
 }
