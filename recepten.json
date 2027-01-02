@@ -29890,6 +29890,161 @@
     "Roer de boter, de kaas en de azijn door de risotto en kruid met peper. Proef voor je zout toevoegt, want de worst, de kaas en de bouillon zijn al zout.",
     "Verdeel de worst en de zonnebloempitten erover en bak nog 6 à 8 minuten zonder folie, tot de worst krokant is. Serveer meteen, want risotto dikt snel in."
    ]
+  },
+  {
+   "id": "bakplaat-chilikip-krieltjes-komkommersalade",
+   "naam": "Bakplaat met zoete chilikip, krieltjes en komkommersalade",
+   "tijd": 35,
+   "eiwit": "kip",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Kipfilet",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "verse kipfilet",
+      "kipfilet",
+      "kippenblokjes natuur"
+     ],
+     "x": [
+      "sneetjes",
+      "sneden",
+      "saus",
+      "champignonsaus",
+      "pepersaus",
+      "tuinkr",
+      "gerookt*",
+      "gegrild*",
+      "val",
+      "curry",
+      "salade"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Voorgekookte krieltjes",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "krieltje voorgekookt",
+      "krieltjes voorgekookt",
+      "minikrieltjes"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Komkommer",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "komkommer"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mini",
+      "bio"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 80,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Zoete chilisaus",
+     "q": 120,
+     "u": "ml",
+     "z": [
+      "sweet chilisaus",
+      "zoete chilisaus"
+     ],
+     "x": [
+      "chips",
+      "noodles"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Koriander (vers)",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "boni koriander vers",
+      "koriander vers"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Azijn",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 40,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Bekleed een bakplaat met bakpapier.",
+    "Meng de krieltjes op de bakplaat met de helft van de olie, peper en zout. Bak ze 12 minuten.",
+    "Snijd de kip intussen in blokjes van 3 cm en meng ze met de rest van de olie, peper en zout.",
+    "Schep de krieltjes om, leg de kip ertussen in één laag en bak 10 minuten. Spiesjes zijn niet nodig, maar mogen gerust.",
+    "Schaaf of snijd intussen de komkommer in dunne plakjes en snipper de ui heel fijn. Meng met de helft van de chilisaus, de azijn en de helft van de gehakte koriander. Laat even trekken.",
+    "Schep de rest van de chilisaus over de kip, hussel om en bak nog 4 à 5 minuten, tot de kip plakkerig en vanbinnen gaar is. Strooi de rest van de koriander erover en serveer met de salade.",
+    "Airfryer? Dan gaat de kip er 12 minuten in op 190 °C, met de saus erbij voor de laatste 4 minuten."
+   ]
   }
  ]
 }
