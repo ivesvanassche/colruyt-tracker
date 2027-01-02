@@ -28706,6 +28706,181 @@
     "Kook intussen de rijst volgens de verpakking.",
     "Roer de saus rond het vlees even om, proef of er nog zout bij moet en serveer met de rijst."
    ]
+  },
+  {
+   "id": "krokant-buikspek-bakplaat-aardappelen-koolsla",
+   "naam": "Krokant buikspek van de bakplaat met aardappelen en koolsla",
+   "tijd": 60,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Ongezouten spek (vers buikspek)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "ongezouten spek"
+     ],
+     "c": [
+      "Colruyt-beenhouwerij"
+     ]
+    },
+    {
+     "n": "Aardappelen",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "kookaardappelen",
+      "aardappelen"
+     ],
+     "x": [
+      "krieltjes",
+      "frietaardappelen",
+      "zoete",
+      "puree",
+      "aardappelpuree",
+      "gratin",
+      "kroketten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Witte kool (geraspt)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "witte kool geraspt"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Griekse yoghurt",
+     "q": 100,
+     "u": "g",
+     "z": [
+      "griekse yoghurt"
+     ],
+     "x": [
+      "framb*",
+      "braam",
+      "straciatella",
+      "honing",
+      "aardbei*",
+      "vanille",
+      "kokos",
+      "4x150g"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Mayonaise",
+     "q": 40,
+     "u": "ml",
+     "z": [
+      "mayonaise eieren",
+      "mayonaise met eieren",
+      "mayonaise"
+     ],
+     "x": [
+      "olijfolie",
+      "light"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Mosterd",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 7,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Peterselie (diepvries)",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "peterselie fijngesneden"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 210 °C (hetelucht 190 °C) en leg bakpapier op een diepe bakplaat.",
+    "Was de aardappelen en snijd ze met de schil in stukken van ongeveer 3 cm. Meng ze op de bakplaat met de olie, peper en zout.",
+    "Dep het spek goed droog en snijd het in repen van ongeveer 2 cm dik. Zit er nog zwoerd aan, kerf dat dan in. Wrijf het vlees in met peper en zout en leg het tussen de aardappelen.",
+    "Bak 45 à 50 minuten. Draai het spek en de aardappelen halverwege om in het vet dat vrijkomt. Het vlees moet gaar zijn en goudbruin en krokant aan de randen.",
+    "Roer intussen de yoghurt, mayonaise, azijn, mosterd, honing, peper en zout door de witte kool. Zet de koolsla in de koelkast, zodat de kool zachter wordt.",
+    "Laat het spek en de aardappelen even uitlekken op keukenpapier, strooi de peterselie erover en serveer met de koolsla."
+   ]
   }
  ]
 }
