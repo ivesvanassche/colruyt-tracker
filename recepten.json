@@ -29301,6 +29301,205 @@
     "Dep de vis droog, leg hem op de rijst en bestrijk hem met de rest van de olie, peper, zout en wat citroensap. Bak nog 10 à 12 minuten zonder folie, tot de vis gemakkelijk uit elkaar valt en de rijst gaar is.",
     "Strooi de peterselie erover en serveer met partjes citroen. Met zalm kan het op dezelfde manier. Snel nodig? In de pan is het klaar in 25 minuten: kook de rijst met de saus en leg er de laatste 4 minuten blokjes vis in."
    ]
+  },
+  {
+   "id": "ovenschotel-bonenchili-worst-aardappel",
+   "naam": "Ovenschotel met pittige bonenchili, worstjes en aardappelkorst",
+   "tijd": 50,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Weense worstjes (blik)",
+     "q": 800,
+     "u": "g",
+     "z": [
+      "everyday weense worsten",
+      "weense worsten",
+      "weense worstjes"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Witte bonen in tomatensaus",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "witte bonen tomatensaus",
+      "witte bonen tomaten saus"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Rode bonen (blik)",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "rode bonen blik"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Aardappelschijfjes (voorgekookt)",
+     "q": 1000,
+     "u": "g",
+     "z": [
+      "aardappelschijf gaar"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Spekblokjes",
+     "q": 125,
+     "u": "g",
+     "z": [
+      "spekblokjes"
+     ],
+     "x": [
+      "erwtensoep"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Prei",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "prei"
+     ],
+     "x": [
+      "room",
+      "brik",
+      "bio",
+      "preiwit"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Tomatenpuree",
+     "q": 70,
+     "u": "g",
+     "z": [
+      "tomatenpuree"
+     ],
+     "c": [
+      "Conserven"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Bouillonblokje (vlees)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon vlees"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Cayennepeper",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "kruiden cayennepeper"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 10,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 220 °C (hetelucht 200 °C). Snijd de prei in dunne ringen en snipper de ui.",
+    "Meng de prei, ui en spekblokjes in een grote, diepe ovenschaal met de helft van de olie en bak 12 minuten.",
+    "Laat de worstjes en de rode bonen uitlekken en spoel de bonen. Snijd de worstjes in stukken van 2 cm.",
+    "Roer de tomatenpuree, sambal, cayennepeper en het bouillonblokje los in 150 ml heet water. Schep dat met de witte bonen in tomatensaus, de rode bonen en de worstjes door de prei. Proef voor je zout toevoegt, want de worstjes en het spek zijn al zout.",
+    "Leg de aardappelschijfjes dakpansgewijs erop. Bestrijk ze met de rest van de olie, kruid met peper en strooi de kaas erover.",
+    "Bak nog 25 à 30 minuten, tot de saus bubbelt en de aardappelen goudbruin zijn. Zet extra sambal of tabasco op tafel."
+   ]
   }
  ]
 }
