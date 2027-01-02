@@ -29699,6 +29699,196 @@
     "Roer de rijst om en giet er een scheut heet water bij als hij droog staat. Leg de kip en de sinaasappelplakjes erop en bak nog 20 à 25 minuten zonder folie, tot de kip vanbinnen nergens meer roze is en de rijst gaar.",
     "Laat 5 minuten rusten en serveer uit de schaal. Is de kip dik, snijd ze dan vooraf plat open, dan is ze zeker op tijd gaar."
    ]
+  },
+  {
+   "id": "ovenrisotto-boerenkool-droge-worst",
+   "naam": "Ovenrisotto met boerenkool en krokante worst",
+   "tijd": 45,
+   "eiwit": "varken",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Risottorijst",
+     "q": 300,
+     "u": "g",
+     "z": [
+      "boni rijst risotto",
+      "rijst risotto",
+      "risotto"
+     ],
+     "x": [
+      "paddenstoel",
+      "asperges",
+      "bospaddenstoelen"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Boerenkool (gesneden)",
+     "q": 350,
+     "u": "g",
+     "z": [
+      "boerenkool 350g",
+      "boerenkool"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Droge worst",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "boni droge worst",
+      "droge worst"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (kip)",
+     "q": 2,
+     "u": "st",
+     "z": [
+      "bouillon kip"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 60,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Boter",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Zonnebloempitten",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "zonnebloempitten"
+     ],
+     "x": [
+      "gez",
+      "geroost"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Olie",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Verwarm de oven voor op 200 °C (hetelucht 180 °C) en kook een volle waterkoker. Snipper de ui en de look.",
+    "Meng in een grote, diepe ovenschaal de rijst met de ui, de look en de olie. Los de bouillonblokjes op in 1 liter kokend water, giet dat erover en dek goed af met aluminiumfolie. Bak 15 minuten.",
+    "Doe de boerenkool intussen in een vergiet en giet er 1 liter kokend water over, zodat hij slinkt. Laat goed uitlekken en haal de dikke stelen eruit. Snijd de worst in dunne plakjes.",
+    "Roer de boerenkool door de rijst, dek weer af en bak nog 15 minuten, tot de rijst gaar is. Is hij te droog, roer er dan een scheut heet water door.",
+    "Roer de boter, de kaas en de azijn door de risotto en kruid met peper. Proef voor je zout toevoegt, want de worst, de kaas en de bouillon zijn al zout.",
+    "Verdeel de worst en de zonnebloempitten erover en bak nog 6 à 8 minuten zonder folie, tot de worst krokant is. Serveer meteen, want risotto dikt snel in."
+   ]
   }
  ]
 }
