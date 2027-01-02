@@ -27289,8 +27289,50 @@
      "v": 1
     },
     {
-     "n": "Olie",
+     "n": "Komkommer",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "komkommer"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "mini",
+      "bio"
+     ]
+    },
+    {
+     "n": "Kerstomaten",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "kerstomaten"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Azijn",
      "q": 15,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
      "u": "ml",
      "z": [
       "olijfolie bakken braden",
@@ -27311,9 +27353,10 @@
    "stappen": [
     "Zet een grote pot gezouten water op. Snijd de savooikool in vier, verwijder de stronk en snijd de kool in dunne reepjes. Snipper de ui.",
     "Kook de farfalle 2 minuten korter dan op de verpakking staat. Houd een kop kookwater apart en giet af.",
-    "Bak intussen de ui, look en hamblokjes 4 minuten in de olie in een ruime pan. Voeg de kool, 150 ml water en het verkruimelde bouillonblokje toe en laat 8 minuten stoven onder deksel.",
+    "Bak intussen de ui, look en hamblokjes 4 minuten in de helft van de olie in een ruime pan. Voeg de kool, 150 ml water en het verkruimelde bouillonblokje toe en laat 8 minuten stoven onder deksel.",
     "Zet de ovengrill aan op de hoogste stand. Roer de room, twee derde van de kaas en de pasta door de kool. Kruid met peper en nootmuskaat en proef voor je zout toevoegt. Voeg een scheut kookwater toe als het te droog is.",
     "Schep alles in een ovenschaal en strooi de rest van de kaas en het paneermeel erover. Zet 5 minuten onder de grill tot het korstje goudbruin is en blijf erbij, want het gaat snel.",
+    "Snijd intussen de komkommer in schijfjes en halveer de kerstomaten. Meng ze met de azijn, de rest van de olie, peper en zout en serveer de salade erbij.",
     "Werk af met de peterselie. Geen zin in de oven? Roer dan alle kaas door de pasta en eet het zo uit de pan."
    ]
   }
