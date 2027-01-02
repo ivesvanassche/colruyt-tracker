@@ -27545,6 +27545,270 @@
     "Doe de spruiten met de room en het paprikapoeder in de kookpot van de spruiten en laat 3 minuten zachtjes inkoken. Kruid met peper en zout.",
     "Verdeel over de borden en strooi de bieslook erover."
    ]
+  },
+  {
+   "id": "gnocchi-miniballetjes-broccoli-kaassaus",
+   "naam": "Krokante gnocchi met miniballetjes en broccoli in kaassaus",
+   "tijd": 25,
+   "eiwit": "gevogelte",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Gevogelteballetjes (mini)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "mini gevogelte balletjes",
+      "gevogelte balletjes",
+      "mini balletjes"
+     ],
+     "x": [
+      "groenten"
+     ],
+     "c": [
+      "Bereidingen"
+     ]
+    },
+    {
+     "n": "Gnocchi",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "gnocchi"
+     ],
+     "x": [
+      "bakken",
+      "rana"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Broccoli (diepvries)",
+     "q": 600,
+     "u": "g",
+     "z": [
+      "broccoli in roosjes",
+      "broccoli roosjes",
+      "broccoli"
+     ],
+     "x": [
+      "puree",
+      "aardappelpuree",
+      "mix",
+      "kalkoen",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Room (culinair)",
+     "q": 250,
+     "u": "ml",
+     "z": [
+      "culinaire room",
+      "kookroom",
+      "room 20*",
+      "volle room"
+     ],
+     "x": [
+      "zure",
+      "soja",
+      "koffieroom",
+      "roomijs",
+      "roomkaas",
+      "lactose",
+      "spinazie",
+      "saus",
+      "light",
+      "lichte",
+      "plan",
+      "yoghurt"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Geraspte kaas",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "emmental geraspt",
+      "geraspte kaas",
+      "kaas geraspt"
+     ],
+     "x": [
+      "vegan"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Ui",
+     "q": 150,
+     "u": "g",
+     "z": [
+      "uien",
+      "ui"
+     ],
+     "x": [
+      "rode",
+      "lente*",
+      "zilver*",
+      "soep*",
+      "gesnipperd*"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Kappertjes",
+     "q": 20,
+     "u": "g",
+     "z": [
+      "kappertjes azijn"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Citroen",
+     "q": 50,
+     "u": "g",
+     "z": [
+      "citroenen"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (vlees)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon vlees"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bloem",
+     "q": 15,
+     "u": "g",
+     "z": [
+      "bloem tarwe",
+      "bloem"
+     ],
+     "x": [
+      "patisserie",
+      "vloeiend",
+      "bloemkool",
+      "wasverzachter"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Mosterd",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "mosterd"
+     ],
+     "x": [
+      "vinaigrette",
+      "honing"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Nootmuskaat",
+     "q": 1,
+     "u": "g",
+     "z": [
+      "nootmuskaat gemalen",
+      "nootmuskaat"
+     ],
+     "x": [
+      "saus",
+      "pastasaus",
+      "cracker",
+      "honing",
+      "aperitiefkoekje",
+      "plk",
+      "pluk",
+      "ketchup",
+      "chips"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Boter",
+     "q": 30,
+     "u": "g",
+     "z": [
+      "melkerijboter ongezouten",
+      "boter ongezouten"
+     ],
+     "c": [
+      "Zuivel"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 15,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Kook de bevroren broccoli 4 minuten in gezouten water en giet goed af.",
+    "Bak intussen de gnocchi in de boter in een grote pan, 8 à 10 minuten op middelhoog vuur, tot ze goudbruin en krokant zijn. Je moet ze niet eerst koken. Kruid met nootmuskaat en een snuifje zout.",
+    "Bak in een tweede, diepe pan de balletjes met de fijngesneden ui in de olie, 6 à 8 minuten, tot ze bruin en door en door warm zijn.",
+    "Strooi de bloem over de balletjes en roer 1 minuut. Voeg al roerend 250 ml water, het verkruimelde bouillonblokje, de room en de mosterd toe en laat 3 minuten zachtjes koken.",
+    "Draai het vuur laag en laat de kaas in de saus smelten. Roer de kappertjes, de broccoli en een scheutje citroensap erdoor. Kruid met peper en proef voor je zout toevoegt.",
+    "Verdeel de gnocchi over de borden en schep de balletjes met saus ernaast, zodat de gnocchi krokant blijven. Lekker met wat veenbessencompote."
+   ]
   }
  ]
 }
