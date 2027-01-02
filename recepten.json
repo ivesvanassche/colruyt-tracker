@@ -26847,6 +26847,253 @@
     "Strijk de tofuhummus uit in vier diepe borden. Verdeel de couscous, zoete aardappel, sla, uitgelekte bietjes en wortel erover.",
     "Besprenkel met de dressing en strooi het sesamzaad erover."
    ]
+  },
+  {
+   "id": "pindanoedels-champignons-spinazie-ei",
+   "naam": "Pindanoedels met champignons, spinazie en spiegelei",
+   "tijd": 20,
+   "eiwit": "vega",
+   "personen": 4,
+   "ing": [
+    {
+     "n": "Eiernoedels",
+     "q": 250,
+     "u": "g",
+     "z": [
+      "eiermie",
+      "mie"
+     ],
+     "x": [
+      "kip",
+      "curry",
+      "teriyaki",
+      "kung",
+      "sesame",
+      "spicy",
+      "rijstnoedels"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ]
+    },
+    {
+     "n": "Champignons",
+     "q": 500,
+     "u": "g",
+     "z": [
+      "champignons middelgroot",
+      "champignons fijn",
+      "witte champignons",
+      "champignons"
+     ],
+     "x": [
+      "kastanje*",
+      "kastanjechampignons",
+      "bio",
+      "grot"
+     ],
+     "c": [
+      "Groenten",
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Spinazie (diepvries)",
+     "q": 400,
+     "u": "g",
+     "z": [
+      "bladspinazie in porties",
+      "spinazie in porties",
+      "bladspinazie"
+     ],
+     "x": [
+      "roomsaus",
+      "room",
+      "puree",
+      "aardappelpuree",
+      "gehakte",
+      "bio"
+     ],
+     "c": [
+      "Diepvries"
+     ]
+    },
+    {
+     "n": "Geraspte wortelen",
+     "q": 200,
+     "u": "g",
+     "z": [
+      "boni geraspte wortelen"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "x": [
+      "bio"
+     ]
+    },
+    {
+     "n": "Jonge ui",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "jonge ui"
+     ],
+     "x": [
+      "bio"
+     ],
+     "c": [
+      "Groenten"
+     ]
+    },
+    {
+     "n": "Eieren",
+     "q": 4,
+     "u": "st",
+     "z": [
+      "scharreleieren",
+      "eieren"
+     ],
+     "x": [
+      "mayonaise",
+      "chocolade",
+      "paas*"
+     ],
+     "c": [
+      "Zuivel"
+     ]
+    },
+    {
+     "n": "Pindakaas",
+     "q": 80,
+     "u": "g",
+     "z": [
+      "boni pindakaas"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "x": [
+      "crunchy",
+      "plan"
+     ]
+    },
+    {
+     "n": "Sojasaus",
+     "q": 45,
+     "u": "ml",
+     "z": [
+      "sojasaus"
+     ],
+     "c": [
+      "Kruidenierswaren",
+      "Overige"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Honing",
+     "z": [
+      "bloemenhoning",
+      "honing vast",
+      "honing vloeibaar"
+     ],
+     "c": [
+      "Brood"
+     ],
+     "q": 20,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "n": "Azijn",
+     "q": 20,
+     "u": "ml",
+     "z": [
+      "natuurazijn",
+      "azijn natuur"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "x": [
+      "bio"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Look",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "knoflook"
+     ],
+     "x": [
+      "pers",
+      "knoflookpers",
+      "saus",
+      "tomatenpulp"
+     ],
+     "c": [
+      "Groenten"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Sambal oelek",
+     "q": 5,
+     "u": "g",
+     "z": [
+      "sambal oelek"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Bouillonblokje (groenten)",
+     "q": 1,
+     "u": "st",
+     "z": [
+      "bouillon groenten"
+     ],
+     "x": [
+      "brik"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    },
+    {
+     "n": "Olie",
+     "q": 30,
+     "u": "ml",
+     "z": [
+      "olijfolie bakken braden",
+      "olie mais",
+      "zonnebloemolie"
+     ],
+     "x": [
+      "tonijn",
+      "smeren",
+      "mayonaise"
+     ],
+     "c": [
+      "Kruidenierswaren"
+     ],
+     "v": 1
+    }
+   ],
+   "stappen": [
+    "Laat de spinazie ontdooien in de microgolf en knijp het meeste vocht eruit. Kook de noedels volgens de verpakking en giet ze af.",
+    "Roer intussen de pindakaas, sojasaus, honing, azijn, geplette look, sambal en het verkruimelde bouillonblokje los met 300 ml heet water.",
+    "Snijd de champignons in vieren en de jonge ui in ringetjes, maar houd het groen apart. Bak de champignons in de helft van de olie 6 minuten op hoog vuur in een wok of ruime pan, tot ze bruin zijn.",
+    "Voeg de wortel en het wit van de ui toe en bak 2 minuten mee. Schep de spinazie, noedels en saus erdoor en warm 2 minuten door, tot de saus aan de noedels kleeft.",
+    "Bak intussen de eieren in de rest van de olie in een tweede pan.",
+    "Verdeel de noedels over de borden, leg op elk een spiegelei en strooi het groen van de ui erover. Zet de sambal op tafel voor wie het pikanter wil."
+   ]
   }
  ]
 }
